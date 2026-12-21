@@ -2,8 +2,8 @@ name: Polimetrics Ücretsiz Haber ve Regülasyon Radarı
 
 on:
   schedule:
-    # Günde 3 kez (TSİ 08:00, 14:00, 20:00 -> UTC 05:00, 11:00, 17:00) ücretsiz çalışır
-    - cron: '0 5,11,17 * * *'
+    # Haftada bir, pazartesi TSİ 08:00 (UTC 05:00)
+    - cron: '0 5 * * 1'
   workflow_dispatch:
 
 permissions:
@@ -37,8 +37,8 @@ jobs:
       - name: Yeni sinyaller varsa commit at (Vercel otomatik deploy eder)
         run: |
           if [ -n "$(git status --porcelain)" ]; then
-            git config user.name "polimetrics-bot"
-            git config user.email "bot@polimetrics.tr"
+            git config user.name "FlyerFukas"
+            git config user.email "250136320+FlyerFukas@users.noreply.github.com"
             git add veri/ index.html en/index.html
             git commit -m "chore(veri): otomatik regülasyon sinyali güncellemesi"
             git push
