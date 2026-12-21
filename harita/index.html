@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Polimetrics — Regülasyon Haritası</title>
+<meta name="description" content="Şirket profilinize göre Türkiye mevzuatında tabi olabileceğiniz aday yükümlülükleri kuruma, önceliğe ve hukuki dayanağa göre kural bazlı eşleştirin.">
+<meta name="claude:search" content="Polimetrics regülasyon haritası: örnek bir şirket profili seçerek veya kendi şirket özelliklerinizi girerek tabi olunabilecek yükümlülüklerin aday listesini kuruma göre, dayanak ve gerekçesiyle gösteren panel.">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="alternate" hreflang="tr" href="https://polimetrics.tr/harita/">
+<link rel="alternate" hreflang="en" href="https://polimetrics.tr/en/map/">
+<link rel="alternate" hreflang="x-default" href="https://polimetrics.tr/harita/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/theme.js"></script>
+<style>
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-block-end: 18px;
+  padding-block-end: 16px;
+  border-block-end: 1px solid var(--line);
+}
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 16px 20px;
+}
+.field label {
+  display: block;
+  font-size: 0.79rem;
+  font-weight: 600;
+  color: var(--mute);
+  margin-block-end: 6px;
+}
+.field select, .field input[type="number"] {
+  inline-size: 100%;
+  min-block-size: 40px;
+  padding-inline: 11px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line);
+  background: var(--well);
+  color: var(--ink);
+  font-size: 0.92rem;
+}
+.check-panels {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 16px;
+  margin-block-start: 18px;
+}
+.check-box {
+  background: var(--well);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding-block: 14px;
+  padding-inline: 16px;
+}
+.check-box h3 {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--ink-soft);
+  margin-block-end: 10px;
+}
+.checks {
+  display: grid;
+  gap: 6px;
+}
+.checks label {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  font-size: 0.86rem;
+  color: var(--ink);
+  min-block-size: 28px;
+  cursor: pointer;
+}
+.checks input {
+  inline-size: 17px;
+  block-size: 17px;
+  accent-color: var(--acc);
+  flex: none;
+}
+.derived-bar {
+  margin-block-start: 16px;
+  padding-block: 11px;
+  padding-inline: 14px;
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.83rem;
+}
+.bars {
+  display: grid;
+  gap: 9px;
+}
+.bar {
+  display: grid;
+  grid-template-columns: minmax(0, 17em) minmax(0, 1fr) 3.5ch;
+  gap: 12px;
+  align-items: center;
+  font-size: 0.86rem;
+  color: var(--ink);
+  text-decoration: none;
+  padding-block: 3px;
+}
+.bar span:first-child { font-weight: 500; }
+.bar-track {
+  background: var(--well);
+  block-size: 9px;
+  border-radius: 99px;
+  overflow: clip;
+}
+.bar-track i {
+  display: block;
+  block-size: 100%;
+  background: var(--acc);
+  border-radius: 99px;
+}
+.bar em {
+  font-style: normal;
+  text-align: end;
+  color: var(--mute);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 600px) {
+  .bar { grid-template-columns: minmax(0, 10em) minmax(0, 1fr) 3ch; }
+}
+.res-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  padding-block: 12px;
+  padding-inline: 20px;
+  background: var(--well);
+  border-block-end: 1px solid var(--line);
+}
+.kurum + .kurum { margin-block-start: 26px; }
+.kurum h3 {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 600;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  padding-block-end: 8px;
+  border-block-end: 2px solid var(--line);
+}
+.ad {
+  border-block-end: 1px solid var(--line);
+  padding-block: 12px;
+}
+.ad summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  align-items: center;
+}
+.ad summary::-webkit-details-marker { display: none; }
+.ad summary b { font-weight: 600; font-size: 0.92rem; }
+.ad-body {
+  margin-block-start: 10px;
+  padding-block: 10px;
+  padding-inline: 14px;
+  background: var(--well);
+  border-radius: var(--radius-sm);
+  border-inline-start: 3px solid var(--acc);
+}
+.ad .dy { font-size: 0.8rem; color: var(--mute); font-weight: 600; }
+.ad .gr { display: flex; flex-wrap: wrap; gap: 6px; margin-block-start: 7px; }
+.ad p { margin-block-start: 8px; max-inline-size: 72ch; font-size: 0.88rem; color: var(--ink-soft); }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#ana-icerik">İçeriğe geç</a>
+<div class="app">
+<aside class="sb">
+  <a class="brand" href="/">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.5"/><path d="M12 3.5v3M12 17.5v3M3.5 12h3M17.5 12h3"/></svg>
+    </span>
+    <span class="brand-text">
+      <strong>Polimetrics</strong>
+      <span>Regülasyon İstihbaratı</span>
+    </span>
+  </a>
+
+  <div class="nav-group-label">Çalışma Alanı</div>
+  <nav aria-label="Sayfalar">
+    <a href="/">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 12l6-6"/></svg>
+      Haftalık radar
+    </a>
+    <a href="/harita/" aria-current="page">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg>
+      Regülasyon haritası
+    </a>
+    <a href="/yontem/">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>
+      Yöntem ve açık veri
+    </a>
+  </nav>
+
+  <div class="sb-footer">
+    <div class="sb-controls">
+      <a class="lang-pill" href="/en/map/" hreflang="en" lang="en">English</a>
+      <button class="theme-btn" type="button" data-theme-toggle>Tema: Sistem</button>
+    </div>
+  </div>
+</aside>
+
+<div class="main">
+  <header class="topbar">
+    <div class="topbar-status">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span>İstemci tarafı deterministik eşleştirme · <strong>Verileriniz tarayıcıdan çıkmaz</strong></span>
+    </div>
+    <div class="topbar-mcp">
+      <span class="pill g" id="onaybilgi">Yükleniyor…</span>
+      <a class="pill" href="/yontem/#veri-erisimi" style="text-decoration:none">MCP: polimetrics.tr/mcp</a>
+    </div>
+  </header>
+
+  <main class="pg" id="ana-icerik">
+    <div class="page-head">
+      <div>
+        <h1>Regülasyon uyum haritası</h1>
+        <p>Şirket profiline göre Türkiye mevzuatında tabi olunabilecek aday yükümlülükler ve tetikleyici gerekçeler</p>
+      </div>
+      <button class="btn" id="csv-map" type="button">Aday listesini indir (CSV)</button>
+    </div>
+
+    <div class="note">
+      <b>Aday liste — hukuki görüş değildir.</b> Eşleştirme yapay zekâ kullanılmadan, analist onaylı kurallarla tarayıcınızda yapılır; girdiğiniz şirket bilgileri sunucuya gönderilmez ve kaydedilmez. <a href="/yontem/#harita">Metodolojiyi inceleyin</a>.
+    </div>
+
+    <div class="grid">
+      <section class="c s-12" id="secim">
+        <header>
+          <h2>Şirket profili yapılandırıcı</h2>
+          <span class="sub">Hazır sektör profili seçin veya parametreleri özelleştirin</span>
+        </header>
+        <div class="b">
+          <div class="chips" id="chips" role="group" aria-label="Örnek profiller"></div>
+          <form id="form" onsubmit="return false">
+            <div class="form-grid">
+              <div class="field"><label for="f-tur">Şirket türü</label><select id="f-tur"></select></div>
+              <div class="field"><label for="f-faaliyet">Ana faaliyet alanı</label><select id="f-faaliyet"></select></div>
+              <div class="field"><label for="f-calisan">Çalışan sayısı</label><input id="f-calisan" type="number" min="0" step="1" inputmode="numeric"></div>
+              <div class="field"><label for="f-ciro">Yıllık ciro bandı</label><select id="f-ciro"></select></div>
+            </div>
+            <div class="check-panels">
+              <div class="check-box"><h3>Sektörel lisans ve izinler</h3><div class="checks" id="f-lisans"></div></div>
+              <div class="check-box"><h3>Faaliyet ve veri işleme özellikleri</h3><div class="checks" id="f-bool"></div></div>
+            </div>
+          </form>
+          <div class="derived-bar" id="turet"></div>
+        </div>
+      </section>
+
+      <section class="c s-4"><div class="b"><div class="kpi-label">Aday yükümlülük</div><div class="kpi-val" id="o-top" aria-live="polite">–</div><p style="margin-block-start:4px;font-size:0.8rem;color:var(--mute)" id="baslik"></p></div></section>
+      <section class="c s-4"><div class="b"><div class="kpi-label">Kritik öncelikli</div><div class="kpi-val" id="o-krit">–</div><p style="margin-block-start:4px;font-size:0.8rem;color:var(--mute)">Kuruluşta veya kesintisiz uyulması gerekenler</p></div></section>
+      <section class="c s-4"><div class="b"><div class="kpi-label">Düzenleyici otorite</div><div class="kpi-val" id="o-kurum">–</div><p style="margin-block-start:4px;font-size:0.8rem;color:var(--mute)">Yükümlülüklerin bağlı olduğu kamu kurumları</p></div></section>
+
+      <section class="c s-12">
+        <header><h2>Kurumlara göre yükümlülük dağılımı</h2><span class="sub">İlgili kuruma atlamak için satıra tıklayın</span></header>
+        <div class="b"><div class="bars" id="bars"></div></div>
+      </section>
+
+      <section class="c s-12" id="sonuc">
+        <header>
+          <h2>Aday yükümlülük kataloğu</h2>
+          <span class="sub" id="list-sub">Hüküm ve dayanak ayrıntısı için satıra tıklayın</span>
+        </header>
+        <div class="res-bar">
+          <div style="display:flex;gap:6px;flex-wrap:wrap" role="group" aria-label="Öncelik filtresi">
+            <button class="btn" type="button" data-pf="all" aria-pressed="true">Tümü</button>
+            <button class="btn" type="button" data-pf="kritik" aria-pressed="false">Yalnız kritik</button>
+            <button class="btn" type="button" data-pf="yuksek" aria-pressed="false">Kritik + Yüksek</button>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+            <input class="search-input" id="mq" type="search" placeholder="Kanun, kurum veya yükümlülük ara…" aria-label="Yükümlülüklerde ara">
+            <button class="btn" type="button" id="toggle-all">Tümünü aç</button>
+          </div>
+        </div>
+        <div class="b"><div id="liste"><p style="color:var(--mute)">Katalog yükleniyor…</p></div></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <span>Polimetrics regülasyon haritası · Eşleştirme tarayıcıda çalışır, veri saklanmaz.</span>
+    <div class="site-foot-links">
+      <a href="/veri/profil.json">profil.json</a>
+      <a href="/veri/index.json">Eşleştirme kuralı (index.json)</a>
+    </div>
+  </footer>
+</div>
+</div>
+
+<script>
+{
+  const e = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const $ = (i) => document.getElementById(i);
+  const OS = { kritik: 0, yuksek: 1, orta: 2, izleme: 3 };
+  const OA = { kritik: 'Kritik', yuksek: 'Yüksek', orta: 'Orta', izleme: 'İzleme' };
+  const TES = { kurulus: 'Kuruluşta', surekli: 'Sürekli', periyodik: 'Periyodik', olaya_bagli: 'Olaya bağlı', gecis: 'Geçiş' };
+  const BOOLS = [
+    ['kisisel_veri', 'Kişisel veri işliyor'],
+    ['ozel_veri', 'Özel nitelikli kişisel veri (sağlık, biyometrik vb.)'],
+    ['b2c', 'Tüketiciye satış yapıyor (B2C)'],
+    ['e_ticaret', 'İnternetten satış yapıyor (e-ticaret)'],
+    ['icerik_barindirma', 'Kullanıcı içeriği barındırıyor'],
+    ['halka_acik', 'Payları borsada işlem görüyor']
+  ];
+  let V, secili = null, son = [], PF = 'all', MQ = '', openAll = false;
+
+  const tamamla = (p) => {
+    const t = { sirket_turu: 'as', faaliyet: 'diger', calisan: 50, ciro: 'orta', kisisel_veri: true, ozel_veri: false, b2c: false, e_ticaret: false, icerik_barindirma: false, halka_acik: false, masak: false, bagimsiz_denetim: false, lisanslar: [], ...p };
+    const l = t.lisanslar || [];
+    if (t.halka_acik || l.some((x) => ['banka', 'araci_kurum', 'sigorta'].includes(x)) || t.ciro === 'buyuk' || (+t.calisan || 0) >= 250) t.bagimsiz_denetim = true;
+    if (l.some((x) => ['odeme', 'banka', 'araci_kurum', 'sigorta'].includes(x)) || t.faaliyet === 'finans') t.masak = true;
+    return t;
+  };
+
+  const uyar = (k, p) => {
+    const S = V.sozluk, g = [];
+    if (k.legal_form && k.legal_form.length) { if (!k.legal_form.includes(p.sirket_turu)) return null; g.push('Şirket türü: ' + (S.sirket_turu[p.sirket_turu] || p.sirket_turu)); }
+    if ('min_calisan' in k) { if ((p.calisan || 0) < k.min_calisan) return null; g.push(k.min_calisan + '+ çalışan'); }
+    if ('max_calisan' in k) { if ((p.calisan || 0) > k.max_calisan) return null; }
+    if (k.faaliyet_ic && k.faaliyet_ic.length) { if (!k.faaliyet_ic.includes(p.faaliyet)) return null; g.push('Faaliyet alanı eşleşmesi'); }
+    if (k.faaliyet_dis && k.faaliyet_dis.length) { if (k.faaliyet_dis.includes(p.faaliyet)) return null; }
+    for (const [a, m] of Object.entries(S.bool_gerekce)) { if (a in k) { if (!!p[a] !== !!k[a]) return null; if (k[a]) g.push(m); } }
+    const l = p.lisanslar || [];
+    if (k.lisans_ic && k.lisans_ic.length) { if (!k.lisans_ic.some((x) => l.includes(x))) return null; g.push('Sektör lisansı'); }
+    if (k.herhangi_lisans) { if (!l.length) return null; g.push('Lisanslı faaliyet'); }
+    if (k.uretim) { if (!S.uretim_faaliyetleri.includes(p.faaliyet)) return null; g.push('Üretim / saha faaliyeti'); }
+    if (k.min_ciro) { const v = S.ciro_sirasi[p.ciro] ?? -1, r = S.ciro_sirasi[k.min_ciro] ?? 99; if (v < r) return null; g.push('Ciro bandı: ' + (S.ciro[p.ciro] || p.ciro)); }
+    if (!g.length) g.push('Yatay yükümlülük — hemen her tacir');
+    return g;
+  };
+
+  const opts = (sel, o) => { $(sel).innerHTML = Object.entries(o).map(([k, v]) => `<option value="${e(k)}">${e(v)}</option>`).join(''); };
+  const oku = () => ({
+    sirket_turu: $('f-tur').value,
+    faaliyet: $('f-faaliyet').value,
+    calisan: Math.max(0, parseInt($('f-calisan').value, 10) || 0),
+    ciro: $('f-ciro').value,
+    lisanslar: [...document.querySelectorAll('#f-lisans input:checked')].map((i) => i.value),
+    ...Object.fromEntries(BOOLS.map(([k]) => [k, $('b-' + k).checked]))
+  });
+  const yaz = (p) => {
+    $('f-tur').value = p.sirket_turu;
+    $('f-faaliyet').value = p.faaliyet;
+    $('f-calisan').value = p.calisan;
+    $('f-ciro').value = p.ciro;
+    document.querySelectorAll('#f-lisans input').forEach((i) => { i.checked = (p.lisanslar || []).includes(i.value); });
+    BOOLS.forEach(([k]) => { $('b-' + k).checked = !!p[k]; });
+  };
+
+  const filteredSon = () => son.filter((s) => {
+    if (PF === 'kritik' && s.oncelik !== 'kritik') return false;
+    if (PF === 'yuksek' && !['kritik', 'yuksek'].includes(s.oncelik)) return false;
+    if (MQ) {
+      const hay = `${s.baslik} ${s.hukum} ${s.dayanak} ${s.kurum_adi} ${s.kurum}`.toLocaleLowerCase('tr');
+      if (!hay.includes(MQ)) return false;
+    }
+    return true;
+  });
+
+  const renderList = () => {
+    const view = filteredSon();
+    $('list-sub').textContent = `${view.length} / ${son.length} aday yükümlülük gösteriliyor`;
+    const K = {};
+    view.forEach((s) => { (K[s.kurum_adi] = K[s.kurum_adi] || []).push(s); });
+    const ks = Object.entries(K).sort((a, b) => b[1].length - a[1].length);
+    $('liste').innerHTML = ks.length ? ks.map(([u, a], i) =>
+      `<div class="kurum" id="k${i}"><h3>${e(u)} <span class="pill g">${a.length}</span></h3>` +
+      a.map((s) => `<details class="ad"${openAll ? ' open' : ''}>
+        <summary>
+          <b>${e(s.baslik)}</b>
+          <span class="pill ${s.oncelik === 'kritik' ? 'no' : s.oncelik === 'yuksek' ? 'w' : 'g'}">${e(OA[s.oncelik] || s.oncelik)}</span>
+          ${s.teslim_turu ? `<span class="pill g">${e(TES[s.teslim_turu] || s.teslim_turu)}</span>` : ''}
+        </summary>
+        <div class="ad-body">
+          <div class="dy">Hukuki dayanak: ${e(s.dayanak)}</div>
+          <div class="gr">${s.g.map((x) => `<span class="pill">${e(x)}</span>`).join('')}</div>
+          <p>${e(s.hukum)}</p>
+        </div>
+      </details>`).join('') + '</div>'
+    ).join('') : '<p style="color:var(--mute)">Seçili filtreye uyan onaylı yükümlülük şablonu bulunamadı.</p>';
+  };
+
+  const ciz = () => {
+    const p = tamamla(oku());
+    $('turet').innerHTML = `<strong>Otomatik türetilen statüler:</strong>
+      <span class="pill ${p.bagimsiz_denetim ? 'ok' : 'g'}">${p.bagimsiz_denetim ? 'Bağımsız denetime tabi' : 'Bağımsız denetime tabi değil'}</span>
+      <span class="pill ${p.masak ? 'w' : 'g'}">${p.masak ? 'MASAK yükümlüsü' : 'MASAK yükümlüsü değil'}</span>`;
+    son = V.sablonlar.map((s) => { const g = uyar(s.kosullar, p); return g ? { ...s, g } : null; }).filter(Boolean).sort((a, b) => (OS[a.oncelik] ?? 9) - (OS[b.oncelik] ?? 9) || a.baslik.localeCompare(b.baslik, 'tr'));
+
+    const allK = {};
+    son.forEach((s) => { (allK[s.kurum_adi] = allK[s.kurum_adi] || []).push(s); });
+    const ks = Object.entries(allK).sort((a, b) => b[1].length - a[1].length);
+
+    $('baslik').textContent = secili ? `Seçili örnek: ${secili}` : 'Özel yapılandırılmış şirket profili';
+    $('o-top').textContent = son.length;
+    $('o-krit').textContent = son.filter((s) => s.oncelik === 'kritik').length;
+    $('o-kurum').textContent = ks.length;
+
+    const mx = Math.max(1, ...ks.map((k) => k[1].length));
+    $('bars').innerHTML = ks.map(([u, a], i) => `<a class="bar" href="#k${i}"><span>${e(u)}</span><span class="bar-track"><i style="width:${a.length / mx * 100}%"></i></span><em>${a.length}</em></a>`).join('');
+    renderList();
+  };
+
+  const sec = (k, hash) => {
+    const p = V.profiller.find((x) => x.kod === k);
+    if (!p) return;
+    secili = p.ad;
+    yaz(p.profil);
+    document.querySelectorAll('#chips button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.k === k)));
+    if (hash) { try { history.replaceState(null, '', '#' + k); } catch (_) {} }
+    ciz();
+  };
+
+  const init = () => {
+    const S = V.sozluk;
+    opts('f-tur', S.sirket_turu);
+    opts('f-faaliyet', S.faaliyet);
+    opts('f-ciro', S.ciro);
+    $('f-lisans').innerHTML = Object.entries(S.lisans).map(([k, v]) => `<label><input type="checkbox" value="${e(k)}"> ${e(v)}</label>`).join('');
+    $('f-bool').innerHTML = BOOLS.map(([k, v]) => `<label><input type="checkbox" id="b-${k}"> ${e(v)}</label>`).join('');
+    $('chips').innerHTML = V.profiller.map((p) => `<button type="button" class="btn" data-k="${e(p.kod)}" aria-pressed="false">${e(p.ad)}</button>`).join('');
+    $('chips').addEventListener('click', (ev) => { const b = ev.target.closest('button'); if (b) sec(b.dataset.k, true); });
+    $('form').addEventListener('input', () => {
+      secili = null;
+      document.querySelectorAll('#chips button').forEach((b) => b.setAttribute('aria-pressed', 'false'));
+      try { history.replaceState(null, '', '#secim'); } catch (_) {}
+      ciz();
+    });
+    $('onaybilgi').textContent = `${V.sablonlar.length} onaylı şablon · ${V.onay.tarih || ''}`;
+    const h = location.hash.slice(1);
+    sec(V.profiller.some((p) => p.kod === h) ? h : 'telekom', false);
+  };
+
+  document.querySelectorAll('[data-pf]').forEach((b) => b.addEventListener('click', () => {
+    PF = b.dataset.pf;
+    document.querySelectorAll('[data-pf]').forEach((o) => o.setAttribute('aria-pressed', String(o === b)));
+    renderList();
+  }));
+  $('mq').addEventListener('input', (ev) => { MQ = ev.target.value.trim().toLocaleLowerCase('tr'); renderList(); });
+  $('toggle-all').addEventListener('click', () => {
+    openAll = !openAll;
+    $('toggle-all').textContent = openAll ? 'Tümünü kapat' : 'Tümünü aç';
+    document.querySelectorAll('.ad').forEach((d) => { d.open = openAll; });
+  });
+  $('csv-map').addEventListener('click', () => {
+    const headers = ['Kurum', 'Yükümlülük', 'Öncelik', 'Teslim', 'Dayanak', 'Gerekçe', 'Hüküm'];
+    window.PolimetricsCSV('polimetrics-aday-yukumlulukler.csv', headers, filteredSon().map((s) => ({
+      Kurum: s.kurum_adi, Yükümlülük: s.baslik, Öncelik: OA[s.oncelik] || s.oncelik, Teslim: TES[s.teslim_turu] || '', Dayanak: s.dayanak, Gerekçe: s.g.join('; '), Hüküm: s.hukum
+    })));
+  });
+
+  addEventListener('claude:export', (ev) => ev.detail.setRows('#liste', son.map((s) => ({
+    Kurum: s.kurum_adi, Yükümlülük: s.baslik, Öncelik: OA[s.oncelik] || s.oncelik, Dayanak: s.dayanak, Gerekçe: s.g.join('; '), Hüküm: s.hukum
+  }))));
+
+  fetch('/veri/profil.json').then((r) => r.json()).then((j) => { V = j; init(); }).catch(() => {
+    $('liste').innerHTML = '<p style="color:var(--no)">Katalog verisi yüklenemedi; lütfen sayfayı yenileyin.</p>';
+  });
+}
+</script>
+</body>
+</html>

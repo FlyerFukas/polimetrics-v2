@@ -1,0 +1,33 @@
+{
+ "site": "https://polimetrics.tr",
+ "guncelleme": "2026-12-21",
+ "aciklama": "Polimetrics açık veri dizini. Tüm dosyalar JSON, UTF-8; başka sitelerden okunabilir (CORS açık).",
+ "veri_setleri": [
+  {
+   "ad": "Haftalık radar",
+   "url": "https://polimetrics.tr/veri/hafta/2026-W51.json",
+   "sayfa": "https://polimetrics.tr/",
+   "son_hafta": "2026-W51"
+  },
+  {
+   "ad": "Yükümlülük kataloğu ve örnek profiller",
+   "url": "https://polimetrics.tr/veri/profil.json",
+   "sayfa": "https://polimetrics.tr/harita/"
+  },
+  {
+   "ad": "Yükümlülük kataloğu (İngilizce)",
+   "url": "https://polimetrics.tr/veri/profil.en.json",
+   "sayfa": "https://polimetrics.tr/en/map/",
+   "not": "Onaylı kataloğun İngilizce çevirisi; yapı ve eşleştirme kuralı aynı."
+  }
+ ],
+ "eslestirme_kurali": "Bir şablon, 'kosullar' içindeki her koşul profille sağlanıyorsa adaydır. legal_form: sirket_turu listede olmalı. min_calisan/max_calisan: çalışan sayısı sınırları. faaliyet_ic: faaliyet listede olmalı; faaliyet_dis: listede olmamalı. kisisel_veri, ozel_veri, b2c, e_ticaret, icerik_barindirma, halka_acik, bagimsiz_denetim, masak: profildeki değer koşuldaki true/false ile aynı olmalı. lisans_ic: profil lisanslarından en az biri listede olmalı. herhangi_lisans: en az bir lisans. uretim: faaliyet sozluk.uretim_faaliyetleri içinde olmalı. min_ciro: ciro bandı sırası (ciro_sirasi) eşikten küçük olmamalı. Koşulu olmayan şablon yatay yükümlülüktür. Türetme: halka açık, banka/aracı kurum/sigorta lisansı, büyük ciro veya 250+ çalışan → bagimsiz_denetim=true; ödeme/banka/aracı kurum/sigorta lisansı veya finans faaliyeti → masak=true.",
+ "kullanim_kurallari": [
+  "Sonuçlar aday listedir; hukuki görüş değildir.",
+  "Polimetrics'i ve ilgili bağlantıyı kaynak olarak gösterin.",
+  "Basın kaynaklı kayıtları resmî teyit gibi sunmayın.",
+  "Kişi hakkında çıkarım veya profilleme için kullanmayın."
+ ],
+ "yontem": "https://polimetrics.tr/yontem/",
+ "mcp": "https://polimetrics.tr/mcp"
+}

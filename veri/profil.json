@@ -1,0 +1,2407 @@
+{
+ "surum": 1,
+ "onay": {
+  "onaylayan": "Çağlar (analist)",
+  "tarih": "2026-12-21"
+ },
+ "uyari": "Aday liste — hukuki görüş değildir.",
+ "sozluk": {
+  "sirket_turu": {
+   "as": "Anonim şirket",
+   "ltd": "Limited şirket",
+   "sahis": "Şahıs işletmesi",
+   "kooperatif": "Kooperatif",
+   "sube": "Yabancı şirket şubesi"
+  },
+  "faaliyet": {
+   "yazilim": "Yazılım / bilişim",
+   "eticaret": "E-ticaret / pazaryeri",
+   "uretim": "İmalat / sanayi",
+   "insaat": "İnşaat",
+   "finans": "Finans / fintek",
+   "enerji": "Enerji",
+   "saglik": "Sağlık",
+   "gida": "Gıda",
+   "tutun": "Tütün mamulü imalatı",
+   "hizmet": "Hizmet / danışmanlık",
+   "telekom": "Elektronik haberleşme",
+   "diger": "Diğer"
+  },
+  "ciro": {
+   "mikro": "Mikro ciro",
+   "kucuk": "Küçük ciro",
+   "orta": "Orta ciro",
+   "buyuk": "Büyük ciro"
+  },
+  "ciro_sirasi": {
+   "mikro": 0,
+   "kucuk": 1,
+   "orta": 2,
+   "buyuk": 3
+  },
+  "lisans": {
+   "telekom": "Elektronik haberleşme",
+   "odeme": "Ödeme hizmeti",
+   "banka": "Banka",
+   "araci_kurum": "Aracı kurum",
+   "sigorta": "Sigorta",
+   "elektrik": "Elektrik lisansı",
+   "tutun": "Tütün mamulü üretim izni"
+  },
+  "bool_gerekce": {
+   "kisisel_veri": "Kişisel veri işleniyor",
+   "ozel_veri": "Özel nitelikli veri",
+   "b2c": "Tüketiciye satış",
+   "e_ticaret": "Elektronik ticaret",
+   "icerik_barindirma": "Kullanıcı içeriği barındırma",
+   "halka_acik": "Halka açık şirket",
+   "bagimsiz_denetim": "Bağımsız denetime tabi",
+   "masak": "MASAK yükümlüsü"
+  },
+  "uretim_faaliyetleri": [
+   "uretim",
+   "insaat",
+   "enerji",
+   "gida",
+   "tutun"
+  ]
+ },
+ "profiller": [
+  {
+   "kod": "telekom",
+   "ad": "Mobil ve sabit elektronik haberleşme işletmecisi",
+   "profil": {
+    "sirket_turu": "as",
+    "faaliyet": "telekom",
+    "calisan": 1200,
+    "ciro": "buyuk",
+    "kisisel_veri": true,
+    "ozel_veri": false,
+    "b2c": true,
+    "e_ticaret": true,
+    "icerik_barindirma": false,
+    "halka_acik": true,
+    "masak": false,
+    "bagimsiz_denetim": true,
+    "lisanslar": [
+     "telekom"
+    ]
+   }
+  },
+  {
+   "kod": "yazilim",
+   "ad": "Yazılım şirketi",
+   "profil": {
+    "sirket_turu": "ltd",
+    "faaliyet": "yazilim",
+    "calisan": 80,
+    "ciro": "orta",
+    "kisisel_veri": true,
+    "ozel_veri": false,
+    "b2c": false,
+    "e_ticaret": false,
+    "icerik_barindirma": false,
+    "halka_acik": false,
+    "masak": false,
+    "bagimsiz_denetim": false,
+    "lisanslar": []
+   }
+  },
+  {
+   "kod": "eticaret",
+   "ad": "E-ticaret şirketi",
+   "profil": {
+    "sirket_turu": "as",
+    "faaliyet": "eticaret",
+    "calisan": 120,
+    "ciro": "orta",
+    "kisisel_veri": true,
+    "ozel_veri": false,
+    "b2c": true,
+    "e_ticaret": true,
+    "icerik_barindirma": true,
+    "halka_acik": false,
+    "masak": false,
+    "bagimsiz_denetim": false,
+    "lisanslar": []
+   }
+  },
+  {
+   "kod": "uretim",
+   "ad": "Sanayi üreticisi",
+   "profil": {
+    "sirket_turu": "as",
+    "faaliyet": "uretim",
+    "calisan": 300,
+    "ciro": "buyuk",
+    "kisisel_veri": true,
+    "ozel_veri": false,
+    "b2c": false,
+    "e_ticaret": false,
+    "icerik_barindirma": false,
+    "halka_acik": false,
+    "masak": false,
+    "bagimsiz_denetim": true,
+    "lisanslar": []
+   }
+  },
+  {
+   "kod": "tutun",
+   "ad": "Tütün mamulü üreticisi",
+   "profil": {
+    "sirket_turu": "as",
+    "faaliyet": "tutun",
+    "calisan": 900,
+    "ciro": "buyuk",
+    "kisisel_veri": true,
+    "ozel_veri": false,
+    "b2c": true,
+    "e_ticaret": false,
+    "icerik_barindirma": false,
+    "halka_acik": false,
+    "masak": false,
+    "bagimsiz_denetim": true,
+    "lisanslar": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "halka_acik",
+   "ad": "Borsada işlem gören hizmet şirketi",
+   "profil": {
+    "sirket_turu": "as",
+    "faaliyet": "hizmet",
+    "calisan": 400,
+    "ciro": "buyuk",
+    "kisisel_veri": true,
+    "ozel_veri": false,
+    "b2c": false,
+    "e_ticaret": false,
+    "icerik_barindirma": false,
+    "halka_acik": true,
+    "masak": false,
+    "bagimsiz_denetim": true,
+    "lisanslar": []
+   }
+  },
+  {
+   "kod": "banka",
+   "ad": "Banka",
+   "profil": {
+    "sirket_turu": "as",
+    "faaliyet": "finans",
+    "calisan": 4000,
+    "ciro": "buyuk",
+    "kisisel_veri": true,
+    "ozel_veri": false,
+    "b2c": true,
+    "e_ticaret": false,
+    "icerik_barindirma": false,
+    "halka_acik": true,
+    "masak": true,
+    "bagimsiz_denetim": true,
+    "lisanslar": [
+     "banka"
+    ]
+   }
+  },
+  {
+   "kod": "odeme",
+   "ad": "Ödeme kuruluşu",
+   "profil": {
+    "sirket_turu": "as",
+    "faaliyet": "finans",
+    "calisan": 150,
+    "ciro": "orta",
+    "kisisel_veri": true,
+    "ozel_veri": false,
+    "b2c": true,
+    "e_ticaret": false,
+    "icerik_barindirma": false,
+    "halka_acik": false,
+    "masak": true,
+    "bagimsiz_denetim": false,
+    "lisanslar": [
+     "odeme"
+    ]
+   }
+  },
+  {
+   "kod": "mikro",
+   "ad": "Şahıs işletmesi (mikro ölçek)",
+   "profil": {
+    "sirket_turu": "sahis",
+    "faaliyet": "hizmet",
+    "calisan": 2,
+    "ciro": "mikro",
+    "kisisel_veri": true,
+    "ozel_veri": false,
+    "b2c": false,
+    "e_ticaret": false,
+    "icerik_barindirma": false,
+    "halka_acik": false,
+    "masak": false,
+    "bagimsiz_denetim": false,
+    "lisanslar": []
+   }
+  }
+ ],
+ "sablonlar": [
+  {
+   "kod": "5411-banka",
+   "baslik": "Bankacılık faaliyeti izni",
+   "hukum": "Mevduat toplama ve 5411 kapsamındaki bankacılık faaliyetleri izin almaksızın yapılamaz.",
+   "alan": "lisans",
+   "kurum": "BDDK",
+   "kurum_adi": "Bankacılık Düzenleme Kurulu",
+   "dayanak": "5411 sayılı Bankacılık Kanunu",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "banka"
+    ]
+   }
+  },
+  {
+   "kod": "5651-log",
+   "baslik": "Trafik bilgisi saklama",
+   "hukum": "Yer ve erişim sağlayıcılar, kanunda yazılı trafik bilgilerini süreyle saklar ve gizliliğini korur.",
+   "alan": "dijital",
+   "kurum": "BTK",
+   "kurum_adi": "Bilgi Teknolojileri Kurumu",
+   "dayanak": "5651 sayılı Kanun m.3, m.5",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "icerik_barindirma": true
+   }
+  },
+  {
+   "kod": "5651-yer",
+   "baslik": "Yer sağlayıcılık yükümlülükleri",
+   "hukum": "Yer sağlayıcı, yer sağladığı içeriği kontrol etmekle yükümlü değildir; hukuka aykırılığı bildirilen içeriğe erişimi keser ve bilgileri saklar.",
+   "alan": "dijital",
+   "kurum": "BTK",
+   "kurum_adi": "Bilgi Teknolojileri Kurumu",
+   "dayanak": "5651 sayılı Kanun m.5",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "icerik_barindirma": true
+   }
+  },
+  {
+   "kod": "6493-odeme",
+   "baslik": "Ödeme hizmeti lisansı ve faaliyet izni",
+   "hukum": "Ödeme hizmeti ve elektronik para ihracı, BDDK’dan alınan izin olmadan yürütülemez; asgari sermaye ve güvence hesabı tutulur.",
+   "alan": "lisans",
+   "kurum": "BDDK",
+   "kurum_adi": "Bankacılık Düzenleme Kurulu",
+   "dayanak": "6493 sayılı Kanun",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "odeme"
+    ]
+   }
+  },
+  {
+   "kod": "6563-bilgi",
+   "baslik": "E-ticaret bilgi yükümlülüğü",
+   "hukum": "Hizmet sağlayıcı, kimlik, iletişim, vergi kimliği ve sözleşmenin basamaklarını kolay erişilir biçimde sunar.",
+   "alan": "dijital",
+   "kurum": "GTB",
+   "kurum_adi": "Ticaret Bakanlığı",
+   "dayanak": "6563 sayılı Kanun m.3",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "e_ticaret": true
+   }
+  },
+  {
+   "kod": "6563-haksiz",
+   "baslik": "Haksız ticari uygulama yasağı (e-ticaret)",
+   "hukum": "Aracı ve hizmet sağlayıcı, haksız ticari uygulama sayılan sıralama, etiket ve zorlama fiillerinden kaçınır.",
+   "alan": "dijital",
+   "kurum": "GTB",
+   "kurum_adi": "Ticaret Bakanlığı",
+   "dayanak": "6563 sayılı Kanun m.13 (değişik)",
+   "oncelik": "orta",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "e_ticaret": true
+   }
+  },
+  {
+   "kod": "acil-durum",
+   "baslik": "Acil durum planı",
+   "hukum": "İşveren acil durumları belirler, tahliye ve tatbikat planını hazırlar.",
+   "alan": "isg",
+   "kurum": "ÇSGB",
+   "kurum_adi": "Çalışma ve Sosyal Güvenlik",
+   "dayanak": "6331 sayılı İSGK m.11",
+   "oncelik": "yuksek",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "min_calisan": 1
+   }
+  },
+  {
+   "kod": "ambalaj",
+   "baslik": "Ambalaj atığı yükümlülüğü",
+   "hukum": "Piyasaya ambalajlı ürün sürenler kayıt, beyan ve geri kazanım yükümlülüğüne tabidir.",
+   "alan": "cevre",
+   "kurum": "ÇŞİDB",
+   "kurum_adi": "Çevre, Şehircilik ve İklim",
+   "dayanak": "Ambalaj Atıklarının Kontrolü Yönetmeliği",
+   "oncelik": "orta",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "e_ticaret": true
+   }
+  },
+  {
+   "kod": "atik-beyan",
+   "baslik": "Atık beyanı ve MOTAT",
+   "hukum": "Atık üreticisi, beyanlarını Entegre Çevre Bilgi Sistemi üzerinden süresinde verir.",
+   "alan": "cevre",
+   "kurum": "ÇŞİDB",
+   "kurum_adi": "Çevre, Şehircilik ve İklim",
+   "dayanak": "2872 sayılı Kanun; Atık Yönetimi Yönetmeliği",
+   "oncelik": "yuksek",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "uretim": true
+   }
+  },
+  {
+   "kod": "bagimsiz-denetim",
+   "baslik": "Bağımsız denetime tabi olma",
+   "hukum": "Eşikleri aşan veya kanunen kapsama alınan şirketler finansal tablolarını bağımsız denetime sunar.",
+   "alan": "sirket",
+   "kurum": "KGK",
+   "kurum_adi": "Kamu Gözetimi Kurumu",
+   "dayanak": "6102 sayılı TTK m.397; bağımsız denetim eşik kararı",
+   "oncelik": "kritik",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "bagimsiz_denetim": true
+   }
+  },
+  {
+   "kod": "bddk-uyum",
+   "baslik": "BDDK bilgi sistemleri ve uyum",
+   "hukum": "Ödeme ve elektronik para kuruluşları bilgi sistemleri, iç kontrol ve uyum fonksiyonunu tesis eder.",
+   "alan": "lisans",
+   "kurum": "BDDK",
+   "kurum_adi": "Bankacılık Düzenleme Kurulu",
+   "dayanak": "6493 sayılı Kanun; BDDK yönetmelikleri",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "odeme",
+     "banka"
+    ]
+   }
+  },
+  {
+   "kod": "bes-otomatik",
+   "baslik": "Otomatik BES katılımı",
+   "hukum": "İşveren, kapsamındaki çalışanları otomatik katılım sistemine dahil eder.",
+   "alan": "is",
+   "kurum": "SGK",
+   "kurum_adi": "Sosyal Güvenlik Kurumu",
+   "dayanak": "4632 sayılı Kanun; otomatik katılım tebliği",
+   "oncelik": "orta",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "min_calisan": 5
+   }
+  },
+  {
+   "kod": "btk-5809",
+   "baslik": "Elektronik haberleşme yetkilendirmesi",
+   "hukum": "Elektronik haberleşme hizmeti BTK yetkilendirmesi olmadan sunulamaz.",
+   "alan": "lisans",
+   "kurum": "BTK",
+   "kurum_adi": "Bilgi Teknolojileri Kurumu",
+   "dayanak": "5809 sayılı Kanun",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "telekom"
+    ]
+   }
+  },
+  {
+   "kod": "ced",
+   "baslik": "Çevresel etki değerlendirmesi",
+   "hukum": "Ek-1 ve Ek-2 kapsamındaki projeler ÇED olumlu / gerekli değildir kararı olmadan başlatılamaz.",
+   "alan": "cevre",
+   "kurum": "ÇŞİDB",
+   "kurum_adi": "Çevre, Şehircilik ve İklim",
+   "dayanak": "2872 sayılı Kanun m.10; ÇED Yönetmeliği",
+   "oncelik": "kritik",
+   "teslim_turu": "kurulus",
+   "kosullar": {
+    "faaliyet_ic": [
+     "uretim",
+     "insaat",
+     "enerji"
+    ]
+   }
+  },
+  {
+   "kod": "cevre-izin",
+   "baslik": "Çevre izni veya çevre izin muafiyeti",
+   "hukum": "Kapsamdaki tesisler çevre izni / çevre izin ve lisans sürecine tabiidir.",
+   "alan": "cevre",
+   "kurum": "ÇŞİDB",
+   "kurum_adi": "Çevre, Şehircilik ve İklim",
+   "dayanak": "2872 sayılı Çevre Kanunu; Çevre İzin Yönetmeliği",
+   "oncelik": "kritik",
+   "teslim_turu": "kurulus",
+   "kosullar": {
+    "uretim": true
+   }
+  },
+  {
+   "kod": "damga",
+   "baslik": "Damga vergisi",
+   "hukum": "Kanunda yazılı kâğıtlar damga vergisine tabidir; elektronik belgelerde e-damga usulü izlenir.",
+   "alan": "vergi",
+   "kurum": "GİB",
+   "kurum_adi": "Gelir İdaresi",
+   "dayanak": "488 sayılı Damga Vergisi Kanunu",
+   "oncelik": "orta",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {}
+  },
+  {
+   "kod": "e-arsiv",
+   "baslik": "e-Arşiv fatura",
+   "hukum": "e-Fatura kapsamındakiler, e-Fatura uygulamasına kayıtlı olmayanlara e-Arşiv fatura düzenler.",
+   "alan": "vergi",
+   "kurum": "GİB",
+   "kurum_adi": "Gelir İdaresi",
+   "dayanak": "VUK e-Arşiv Tebliği",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "min_ciro": "kucuk"
+   }
+  },
+  {
+   "kod": "e-defter",
+   "baslik": "e-Defter ve berat yükleme",
+   "hukum": "e-Defter kapsamındaki mükellef yevmiye ve kebiri elektronik tutar, beratları süresinde yükler.",
+   "alan": "vergi",
+   "kurum": "GİB",
+   "kurum_adi": "Gelir İdaresi",
+   "dayanak": "VUK e-Defter Genel Tebliği",
+   "oncelik": "kritik",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "min_ciro": "orta"
+   }
+  },
+  {
+   "kod": "e-fatura",
+   "baslik": "e-Fatura uygulaması",
+   "hukum": "GİB’in belirlediği ciro ve sektör eşiklerini aşan mükellefler e-Fatura’ya geçer; alıcı da kapsamdaysa e-fatura kesilir.",
+   "alan": "vergi",
+   "kurum": "GİB",
+   "kurum_adi": "Gelir İdaresi",
+   "dayanak": "213 sayılı VUK Genel Tebliği (e-Belge)",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "min_ciro": "kucuk"
+   }
+  },
+  {
+   "kod": "e-fatura-eticaret",
+   "baslik": "e-Fatura (e-ticaret)",
+   "hukum": "İnternet üzerinden mal ve hizmet satışı yapanlar, tebliğdeki eşiklere bakılmaksızın e-Fatura kapsamına alınabilir.",
+   "alan": "vergi",
+   "kurum": "GİB",
+   "kurum_adi": "Gelir İdaresi",
+   "dayanak": "VUK e-Belge tebliğleri",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "e_ticaret": true
+   }
+  },
+  {
+   "kod": "e-irsaliye",
+   "baslik": "e-İrsaliye",
+   "hukum": "Kapsama alınan mükellefler sevk irsaliyesini e-İrsaliye olarak düzenler.",
+   "alan": "vergi",
+   "kurum": "GİB",
+   "kurum_adi": "Gelir İdaresi",
+   "dayanak": "VUK e-İrsaliye Tebliği",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "uretim": true
+   }
+  },
+  {
+   "kod": "eh-abone-kimlik",
+   "baslik": "Abonelikte kimlik doğrulama",
+   "hukum": "Abonelik sözleşmesi kurulurken başvuru sahibinin kimliği yönetmelikte gösterilen yöntemlerle doğrulanır; doğrulanmadan abonelik tesis edilemez.",
+   "alan": "telekom",
+   "kurum": "BTK",
+   "kurum_adi": "Bilgi Teknolojileri Kurumu",
+   "dayanak": "5809 sayılı Kanun m.50; Kimlik Doğrulama Yönetmeliği",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "telekom"
+    ]
+   }
+  },
+  {
+   "kod": "eh-abonelik-sozlesme",
+   "baslik": "Abonelik sözleşmesi ve bilgilendirme",
+   "hukum": "Abonelik sözleşmeleri yönetmelikte belirlenen asgari unsurları içerir; abone, tarife, süre, cayma ve fesih koşulları hakkında önceden bilgilendirilir.",
+   "alan": "telekom",
+   "kurum": "BTK",
+   "kurum_adi": "Bilgi Teknolojileri Kurumu",
+   "dayanak": "5809 sayılı Kanun m.47-50; Tüketici Hakları Yönetmeliği",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "telekom"
+    ]
+   }
+  },
+  {
+   "kod": "eh-acil-cagri",
+   "baslik": "Acil yardım çağrı hizmetleri",
+   "hukum": "İşletmeciler acil yardım çağrılarını ücretsiz iletir ve çağrıya ilişkin konum/abone bilgisini yetkili merkezlere sağlar.",
+   "alan": "telekom",
+   "kurum": "BTK",
+   "kurum_adi": "Bilgi Teknolojileri Kurumu",
+   "dayanak": "5809 sayılı Kanun m.34; Acil Yardım Çağrı Hizmetleri Yönetmeliği",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "telekom"
+    ]
+   }
+  },
+  {
+   "kod": "eh-erisim-arabaglanti",
+   "baslik": "Erişim ve arabağlantı yükümlülükleri",
+   "hukum": "Erişim ve arabağlantı talepleri makul ve ayrımcı olmayan koşullarla karşılanır; etkin piyasa gücüne sahip işletmeciler için ek yükümlülükler uygulanır.",
+   "alan": "telekom",
+   "kurum": "BTK",
+   "kurum_adi": "Bilgi Teknolojileri Kurumu",
+   "dayanak": "5809 sayılı Kanun m.17-20",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "telekom"
+    ]
+   }
+  },
+  {
+   "kod": "eh-faturalama-itiraz",
+   "baslik": "Faturalandırma şeffaflığı ve itiraz süreci",
+   "hukum": "Faturalar ayrıntılı ve anlaşılır düzenlenir; abonenin fatura itirazları yönetmelikte öngörülen sürelerde sonuçlandırılır.",
+   "alan": "telekom",
+   "kurum": "BTK",
+   "kurum_adi": "Bilgi Teknolojileri Kurumu",
+   "dayanak": "Tüketici Hakları Yönetmeliği",
+   "oncelik": "orta",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "telekom"
+    ]
+   }
+  },
+  {
+   "kod": "eh-hizmet-kalitesi",
+   "baslik": "Hizmet kalitesi ölçüm ve raporlama",
+   "hukum": "İşletmeciler yönetmelikte belirlenen hizmet kalitesi ölçütlerini ölçer ve sonuçları BTK'ya periyodik olarak raporlar.",
+   "alan": "telekom",
+   "kurum": "BTK",
+   "kurum_adi": "Bilgi Teknolojileri Kurumu",
+   "dayanak": "Hizmet Kalitesi Yönetmeliği",
+   "oncelik": "orta",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "lisans_ic": [
+     "telekom"
+    ]
+   }
+  },
+  {
+   "kod": "eh-idari-ucret",
+   "baslik": "Yıllık idari ücret ve kullanım hakkı ücreti",
+   "hukum": "İşletmeciler, net satışları üzerinden hesaplanan yıllık idari ücreti ve varsa kullanım hakkı ücretlerini süresinde BTK'ya öder.",
+   "alan": "telekom",
+   "kurum": "BTK",
+   "kurum_adi": "Bilgi Teknolojileri Kurumu",
+   "dayanak": "5809 sayılı Kanun m.11; Yetkilendirme Yönetmeliği",
+   "oncelik": "yuksek",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "lisans_ic": [
+     "telekom"
+    ]
+   }
+  },
+  {
+   "kod": "eh-numara-tasima",
+   "baslik": "Numara taşınabilirliği",
+   "hukum": "Abonenin numarasını başka işletmeciye taşıma talebi yönetmelikte öngörülen süre ve usulde karşılanır; taşıma engellenemez.",
+   "alan": "telekom",
+   "kurum": "BTK",
+   "kurum_adi": "Bilgi Teknolojileri Kurumu",
+   "dayanak": "5809 sayılı Kanun m.32; Numara Taşınabilirliği Yönetmeliği",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "telekom"
+    ]
+   }
+  },
+  {
+   "kod": "eh-sebeke-guvenlik",
+   "baslik": "Şebeke ve bilgi güvenliği tedbirleri",
+   "hukum": "İşletmeciler şebeke ve bilgi güvenliğini sağlamak üzere risk yönetimi kurar, tedbir alır ve güvenlik ihlallerini BTK'ya bildirir.",
+   "alan": "telekom",
+   "kurum": "BTK",
+   "kurum_adi": "Bilgi Teknolojileri Kurumu",
+   "dayanak": "5809 sayılı Kanun m.12; Şebeke ve Bilgi Güvenliği Yönetmeliği",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "telekom"
+    ]
+   }
+  },
+  {
+   "kod": "eh-tarife-onay",
+   "baslik": "Tarife bildirimi ve onayı",
+   "hukum": "İşletmeciler tarifelerini mevzuata uygun belirler; onay veya bildirime tabi tarifeler BTK'ya sunulur ve abonelere duyurulur.",
+   "alan": "telekom",
+   "kurum": "BTK",
+   "kurum_adi": "Bilgi Teknolojileri Kurumu",
+   "dayanak": "5809 sayılı Kanun m.13-14",
+   "oncelik": "orta",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "lisans_ic": [
+     "telekom"
+    ]
+   }
+  },
+  {
+   "kod": "eh-trafik-konum",
+   "baslik": "Trafik ve konum verisinin işlenmesi ve saklanması",
+   "hukum": "Trafik ve konum verileri yalnız mevzuatta öngörülen amaç ve sürelerle işlenir ve saklanır; süre sonunda silinir veya anonim hale getirilir.",
+   "alan": "telekom",
+   "kurum": "BTK",
+   "kurum_adi": "Bilgi Teknolojileri Kurumu",
+   "dayanak": "5809 sayılı Kanun m.51; EH Sektöründe Kişisel Verilerin İşlenmesi Yönetmeliği",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "telekom"
+    ]
+   }
+  },
+  {
+   "kod": "eh-yasal-dinleme",
+   "baslik": "Yetkili mercilere teknik destek yükümlülüğü",
+   "hukum": "İşletmeciler, mevzuatta öngörülen hallerde yetkili mercilerin taleplerini karşılayacak teknik altyapıyı kurar ve işletir.",
+   "alan": "telekom",
+   "kurum": "BTK",
+   "kurum_adi": "Bilgi Teknolojileri Kurumu",
+   "dayanak": "5809 sayılı Kanun m.6, m.60",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "telekom"
+    ]
+   }
+  },
+  {
+   "kod": "eh-yetkilendirme-bildirim",
+   "baslik": "Elektronik haberleşme yetkilendirmesi (bildirim / kullanım hakkı)",
+   "hukum": "Elektronik haberleşme hizmeti sunmak isteyen işletmeciler, hizmet türüne göre BTK'ya bildirimde bulunur veya kullanım hakkı alır; yetkilendirme kapsamı dışında hizmet sunulamaz.",
+   "alan": "telekom",
+   "kurum": "BTK",
+   "kurum_adi": "Bilgi Teknolojileri Kurumu",
+   "dayanak": "5809 sayılı Kanun m.8-9; Yetkilendirme Yönetmeliği",
+   "oncelik": "kritik",
+   "teslim_turu": "kurulus",
+   "kosullar": {
+    "lisans_ic": [
+     "telekom"
+    ]
+   }
+  },
+  {
+   "kod": "engelli-kota",
+   "baslik": "Engelli işçi çalışma yükümlülüğü",
+   "hukum": "50 veya daha fazla işçi çalıştıran özel sektör işyerleri %3 oranında engelli işçi çalıştırır.",
+   "alan": "is",
+   "kurum": "ÇSGB",
+   "kurum_adi": "Çalışma ve Sosyal Güvenlik",
+   "dayanak": "4857 sayılı İş K. m.30",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "min_calisan": 50
+   }
+  },
+  {
+   "kod": "epdk",
+   "baslik": "Elektrik piyasası lisansı",
+   "hukum": "Üretim, dağıtım, tedarik ve toptan satış faaliyetleri EPDK lisansına tabidir.",
+   "alan": "lisans",
+   "kurum": "EPDK",
+   "kurum_adi": "Enerji Piyasası Kurulu",
+   "dayanak": "6446 sayılı Elektrik Piyasası Kanunu",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "elektrik"
+    ]
+   }
+  },
+  {
+   "kod": "esit-davranma",
+   "baslik": "Eşit davranma borcu",
+   "hukum": "İşveren, esaslı neden olmadıkça tam/kısmi, belirsiz/belirli süreli işçi arasında ayrım yapamaz.",
+   "alan": "is",
+   "kurum": "ÇSGB",
+   "kurum_adi": "Çalışma ve Sosyal Güvenlik",
+   "dayanak": "4857 sayılı İş K. m.5",
+   "oncelik": "izleme",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "min_calisan": 1
+   }
+  },
+  {
+   "kod": "etbis",
+   "baslik": "ETBIS kaydı",
+   "hukum": "Elektronik ticaret hizmet sağlayıcı ve aracıları ETBIS’e kayıt olur, değişiklikleri bildirir.",
+   "alan": "dijital",
+   "kurum": "GTB",
+   "kurum_adi": "Ticaret Bakanlığı",
+   "dayanak": "6563 sayılı Kanun; ETBIS Yönetmeliği",
+   "oncelik": "kritik",
+   "teslim_turu": "kurulus",
+   "kosullar": {
+    "e_ticaret": true
+   }
+  },
+  {
+   "kod": "fazla-mesai",
+   "baslik": "Fazla çalışma usulü",
+   "hukum": "Fazla çalışma yılda 270 saati aşamaz; onay alınır, zamlı ücret veya serbest zaman uygulanır.",
+   "alan": "is",
+   "kurum": "ÇSGB",
+   "kurum_adi": "Çalışma ve Sosyal Güvenlik",
+   "dayanak": "4857 sayılı İş K. m.41–43",
+   "oncelik": "orta",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "min_calisan": 1
+   }
+  },
+  {
+   "kod": "fiyat-etiket",
+   "baslik": "Fiyat etiketi",
+   "hukum": "Perakende satışa sunulan malların üzerine veya yakınına fiyat etiketi konulur.",
+   "alan": "tuketici",
+   "kurum": "GTB",
+   "kurum_adi": "Ticaret Bakanlığı",
+   "dayanak": "6502 sayılı TKHK m.54; Fiyat Etiketi Yönetmeliği",
+   "oncelik": "orta",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "b2c": true
+   }
+  },
+  {
+   "kod": "gida-5996",
+   "baslik": "Gıda işletmesi kaydı ve hijyen",
+   "hukum": "Gıda işletmeleri kayıt veya onay alır; izlenebilirlik ve hijyen kurallarına uyar.",
+   "alan": "cevre",
+   "kurum": "Tarım",
+   "kurum_adi": "Tarım ve Orman Bakanlığı",
+   "dayanak": "5996 sayılı Kanun",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "faaliyet_ic": [
+     "gida"
+    ]
+   }
+  },
+  {
+   "kod": "gvk-beyan",
+   "baslik": "Gelir vergisi beyannamesi",
+   "hukum": "Şahıs işletmesi, ticari kazancı gelir vergisi beyannamesi ile beyan eder.",
+   "alan": "vergi",
+   "kurum": "GİB",
+   "kurum_adi": "Gelir İdaresi",
+   "dayanak": "193 sayılı GVK",
+   "oncelik": "kritik",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "legal_form": [
+     "sahis"
+    ]
+   }
+  },
+  {
+   "kod": "internet-bilgilendirme",
+   "baslik": "Yer sağlayıcı bilgilendirme ve iletişim kanalı",
+   "hukum": "Yer sağlayıcılar tanıtıcı bilgilerini ve başvuru kanalını kullanıcıların erişebileceği biçimde yayımlar.",
+   "alan": "dijital",
+   "kurum": "BTK",
+   "kurum_adi": "Bilgi Teknolojileri Kurumu",
+   "dayanak": "5651 sayılı Kanun; İnternet Ortamında Yapılan Yayınların Düzenlenmesine Dair Usul ve Esaslar Hakkında Yönetmelik",
+   "oncelik": "orta",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "icerik_barindirma": true
+   }
+  },
+  {
+   "kod": "internet-icerik-kaldirma",
+   "baslik": "İçerik kaldırma ve erişim engelleme kararlarının uygulanması",
+   "hukum": "Yer ve erişim sağlayıcılar, yetkili merci kararlarını mevzuatta öngörülen sürede uygular ve sonucu bildirir.",
+   "alan": "dijital",
+   "kurum": "BTK",
+   "kurum_adi": "Bilgi Teknolojileri Kurumu",
+   "dayanak": "5651 sayılı Kanun m.8, m.9",
+   "oncelik": "kritik",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "icerik_barindirma": true
+   }
+  },
+  {
+   "kod": "is-kazasi",
+   "baslik": "İş kazası ve meslek hastalığı bildirimi",
+   "hukum": "İş kazası üç iş günü içinde SGK’ya; iş kazası ve meslek hastalığı ayrıca ÇSGB’ye bildirilir.",
+   "alan": "isg",
+   "kurum": "SGK",
+   "kurum_adi": "Sosyal Güvenlik Kurumu",
+   "dayanak": "6331 sayılı İSGK m.14; 5510 sayılı Kanun m.13",
+   "oncelik": "kritik",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "min_calisan": 1
+   }
+  },
+  {
+   "kod": "is-sozlesmesi",
+   "baslik": "Yazılı iş sözleşmesi veya çalışma belgesi",
+   "hukum": "Süresi bir yıl ve daha fazla olan iş sözleşmeleri yazılı yapılır; yazılı sözleşme yoksa en geç iki ay içinde çalışma koşullarını gösteren belge verilir.",
+   "alan": "is",
+   "kurum": "ÇSGB",
+   "kurum_adi": "Çalışma ve Sosyal Güvenlik",
+   "dayanak": "4857 sayılı İş K. m.8",
+   "oncelik": "yuksek",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "min_calisan": 1
+   }
+  },
+  {
+   "kod": "ise-giris",
+   "baslik": "SGK işe giriş bildirgesi",
+   "hukum": "Sigortalı, işe başlamadan önce (inşaat/tarımda kanuni istisnalar saklı) işe girişle bildirilir.",
+   "alan": "is",
+   "kurum": "SGK",
+   "kurum_adi": "Sosyal Güvenlik Kurumu",
+   "dayanak": "5510 sayılı Kanun m.8",
+   "oncelik": "kritik",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "min_calisan": 1
+   }
+  },
+  {
+   "kod": "isg-egitim",
+   "baslik": "Çalışan İSG eğitimi",
+   "hukum": "Çalışanlara işe başlamadan önce ve periyodik İSG eğitimi verilir; belgelenir.",
+   "alan": "isg",
+   "kurum": "ÇSGB",
+   "kurum_adi": "Çalışma ve Sosyal Güvenlik",
+   "dayanak": "6331 sayılı İSGK m.17; Eğitim Yönetmeliği",
+   "oncelik": "kritik",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "min_calisan": 1
+   }
+  },
+  {
+   "kod": "isg-kurul",
+   "baslik": "İş sağlığı ve güvenliği kurulu",
+   "hukum": "50 ve daha fazla çalışanın bulunduğu ve altı aydan fazla süren işlerde İSG kurulu kurulur.",
+   "alan": "isg",
+   "kurum": "ÇSGB",
+   "kurum_adi": "Çalışma ve Sosyal Güvenlik",
+   "dayanak": "6331 sayılı İSGK m.22",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "min_calisan": 50
+   }
+  },
+  {
+   "kod": "isg-risk",
+   "baslik": "İSG risk değerlendirmesi",
+   "hukum": "İşveren, işyerinin tehlike sınıfına uygun risk değerlendirmesini yaptırır ve güncel tutar.",
+   "alan": "isg",
+   "kurum": "ÇSGB",
+   "kurum_adi": "Çalışma ve Sosyal Güvenlik",
+   "dayanak": "6331 sayılı İSGK m.10; Risk Değerlendirmesi Yönetmeliği",
+   "oncelik": "kritik",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "min_calisan": 1
+   }
+  },
+  {
+   "kod": "issizlik-prim",
+   "baslik": "İşsizlik sigortası primi",
+   "hukum": "İşsizlik sigortası primi işçi-işveren-devlet payları ile tahsil edilir.",
+   "alan": "is",
+   "kurum": "SGK",
+   "kurum_adi": "Sosyal Güvenlik Kurumu",
+   "dayanak": "4447 sayılı Kanun",
+   "oncelik": "yuksek",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "min_calisan": 1
+   }
+  },
+  {
+   "kod": "isyeri-hekimi",
+   "baslik": "İşyeri hekimi ve İSG uzmanı",
+   "hukum": "Tehlike sınıfı ve çalışan sayısına göre işyeri hekimi ile iş güvenliği uzmanı görevlendirilir veya OSGB’den hizmet alınır.",
+   "alan": "isg",
+   "kurum": "ÇSGB",
+   "kurum_adi": "Çalışma ve Sosyal Güvenlik",
+   "dayanak": "6331 sayılı İSGK m.6; İSG Hizmetleri Yönetmeliği",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "min_calisan": 1
+   }
+  },
+  {
+   "kod": "isyeri-vergi",
+   "baslik": "İşyeri bildirimi ve yoklama",
+   "hukum": "İşe başlama, adres ve faaliyet değişiklikleri vergi dairesine bildirilir.",
+   "alan": "vergi",
+   "kurum": "GİB",
+   "kurum_adi": "Gelir İdaresi",
+   "dayanak": "213 sayılı VUK m.153 vd.",
+   "oncelik": "yuksek",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {}
+  },
+  {
+   "kod": "kdv-beyan",
+   "baslik": "KDV beyannamesi",
+   "hukum": "KDV mükellefi, dönemsel KDV beyannamesini süresinde verir.",
+   "alan": "vergi",
+   "kurum": "GİB",
+   "kurum_adi": "Gelir İdaresi",
+   "dayanak": "3065 sayılı KDVK m.40–46",
+   "oncelik": "kritik",
+   "teslim_turu": "periyodik",
+   "kosullar": {}
+  },
+  {
+   "kod": "kidem",
+   "baslik": "Kıdem ve ihbar tazminatı rezervi",
+   "hukum": "Kanuni fesih hallerinde kıdem ve ihbar hesaplanır; bir yıllık kıdem şartı ve 30 günlük tavan izlenir.",
+   "alan": "is",
+   "kurum": "ÇSGB",
+   "kurum_adi": "Çalışma ve Sosyal Güvenlik",
+   "dayanak": "4857 sayılı İş K. m.17, geçici m.6; 1475 m.14",
+   "oncelik": "orta",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "min_calisan": 1
+   }
+  },
+  {
+   "kod": "kkd",
+   "baslik": "Kişisel koruyucu donanım",
+   "hukum": "Riskin kaynağında yok edilemediği işlerde uygun KKD temin edilir ve kullanımı denetlenir.",
+   "alan": "isg",
+   "kurum": "ÇSGB",
+   "kurum_adi": "Çalışma ve Sosyal Güvenlik",
+   "dayanak": "6331 sayılı İSGK m.5; KKD Yönetmeliği",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "uretim": true
+   }
+  },
+  {
+   "kod": "koop-1163",
+   "baslik": "Kooperatif organları ve tescil",
+   "hukum": "Kooperatif, 1163 sayılı Kanun uyarınca zorunlu organlarını kurar ve sicile tescil ettirir.",
+   "alan": "sirket",
+   "kurum": "GTB",
+   "kurum_adi": "Ticaret Bakanlığı",
+   "dayanak": "1163 sayılı Kooperatifler Kanunu",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "legal_form": [
+     "kooperatif"
+    ]
+   }
+  },
+  {
+   "kod": "kvk-beyan",
+   "baslik": "Kurumlar vergisi beyannamesi",
+   "hukum": "Sermaye şirketleri kurumlar vergisi beyannamesini kanuni sürede verir ve tahakkuku öder.",
+   "alan": "vergi",
+   "kurum": "GİB",
+   "kurum_adi": "Gelir İdaresi",
+   "dayanak": "5520 sayılı KVK m.14–32",
+   "oncelik": "kritik",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "legal_form": [
+     "as",
+     "ltd",
+     "kooperatif",
+     "sube"
+    ]
+   }
+  },
+  {
+   "kod": "kvkk-12",
+   "baslik": "Veri güvenliği tedbirleri",
+   "hukum": "Veri sorumlusu, hukuka aykırı işleme ve erişimi önlemek için uygun teknik ve idari tedbirleri alır.",
+   "alan": "kvkk",
+   "kurum": "KVKK",
+   "kurum_adi": "Kişisel Verileri Koruma Kurumu",
+   "dayanak": "6698 sayılı Kanun m.12",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "kisisel_veri": true
+   }
+  },
+  {
+   "kod": "kvkk-aktarim",
+   "baslik": "Yurt dışına veri aktarımı",
+   "hukum": "Yurt dışına aktarım ancak m.9’daki yollardan biriyle (yeterlilik, uygun güvence, istisna) yapılır.",
+   "alan": "kvkk",
+   "kurum": "KVKK",
+   "kurum_adi": "Kişisel Verileri Koruma Kurumu",
+   "dayanak": "6698 sayılı Kanun m.9",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "kisisel_veri": true
+   }
+  },
+  {
+   "kod": "kvkk-aydinlatma",
+   "baslik": "Aydınlatma yükümlülüğü",
+   "hukum": "Veri sorumlusu, kişisel verileri işlerken ilgili kişiyi 10. maddedeki unsurlarla bilgilendirir.",
+   "alan": "kvkk",
+   "kurum": "KVKK",
+   "kurum_adi": "Kişisel Verileri Koruma Kurumu",
+   "dayanak": "6698 sayılı Kanun m.10",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "kisisel_veri": true
+   }
+  },
+  {
+   "kod": "kvkk-basvuru",
+   "baslik": "İlgili kişi başvurusu",
+   "hukum": "İlgili kişi başvuruları 30 gün içinde sonuçlandırılır; ret gerekçeli bildirilir.",
+   "alan": "kvkk",
+   "kurum": "KVKK",
+   "kurum_adi": "Kişisel Verileri Koruma Kurumu",
+   "dayanak": "6698 sayılı Kanun m.11–13",
+   "oncelik": "yuksek",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "kisisel_veri": true
+   }
+  },
+  {
+   "kod": "kvkk-envanter",
+   "baslik": "Kişisel veri işleme envanteri",
+   "hukum": "Veri kategorileri, amaç, alıcı, saklama ve yurt dışı aktarım envanterde tutulur.",
+   "alan": "kvkk",
+   "kurum": "KVKK",
+   "kurum_adi": "Kişisel Verileri Koruma Kurumu",
+   "dayanak": "6698 sayılı Kanun m.16; sicil yönetmeliği",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "kisisel_veri": true
+   }
+  },
+  {
+   "kod": "kvkk-ihlal",
+   "baslik": "Veri ihlali bildirimi",
+   "hukum": "İhlal, Kurula en geç 72 saat içinde; ilgili kişiye gecikmeksizin bildirilir.",
+   "alan": "kvkk",
+   "kurum": "KVKK",
+   "kurum_adi": "Kişisel Verileri Koruma Kurumu",
+   "dayanak": "6698 sayılı Kanun m.12/5",
+   "oncelik": "kritik",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "kisisel_veri": true
+   }
+  },
+  {
+   "kod": "kvkk-isleyen",
+   "baslik": "Veri işleyen sözleşmesi",
+   "hukum": "Veri işleyen, talimatlara ve kanuna uygun hareket eder; ilişki sözleşmeyle bağlanır.",
+   "alan": "kvkk",
+   "kurum": "KVKK",
+   "kurum_adi": "Kişisel Verileri Koruma Kurumu",
+   "dayanak": "6698 sayılı Kanun m.12",
+   "oncelik": "orta",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "kisisel_veri": true
+   }
+  },
+  {
+   "kod": "kvkk-ozel",
+   "baslik": "Özel nitelikli verinin işlenmesi",
+   "hukum": "Sağlık, biyometrik, sendika, ceza mahkûmiyeti gibi veriler kural olarak açık rıza veya kanundaki istisnalarla işlenir; yeterli tedbir şarttır.",
+   "alan": "kvkk",
+   "kurum": "KVKK",
+   "kurum_adi": "Kişisel Verileri Koruma Kurumu",
+   "dayanak": "6698 sayılı Kanun m.6",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "ozel_veri": true
+   }
+  },
+  {
+   "kod": "kvkk-riza",
+   "baslik": "Açık rıza ve işleme şartları",
+   "hukum": "Kişisel veri, m.5’teki şartlardan biri yoksa ancak açık rıza ile işlenir; rıza özgür, spesifik ve bilgilendirmeye dayalıdır.",
+   "alan": "kvkk",
+   "kurum": "KVKK",
+   "kurum_adi": "Kişisel Verileri Koruma Kurumu",
+   "dayanak": "6698 sayılı Kanun m.5–6",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "kisisel_veri": true
+   }
+  },
+  {
+   "kod": "kvkk-silme",
+   "baslik": "Silme, yok etme ve anonimleştirme",
+   "hukum": "İşleme sebebi ortadan kalkınca veri resen veya talep üzerine silinir, yok edilir veya anonim hale getirilir.",
+   "alan": "kvkk",
+   "kurum": "KVKK",
+   "kurum_adi": "Kişisel Verileri Koruma Kurumu",
+   "dayanak": "6698 sayılı Kanun m.7",
+   "oncelik": "yuksek",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "kisisel_veri": true
+   }
+  },
+  {
+   "kod": "masak-kyk",
+   "baslik": "Müşterini tanı (KYC) ve kimlik tespiti",
+   "hukum": "Yükümlüler, sürekli iş ilişkisi ve eşik üstü işlemlerde kimlik tespiti yapar, gerçek faydalanıcıyı belirler.",
+   "alan": "mali_suc",
+   "kurum": "MASAK",
+   "kurum_adi": "MASAK",
+   "dayanak": "5549 sayılı Kanun m.3; MASAK Genel Tebliği",
+   "oncelik": "kritik",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "masak": true
+   }
+  },
+  {
+   "kod": "masak-supheli",
+   "baslik": "Şüpheli işlem bildirimi",
+   "hukum": "Yükümlü, aklama veya terörün finansmanı şüphesinde işleme devam etmeden MASAK’a bildirir.",
+   "alan": "mali_suc",
+   "kurum": "MASAK",
+   "kurum_adi": "MASAK",
+   "dayanak": "5549 sayılı Kanun m.4",
+   "oncelik": "kritik",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "masak": true
+   }
+  },
+  {
+   "kod": "masak-uyum",
+   "baslik": "MASAK uyum programı",
+   "hukum": "Belirlenen yükümlüler uyum görevlisi atar, risk politikası ve eğitim programı yürütür.",
+   "alan": "mali_suc",
+   "kurum": "MASAK",
+   "kurum_adi": "MASAK",
+   "dayanak": "5549 sayılı Kanun m.2/2; 17 sayılı yönetmelik",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "masak": true
+   }
+  },
+  {
+   "kod": "muhtasar",
+   "baslik": "Muhtasar ve prim hizmet beyannamesi",
+   "hukum": "Ücret ve vergisi tevkif suretiyle alınan kazançlar ile SGK prim bildirimi MPHB ile verilir.",
+   "alan": "vergi",
+   "kurum": "GİB",
+   "kurum_adi": "Gelir İdaresi",
+   "dayanak": "193 sayılı GVK; 5510 sayılı Kanun",
+   "oncelik": "kritik",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "min_calisan": 1
+   }
+  },
+  {
+   "kod": "rk-4",
+   "baslik": "Rekabeti kısıtlayan anlaşma yasağı",
+   "hukum": "Teşebbüsler arasında rekabeti doğrudan veya dolaylı olarak engelleyen anlaşma ve uyumlu eylemler hukuka aykırıdır.",
+   "alan": "rekabet",
+   "kurum": "RK",
+   "kurum_adi": "Rekabet Kurumu",
+   "dayanak": "4054 sayılı Kanun m.4",
+   "oncelik": "izleme",
+   "teslim_turu": "surekli",
+   "kosullar": {}
+  },
+  {
+   "kod": "rk-6",
+   "baslik": "Hâkim durumun kötüye kullanılmaması",
+   "hukum": "Hâkim durumdaki teşebbüsler bu durumu kötüye kullanamaz. Yükümlülük ciro büyüklüğüne değil, ilgili pazardaki hâkimiyete bağlıdır; küçük bir teşebbüs de dar bir pazarda hâkim olabilir.",
+   "alan": "rekabet",
+   "kurum": "RK",
+   "kurum_adi": "Rekabet Kurumu",
+   "dayanak": "4054 sayılı Kanun m.6",
+   "oncelik": "izleme",
+   "teslim_turu": "surekli",
+   "kosullar": {}
+  },
+  {
+   "kod": "rk-birlesme",
+   "baslik": "Birleşme ve devralma bildirimi",
+   "hukum": "Belirli eşikleri aşan birleşme ve devralmalar, hukuki geçerlilik kazanabilmesi için Rekabet Kurumundan izin alınmasını gerektirir. Eşikler ciro üzerinden 2010/4 sayılı Tebliğ'de belirlenir ve yalnız işlem gerçekleştiğinde değerlendirilir.",
+   "alan": "rekabet",
+   "kurum": "RK",
+   "kurum_adi": "Rekabet Kurumu",
+   "dayanak": "4054 sayılı Kanun m.7; tebliğ 2010/4",
+   "oncelik": "orta",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {}
+  },
+  {
+   "kod": "saglik-gozetim",
+   "baslik": "Sağlık gözetimi",
+   "hukum": "Çalışanlara işe giriş ve periyodik sağlık muayenesi yaptırılır.",
+   "alan": "isg",
+   "kurum": "ÇSGB",
+   "kurum_adi": "Çalışma ve Sosyal Güvenlik",
+   "dayanak": "6331 sayılı İSGK m.15",
+   "oncelik": "yuksek",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "min_calisan": 1
+   }
+  },
+  {
+   "kod": "seddk",
+   "baslik": "Sigortacılık faaliyeti",
+   "hukum": "Sigorta ve bireysel emeklilik faaliyeti SEDDK iznine tabidir.",
+   "alan": "lisans",
+   "kurum": "SEDDK",
+   "kurum_adi": "Sigortacılık Denetleme",
+   "dayanak": "5684 sayılı Sigortacılık Kanunu; 4632 sayılı Kanun",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "sigorta"
+    ]
+   }
+  },
+  {
+   "kod": "sg-denetim-bilgi",
+   "baslik": "Siber güvenlik denetimi ve bilgi verme",
+   "hukum": "Yetkili birimin denetim ve bilgi taleplerine mevzuatta öngörülen sürede ve kapsamda cevap verilir; denetim bulguları giderilir.",
+   "alan": "siber_guvenlik",
+   "kurum": "SGB",
+   "kurum_adi": "Siber Güvenlik Başkanlığı",
+   "dayanak": "7545 sayılı Kanun",
+   "oncelik": "yuksek",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "lisans_ic": [
+     "telekom",
+     "banka",
+     "elektrik",
+     "odeme",
+     "araci_kurum",
+     "sigorta"
+    ]
+   }
+  },
+  {
+   "kod": "sg-kritik-altyapi",
+   "baslik": "Siber güvenlik yükümlülükleri (kritik altyapı)",
+   "hukum": "Kanun kapsamındaki kurum ve işletmeler, Siber Güvenlik Başkanlığınca belirlenen usul ve esaslara uygun olarak siber güvenlik tedbirlerini alır ve sürdürür.",
+   "alan": "siber_guvenlik",
+   "kurum": "SGB",
+   "kurum_adi": "Siber Güvenlik Başkanlığı",
+   "dayanak": "7545 sayılı Siber Güvenlik Kanunu",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "telekom",
+     "banka",
+     "elektrik",
+     "odeme",
+     "araci_kurum",
+     "sigorta"
+    ]
+   }
+  },
+  {
+   "kod": "sg-olay-bildirim",
+   "baslik": "Siber olay bildirimi",
+   "hukum": "Siber güvenlik olayları, mevzuatta öngörülen süre ve biçimde yetkili birime bildirilir; olay kayıtları saklanır.",
+   "alan": "siber_guvenlik",
+   "kurum": "SGB",
+   "kurum_adi": "Siber Güvenlik Başkanlığı",
+   "dayanak": "7545 sayılı Kanun; 177 sayılı CBK",
+   "oncelik": "kritik",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "lisans_ic": [
+     "telekom",
+     "banka",
+     "elektrik",
+     "odeme",
+     "araci_kurum",
+     "sigorta"
+    ]
+   }
+  },
+  {
+   "kod": "sg-tedarik-guvenlik",
+   "baslik": "Siber güvenlikte ürün ve hizmet tedariki kuralları",
+   "hukum": "Kanun kapsamındaki kuruluşlar, siber güvenlik ürün ve hizmetlerini mevzuatta öngörülen onay/yetkilendirme koşullarına uygun olarak tedarik eder.",
+   "alan": "siber_guvenlik",
+   "kurum": "SGB",
+   "kurum_adi": "Siber Güvenlik Başkanlığı",
+   "dayanak": "7545 sayılı Kanun",
+   "oncelik": "orta",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "lisans_ic": [
+     "telekom",
+     "banka",
+     "elektrik",
+     "odeme",
+     "araci_kurum",
+     "sigorta"
+    ]
+   }
+  },
+  {
+   "kod": "sgk-prim",
+   "baslik": "SGK prim tahakkuk ve ödeme",
+   "hukum": "İşveren, primleri kanuni oran ve sürede tahakkuk ettirip öder.",
+   "alan": "is",
+   "kurum": "SGK",
+   "kurum_adi": "Sosyal Güvenlik Kurumu",
+   "dayanak": "5510 sayılı Kanun m.80–88",
+   "oncelik": "kritik",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "min_calisan": 1
+   }
+  },
+  {
+   "kod": "spk-araci",
+   "baslik": "Yatırım kuruluşu yetkilendirmesi",
+   "hukum": "Yatırım hizmet ve faaliyetleri SPK’dan yetki belgesi olmadan sunulamaz.",
+   "alan": "lisans",
+   "kurum": "SPK",
+   "kurum_adi": "Sermaye Piyasası Kurulu",
+   "dayanak": "6362 sayılı SPKn m.37–40",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "araci_kurum"
+    ]
+   }
+  },
+  {
+   "kod": "spk-finansal",
+   "baslik": "Finansal raporlama ve bağımsız denetim",
+   "hukum": "Halka açık ortaklıklar finansal raporlarını TMS/TFRS ve tebliğe uygun açıklar.",
+   "alan": "sermaye",
+   "kurum": "SPK",
+   "kurum_adi": "Sermaye Piyasası Kurulu",
+   "dayanak": "6362 sayılı SPKn m.14, m.16",
+   "oncelik": "kritik",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "halka_acik": true
+   }
+  },
+  {
+   "kod": "spk-genel-kurul",
+   "baslik": "SPK genel kurul usulü",
+   "hukum": "Halka açık ortaklıklarda genel kurul çağrı, vekâlet ve e-GKS yükümlülükleri ayrıca düzenlenir.",
+   "alan": "sermaye",
+   "kurum": "SPK",
+   "kurum_adi": "Sermaye Piyasası Kurulu",
+   "dayanak": "6362 sayılı SPKn; II-30.1 Tebliğ",
+   "oncelik": "yuksek",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "halka_acik": true
+   }
+  },
+  {
+   "kod": "spk-kap",
+   "baslik": "Kamuyu aydınlatma platformu",
+   "hukum": "Halka açık ortaklıklar özel durum açıklamalarını KAP üzerinden süresinde yapar.",
+   "alan": "sermaye",
+   "kurum": "SPK",
+   "kurum_adi": "Sermaye Piyasası Kurulu",
+   "dayanak": "6362 sayılı SPKn m.15; Özel Durumlar Tebliği",
+   "oncelik": "kritik",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "halka_acik": true
+   }
+  },
+  {
+   "kod": "spk-ky",
+   "baslik": "Kurumsal yönetim ilkeleri",
+   "hukum": "Payları borsada işlem gören ortaklıklar kurumsal yönetim tebliğindeki uy veya açıkla rejimine tabidir.",
+   "alan": "sermaye",
+   "kurum": "SPK",
+   "kurum_adi": "Sermaye Piyasası Kurulu",
+   "dayanak": "II-17.1 Kurumsal Yönetim Tebliği",
+   "oncelik": "yuksek",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "halka_acik": true
+   }
+  },
+  {
+   "kod": "sube-tescil",
+   "baslik": "Yabancı şirket şubesi tescili",
+   "hukum": "Türkiye’de şube açan yabancı şirket, şubeyi ticaret siciline tescil ettirir ve kanuni temsilci atar.",
+   "alan": "sirket",
+   "kurum": "GTB",
+   "kurum_adi": "Ticaret Bakanlığı",
+   "dayanak": "6102 sayılı TTK m.262, m.837 vd.",
+   "oncelik": "kritik",
+   "teslim_turu": "kurulus",
+   "kosullar": {
+    "legal_form": [
+     "sube"
+    ]
+   }
+  },
+  {
+   "kod": "telsiz-uygunluk",
+   "baslik": "Telsiz ekipmanlarında uygunluk ve ortak şarj",
+   "hukum": "Piyasaya arz edilen telsiz ekipmanları yönetmeliğe uygunluk değerlendirmesinden geçer, işaretlenir ve kapsamdaki cihazlarda ortak şarj (USB Type-C) şartını karşılar.",
+   "alan": "telekom",
+   "kurum": "BTK",
+   "kurum_adi": "Bilgi Teknolojileri Kurumu",
+   "dayanak": "Telsiz Ekipmanları Yönetmeliği (2014/53/AB)",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "faaliyet_ic": [
+     "uretim",
+     "eticaret",
+     "telekom"
+    ]
+   }
+  },
+  {
+   "kod": "ticari-elektronik",
+   "baslik": "Ticari elektronik ileti onayı",
+   "hukum": "Tüketiciye ticari elektronik ileti, kural olarak önceden alınmış onay ile gönderilir; İYS’ye kaydedilir.",
+   "alan": "dijital",
+   "kurum": "GTB",
+   "kurum_adi": "Ticaret Bakanlığı",
+   "dayanak": "6563 sayılı Kanun m.6; İleti Yönetim Sistemi",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "b2c": true
+   }
+  },
+  {
+   "kod": "titck",
+   "baslik": "Tıbbi cihaz ve ürün kaydı",
+   "hukum": "Tıbbi cihaz ve kozmetik ürünler TİTCK sistemlerine kaydedilmeden piyasaya arz edilemez.",
+   "alan": "lisans",
+   "kurum": "TİTCK",
+   "kurum_adi": "İlaç ve Tıbbi Cihaz Kurumu",
+   "dayanak": "Tıbbi Cihaz Yönetmeliği; 7223 sayılı Kanun",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "faaliyet_ic": [
+     "saglik"
+    ]
+   }
+  },
+  {
+   "kod": "tkhk-ayip",
+   "baslik": "Ayıplı mal ve hizmet",
+   "hukum": "Tüketiciye satılan mal ve hizmet ayıpsız olmalıdır; ayıpta seçimlik haklar tanınır.",
+   "alan": "tuketici",
+   "kurum": "GTB",
+   "kurum_adi": "Ticaret Bakanlığı",
+   "dayanak": "6502 sayılı TKHK m.8–16",
+   "oncelik": "yuksek",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "b2c": true
+   }
+  },
+  {
+   "kod": "tkhk-cayma",
+   "baslik": "Mesafeli sözleşmede cayma hakkı",
+   "hukum": "Tüketici, 14 gün içinde herhangi bir gerekçe göstermeden mesafeli sözleşmeden cayabilir.",
+   "alan": "tuketici",
+   "kurum": "GTB",
+   "kurum_adi": "Ticaret Bakanlığı",
+   "dayanak": "6502 sayılı TKHK m.48; Mesafeli Sözleşmeler Yönetmeliği",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "b2c": true,
+    "e_ticaret": true
+   }
+  },
+  {
+   "kod": "tkhk-garanti",
+   "baslik": "Garanti belgesi ve satış sonrası",
+   "hukum": "Yönetmelikte belirlenen mallar için garanti belgesi düzenlenir; yedek parça ve servis sağlanır.",
+   "alan": "tuketici",
+   "kurum": "GTB",
+   "kurum_adi": "Ticaret Bakanlığı",
+   "dayanak": "6502 sayılı TKHK m.56–58",
+   "oncelik": "orta",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "b2c": true
+   }
+  },
+  {
+   "kod": "tkhk-onbilgi",
+   "baslik": "Ön bilgilendirme",
+   "hukum": "Mesafeli sözleşmede tüketici, sözleşme kurulmadan önce yönetmelikteki hususlarda bilgilendirilir.",
+   "alan": "tuketici",
+   "kurum": "GTB",
+   "kurum_adi": "Ticaret Bakanlığı",
+   "dayanak": "6502 sayılı TKHK m.48",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "b2c": true,
+    "e_ticaret": true
+   }
+  },
+  {
+   "kod": "tkhk-reklam",
+   "baslik": "Aldatıcı ticari uygulama ve reklam",
+   "hukum": "Tüketiciyi aldatan veya saldırgan ticari uygulama ve reklamlar yasaktır.",
+   "alan": "tuketici",
+   "kurum": "GTB",
+   "kurum_adi": "Ticaret Bakanlığı",
+   "dayanak": "6502 sayılı TKHK m.61–63; 4054 atıfları",
+   "oncelik": "orta",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "b2c": true
+   }
+  },
+  {
+   "kod": "ttk-as-sermaye",
+   "baslik": "Anonim şirket asgari sermaye",
+   "hukum": "Anonim şirketin esas sermayesi kanuni asgari tutarın altında olamaz; taahhüt ve ödeme süreleri izlenir.",
+   "alan": "sirket",
+   "kurum": "GTB",
+   "kurum_adi": "Ticaret Bakanlığı",
+   "dayanak": "6102 sayılı TTK m.332",
+   "oncelik": "yuksek",
+   "teslim_turu": "kurulus",
+   "kosullar": {
+    "legal_form": [
+     "as"
+    ]
+   }
+  },
+  {
+   "kod": "ttk-defter",
+   "baslik": "Ticari defter tutma",
+   "hukum": "Her tacir, yevmiye, defter-i kebir ve envanter defterini TTK ve VUK’a uygun tutar; açılış ve kapanış onaylarını süresinde yaptırır.",
+   "alan": "sirket",
+   "kurum": "GTB",
+   "kurum_adi": "Ticaret Bakanlığı",
+   "dayanak": "6102 sayılı TTK m.64–82; 213 sayılı VUK",
+   "oncelik": "kritik",
+   "teslim_turu": "periyodik",
+   "kosullar": {}
+  },
+  {
+   "kod": "ttk-faaliyet-raporu",
+   "baslik": "Yıllık faaliyet raporu",
+   "hukum": "Yönetim organı, şirketin o yıla ait faaliyet raporunu TTK ve ilgili tebliğe uygun hazırlar.",
+   "alan": "sirket",
+   "kurum": "GTB",
+   "kurum_adi": "Ticaret Bakanlığı",
+   "dayanak": "6102 sayılı TTK m.516, m.610",
+   "oncelik": "orta",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "legal_form": [
+     "as",
+     "ltd"
+    ]
+   }
+  },
+  {
+   "kod": "ttk-genel-kurul",
+   "baslik": "Genel kurul toplantısı ve tutanak",
+   "hukum": "Anonim şirket genel kurulu kanuni süre içinde toplanır; çağrı, nisap, tutanak ve tescil yükümlülükleri yerine getirilir.",
+   "alan": "sirket",
+   "kurum": "GTB",
+   "kurum_adi": "Ticaret Bakanlığı",
+   "dayanak": "6102 sayılı TTK m.407–450",
+   "oncelik": "yuksek",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "legal_form": [
+     "as"
+    ]
+   }
+  },
+  {
+   "kod": "ttk-ltd-sermaye",
+   "baslik": "Limited şirket asgari sermaye",
+   "hukum": "Limited şirket esas sermayesi kanuni asgari tutarın altına düşemez.",
+   "alan": "sirket",
+   "kurum": "GTB",
+   "kurum_adi": "Ticaret Bakanlığı",
+   "dayanak": "6102 sayılı TTK m.580",
+   "oncelik": "yuksek",
+   "teslim_turu": "kurulus",
+   "kosullar": {
+    "legal_form": [
+     "ltd"
+    ]
+   }
+  },
+  {
+   "kod": "ttk-mersis",
+   "baslik": "MERSİS kaydı ve güncel sicil bilgisi",
+   "hukum": "Şirket kuruluşu ve sonraki değişiklikler MERSİS üzerinden yürütülür; adres, sermaye, organ ve temsil bilgisi güncel tutulur.",
+   "alan": "sirket",
+   "kurum": "GTB",
+   "kurum_adi": "Ticaret Bakanlığı",
+   "dayanak": "Ticaret Sicili Yönetmeliği; TTK m.27",
+   "oncelik": "yuksek",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {}
+  },
+  {
+   "kod": "ttk-mudur",
+   "baslik": "Müdürler kurulu ve temsil",
+   "hukum": "Limited şirkette müdürler kanuni temsilci sıfatıyla sicile tescil edilir; temsil yetkisinin sınırları üçüncü kişilere karşı sicille hüküm ifade eder.",
+   "alan": "sirket",
+   "kurum": "GTB",
+   "kurum_adi": "Ticaret Bakanlığı",
+   "dayanak": "6102 sayılı TTK m.623–630",
+   "oncelik": "yuksek",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "legal_form": [
+     "ltd"
+    ]
+   }
+  },
+  {
+   "kod": "ttk-pay-defteri",
+   "baslik": "Pay defteri",
+   "hukum": "Anonim şirket, pay ve pay sahipliği değişikliklerini pay defterine işler.",
+   "alan": "sirket",
+   "kurum": "GTB",
+   "kurum_adi": "Ticaret Bakanlığı",
+   "dayanak": "6102 sayılı TTK m.499",
+   "oncelik": "orta",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "legal_form": [
+     "as"
+    ]
+   }
+  },
+  {
+   "kod": "ttk-sicil",
+   "baslik": "Ticaret siciline tescil ve ilan",
+   "hukum": "Ticari işletme ve ticaret şirketleri, kanunda gösterilen hususları ticaret siciline tescil ettirir ve Türkiye Ticaret Sicili Gazetesi’nde ilan eder.",
+   "alan": "sirket",
+   "kurum": "GTB",
+   "kurum_adi": "Ticaret Bakanlığı",
+   "dayanak": "6102 sayılı TTK m.26–32",
+   "oncelik": "kritik",
+   "teslim_turu": "kurulus",
+   "kosullar": {}
+  },
+  {
+   "kod": "ttk-unvan",
+   "baslik": "Ticaret unvanı ve işletme adı",
+   "hukum": "Her tacir, ticari işletmesine ilişkin işlemleri ticaret unvanıyla yapmak ve unvanını işletme adına okunaklı biçimde kullanmak zorundadır.",
+   "alan": "sirket",
+   "kurum": "GTB",
+   "kurum_adi": "Ticaret Bakanlığı",
+   "dayanak": "6102 sayılı TTK m.39–46",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {}
+  },
+  {
+   "kod": "ttk-website",
+   "baslik": "İnternet sitesi zorunluluğu",
+   "hukum": "Bağımsız denetime tabi şirketler ile payları borsada işlem gören anonim şirketler, kanunda sayılan içeriği yayımlayan bir internet sitesi bulundurur.",
+   "alan": "sirket",
+   "kurum": "GTB",
+   "kurum_adi": "Ticaret Bakanlığı",
+   "dayanak": "6102 sayılı TTK m.1524",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "bagimsiz_denetim": true
+   }
+  },
+  {
+   "kod": "tutun-akredite-olcum",
+   "baslik": "Emisyon ölçümlerinin akredite laboratuvarca doğrulanması",
+   "hukum": "Emisyon ölçümleri, Bakanlık tarafından onaylanan ve izlenen bağımsız ve akredite laboratuvarlar tarafından doğrulanır. Ölçüm ve doğrulama analiz ücretleri dâhil olmak üzere Bakanlıkça istenen fiziksel, kimyasal ve filtre analizi ücretleri üreticiler tarafından karşılanır.",
+   "alan": "tutun",
+   "kurum": "TADB",
+   "kurum_adi": "Tütün ve Alkol Dairesi Başkanlığı",
+   "dayanak": "Tütün Mamullerinin Üretim Şekline, Etiketlenmesine ve Denetlenmesine İlişkin Yönetmelik",
+   "oncelik": "yuksek",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "faaliyet_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-asgari-kapasite",
+   "baslik": "Asgari üretim kapasitesi ve teknoloji şartı",
+   "hukum": "Tütün mamulü üretmek isteyenlerin yıllık üretim kapasitesi tek vardiyada teorik olarak sigara için iki milyar adetten, diğer tütün mamulleri için on beş tondan az olmayan; tütün hazırlama bölümleri dâhil tam ve yeni teknolojiyi haiz, yardımcı teknik üniteler hariç kullanılmamış makine içeren tesis kurmaları şarttır.",
+   "alan": "lisans",
+   "kurum": "TADB",
+   "kurum_adi": "Tütün ve Alkol Dairesi Başkanlığı",
+   "dayanak": "Tütün Mamullerinin Üretim ve Ticaretine İlişkin Yönetmelik m.5",
+   "oncelik": "kritik",
+   "teslim_turu": "kurulus",
+   "kosullar": {
+    "lisans_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-bandrol",
+   "baslik": "Bandrol uygulaması ve aktivasyon tarihi uyumu",
+   "hukum": "Yurt içi piyasaya arz amacıyla üretilen mamulat çeşidine ait üretim tarihi ve kodlama bilgisinin birim paket üzerine üretim esnasında basılması, üretim tarihi ile bandrol aktivasyon tarihinin uyumlu olması zorunludur.",
+   "alan": "vergi",
+   "kurum": "GİB",
+   "kurum_adi": "Gelir İdaresi",
+   "dayanak": "Üretim ve Ticaret Yönetmeliği m.9; Bandrol Denetimi Esaslarına İlişkin Genel Tebliğ",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-birlesik-uyari",
+   "baslik": "Birleşik sağlık uyarıları ve eşit dağılım planlaması",
+   "hukum": "Birim paket ve grupman üzerinde birleşik sağlık uyarılarının bulunması zorunludur. Firmalar üretim ve ithalat programlarını, birleşik uyarılardan her birinin yıllık dönem içerisinde ve mamullerin her bir çeşidinde eşit sayıda görünmesini sağlayacak şekilde planlar ve uygular.",
+   "alan": "tuketici",
+   "kurum": "TADB",
+   "kurum_adi": "Tütün ve Alkol Dairesi Başkanlığı",
+   "dayanak": "4207 sayılı Kanun m.5; Etiketleme Yönetmeliği",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "faaliyet_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-denetim-erisim",
+   "baslik": "Piyasa denetimine erişim ve numune verme",
+   "hukum": "Üreticiler, piyasa güvenliğinin tesisi için yapılacak denetim, analiz ve numune alma çalışmalarında Bakanlığa ve yetkilendirilmiş kuruluşlara tesis, ürün, ekipman ve kayıtlara erişim sağlar.",
+   "alan": "tutun",
+   "kurum": "TADB",
+   "kurum_adi": "Tütün ve Alkol Dairesi Başkanlığı",
+   "dayanak": "4733 sayılı Kanun m.3/d",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "faaliyet_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-duz-paket",
+   "baslik": "Düz ve standart paket zorunluluğu",
+   "hukum": "Türkiye'de üretilen veya ithal edilen tütün ürünleri; markanın yazım şekli, yazı karakteri ve boyutu, paket üzerindeki konumu, paketlerin rengi, diğer yazı, ibare ve şekiller dâhil olmak üzere aynı şekilde tasarlanmış düz ve standart paket biçiminde piyasaya arz edilir.",
+   "alan": "tuketici",
+   "kurum": "TADB",
+   "kurum_adi": "Tütün ve Alkol Dairesi Başkanlığı",
+   "dayanak": "4207 sayılı Kanun m.6 (Ek: 7151 sayılı Kanun m.24); Etiketleme Yönetmeliği",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "faaliyet_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-emisyon-limit",
+   "baslik": "Azami zifir, nikotin ve karbon monoksit emisyon seviyeleri",
+   "hukum": "Sigaralar için azami zifir, nikotin ve karbon monoksit emisyon seviyelerine uyulması zorunludur; bu seviyeleri aşan ürün piyasaya arz edilemez.",
+   "alan": "tutun",
+   "kurum": "TADB",
+   "kurum_adi": "Tütün ve Alkol Dairesi Başkanlığı",
+   "dayanak": "Tütün Mamullerinin Üretim Şekline, Etiketlenmesine ve Denetlenmesine İlişkin Yönetmelik m.1-2",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "faaliyet_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-esigara-ithalat",
+   "baslik": "Elektronik sigara ve benzeri cihazlarda ithalat kısıtı",
+   "hukum": "Elektronik sigara ve benzeri cihazlar ile bazı tütün mamulleri ve tütün mamulü benzerlerinin ithalatı Cumhurbaşkanı Kararı ile yasaklanmıştır; bu ürünlerin ithalatı ve piyasaya arzı planlanamaz.",
+   "alan": "tutun",
+   "kurum": "TADB",
+   "kurum_adi": "Tütün ve Alkol Dairesi Başkanlığı",
+   "dayanak": "2149 sayılı Cumhurbaşkanı Kararı",
+   "oncelik": "orta",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "faaliyet_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-filtre-kagit-iade",
+   "baslik": "Sigara kâğıdı ve filtre çubuğu tasarruf kısıtı",
+   "hukum": "Tütün mamulleri üretimi için iç veya dış piyasadan temin edilen sigara kâğıdı ve filtre çubukları, satıcısına iade edilemez ve ihracat haricinde satışa konu edilemez.",
+   "alan": "tutun",
+   "kurum": "TADB",
+   "kurum_adi": "Tütün ve Alkol Dairesi Başkanlığı",
+   "dayanak": "Tütün Mamullerinin Üretim ve Ticaretine İlişkin Yönetmelik m.11 (Ek/Değişik 2024-2025)",
+   "oncelik": "orta",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "faaliyet_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-girdi-bildirim",
+   "baslik": "Girdi (içerik) listesi ve yıllık raporlama",
+   "hukum": "Üreticiler, mamullerinde kullanılan girdilerin listesini ve her bir girdinin ürüne dâhil edilme nedenini açıklayan beyanı Bakanlığa sunar. Yıllık bildirimler en geç müteakip yılın Ocak ayı sonuna kadar Bakanlığa iletilir.",
+   "alan": "tutun",
+   "kurum": "TADB",
+   "kurum_adi": "Tütün ve Alkol Dairesi Başkanlığı",
+   "dayanak": "Tütün Mamullerinin Üretim Şekline, Etiketlenmesine ve Denetlenmesine İlişkin Yönetmelik",
+   "oncelik": "kritik",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "faaliyet_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-ithalat-uygunluk",
+   "baslik": "Tütün İthalatı Uygunluk Belgesi",
+   "hukum": "Tütün ithalatı Bakanlıktan alınacak Tütün İthalatı Uygunluk Belgesi ile yapılır. İhraç amacıyla yapılan ithalatın amacı dışında kullanılmaması için gerekli tedbirler alınır; kırık ve döküntü tütünlerin ihracatı da Bakanlık iznine tabidir.",
+   "alan": "tutun",
+   "kurum": "TADB",
+   "kurum_adi": "Tütün ve Alkol Dairesi Başkanlığı",
+   "dayanak": "4733 sayılı Kanun m.5",
+   "oncelik": "yuksek",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "lisans_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-kodlama",
+   "baslik": "Birim pakette kodlama bilgisi",
+   "hukum": "Kodlama bilgisi (sigarada asgari gün/ay/yıl olarak üretim tarihi, üretim yeri, hat/makine numarası ile vardiya numarası veya üretim saati) soğuk damga kullanılmaksızın birim paketin alt yüzeyinde, grupmanın kısa yan yüzeylerinin birinde görünebilir şekilde yer alır. Makine testleri, ürün denemeleri ve numune üretimleri dâhil her türlü üretimde kodlama bilgisinin yazılması zorunludur.",
+   "alan": "tutun",
+   "kurum": "TADB",
+   "kurum_adi": "Tütün ve Alkol Dairesi Başkanlığı",
+   "dayanak": "Etiketleme Yönetmeliği m.18; Üretim ve Ticaret Yönetmeliği m.9",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "faaliyet_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-marka-yayilimi",
+   "baslik": "Marka yayılımı (brand stretching) yasağı",
+   "hukum": "Tütün ürünleri üretici, ithalatçı ve dağıtıcı firmaları ile tütün ürünlerinin isim, marka, amblem, logo veya bunları doğrudan çağrıştıran diğer isim ve alametler, tütün ürünü harici mal ve hizmet sektörlerindeki firma veya ürünlerle ilişkilendirilemez; tütün ürünüyle diğer ürün veya hizmetin birbiriyle ilişkili olduğu izlenimi verecek biçimde kullanılamaz.",
+   "alan": "tuketici",
+   "kurum": "TADB",
+   "kurum_adi": "Tütün ve Alkol Dairesi Başkanlığı",
+   "dayanak": "4207 sayılı Kanun m.3/15 (Ek: 6354 sayılı Kanun m.9)",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "faaliyet_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-marka-yazim",
+   "baslik": "Paket üzerinde marka yazım kuralları",
+   "hukum": "Marka; paketin sadece ön yüzeyinde birleşik sağlık uyarısına göre konumlanmış, bulunduğu yüzey alanının yüzde beşini aşmayacak, Pantone Cool Gray 2 C mat bitişli renkte, ilk harfi büyük diğerleri küçük, yeknesak puntoda, Helvetica yazı tipinde, alfabetik/nümerik ve '&' dışında işaret kullanılmaksızın, kabartma ve varak kullanılmaksızın yazılır.",
+   "alan": "tuketici",
+   "kurum": "TADB",
+   "kurum_adi": "Tütün ve Alkol Dairesi Başkanlığı",
+   "dayanak": "Tütün Mamullerinin Üretim Şekline, Etiketlenmesine ve Denetlenmesine İlişkin Yönetmelik",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "faaliyet_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-oncelikli-katki",
+   "baslik": "Öncelikli katkı maddeleri raporu",
+   "hukum": "Bir katkı maddesinin öncelikli katkı maddeleri listesine dâhil edilmesinden itibaren en geç on sekiz ay içinde, üreticiler bu maddeye ilişkin raporu Bakanlığa sunar.",
+   "alan": "tutun",
+   "kurum": "TADB",
+   "kurum_adi": "Tütün ve Alkol Dairesi Başkanlığı",
+   "dayanak": "Tütün Mamullerinin Üretim Şekline, Etiketlenmesine ve Denetlenmesine İlişkin Yönetmelik",
+   "oncelik": "orta",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "faaliyet_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-otv",
+   "baslik": "Özel tüketim vergisi (III sayılı liste)",
+   "hukum": "Tütün mamulleri özel tüketim vergisine tabidir; verginin doğuşu, matrahı ve asgari maktu tutar uygulaması Kanun ve Cumhurbaşkanı kararları ile belirlenir. Bandrol ve ürün izleme kayıtları ile vergi beyanının mutabık olması gerekir.",
+   "alan": "vergi",
+   "kurum": "GİB",
+   "kurum_adi": "Gelir İdaresi",
+   "dayanak": "4760 sayılı Özel Tüketim Vergisi Kanunu (III sayılı liste)",
+   "oncelik": "kritik",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "lisans_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-piyasaya-arz-uygunluk",
+   "baslik": "Piyasaya Arz Uygunluk Belgesi (mamul çeşidi bazında)",
+   "hukum": "Her tütün mamulü çeşidinin piyasaya arzı için Piyasaya Arz Uygunluk Belgesi alınması gerekir; ürün, ambalaj veya etiket değişikliklerinde belge güncellenir. Başvuru, numune ve analiz sonuçlarının Bakanlığa ulaştığı tarihte tamamlanmış sayılır.",
+   "alan": "tutun",
+   "kurum": "TADB",
+   "kurum_adi": "Tütün ve Alkol Dairesi Başkanlığı",
+   "dayanak": "Tütün Mamullerinin Üretim ve Ticaretine İlişkin Yönetmelik; Etiketleme Yönetmeliği geçici m.1",
+   "oncelik": "kritik",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "lisans_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-proje-tadilat",
+   "baslik": "Proje tadilatı, makine nakli ve devir izni",
+   "hukum": "İşleme veya üretim tesislerinde proje tadilatı kapsamındaki işlemler, kurulu makinelerin başka fabrikaya nakli, başka firmaya devri veya ülke dışına çıkarılması Bakanlık izni olmadan yapılamaz; faaliyetin sona erdirilmesi de bildirime tabidir.",
+   "alan": "lisans",
+   "kurum": "TADB",
+   "kurum_adi": "Tütün ve Alkol Dairesi Başkanlığı",
+   "dayanak": "4733 sayılı Kanun m.8/d; Tütün Mamullerinin Üretim ve Ticaretine İlişkin Yönetmelik",
+   "oncelik": "yuksek",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "lisans_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-promosyon-yasagi",
+   "baslik": "Promosyon, hediye ve bedelsiz dağıtım yasağı",
+   "hukum": "Firmalar her ne amaçla olursa olsun üretilen ve pazarlaması yapılan tütün ürünlerini bayilere veya tüketicilere teşvik, hediye, eşantiyon, promosyon, bedelsiz veya yardım olarak dağıtamaz. Tütün ürünleri paket açılarak adet şeklinde veya daha küçük paketlere bölünerek satılamaz.",
+   "alan": "tuketici",
+   "kurum": "TADB",
+   "kurum_adi": "Tütün ve Alkol Dairesi Başkanlığı",
+   "dayanak": "4207 sayılı Kanun m.3; 4733 sayılı Kanun m.8",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "faaliyet_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-reklam-yasagi",
+   "baslik": "Reklam, tanıtım ve sponsorluk yasağı",
+   "hukum": "Tütün ürünlerinin reklamı, tanıtımı ve teşvik kampanyaları yapılamaz; firmalar hiçbir etkinliğe tütün ürünü marka, amblem veya logosunu kullanarak sponsor olamaz. Her ne amaçla olursa olsun tütün ürünlerinin isim, logo veya amblemleri kullanılarak bildirim yapılamaz, basın-yayın organlarına ilan verilemez.",
+   "alan": "tuketici",
+   "kurum": "TADB",
+   "kurum_adi": "Tütün ve Alkol Dairesi Başkanlığı",
+   "dayanak": "4207 sayılı Kanun m.3",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "faaliyet_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-stok-raporlama",
+   "baslik": "Üretim, stok, sevkiyat ve bandrol hareketlerinin raporlanması",
+   "hukum": "Üreticiler tarafından hammadde stok hareketleri, üretim miktarları, üretimden mamul ambarına ve buradan ülke içinde kurulu diğer ambarlara sevk edilen mamul miktarları, satışlar, ithalatlar, ihracatlar, iadeler ve bandrol hareketleri onaylı raporlar hâlinde Bakanlığa bildirilir.",
+   "alan": "tutun",
+   "kurum": "TADB",
+   "kurum_adi": "Tütün ve Alkol Dairesi Başkanlığı",
+   "dayanak": "Tütün Mamullerinin Üretim Şekline, Etiketlenmesine ve Denetlenmesine İlişkin Yönetmelik",
+   "oncelik": "kritik",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "faaliyet_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-teminat",
+   "baslik": "Üretim ve ithalat teminatı",
+   "hukum": "Tütün ve tütün mamulleri üretim ve ithalat faaliyetinde bulunanlardan, kapasiteye göre belirlenen tutarda teminat alınır. Tesis Kurma aşamasında verilen teminat, Üretim ve Faaliyet Uygunluk Belgesi alınması aşamasında güncellenerek devam ettirilir.",
+   "alan": "lisans",
+   "kurum": "TADB",
+   "kurum_adi": "Tütün ve Alkol Dairesi Başkanlığı",
+   "dayanak": "4733 sayılı Kanun; Teminat Alınmasına Dair Yönetmelik m.2 ve m.9",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-teshir",
+   "baslik": "Satış noktası teşhir ve yerleştirme kuralları",
+   "hukum": "Tütün mamullerinin satış yerlerindeki raf, stand ve teşhir ünitelerine yerleştirilmesi, reklam ve tanıtıma ilişkin mevzuata ve Bakanlık düzenlemelerine aykırılık oluşturacak veya herhangi bir firmaya üstünlük sağlayacak şekilde yapılamaz.",
+   "alan": "tuketici",
+   "kurum": "TADB",
+   "kurum_adi": "Tütün ve Alkol Dairesi Başkanlığı",
+   "dayanak": "4733 sayılı Kanun m.8; Satış ve Sunum Yönetmeliği",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "faaliyet_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-tesis-kurma",
+   "baslik": "Tesis Kurma Uygunluk Belgesi",
+   "hukum": "Türkiye'de tütün mamulleri üretim tesisi kurulabilmesi için Bakanlıktan Tesis Kurma Uygunluk Belgesi alınması zorunludur. Belge veriliş tarihinden itibaren on sekiz ay geçerlidir; süre içinde üretim ve faaliyet aşamasına geçilmezse belge geçersiz hale gelir.",
+   "alan": "lisans",
+   "kurum": "TADB",
+   "kurum_adi": "Tütün ve Alkol Dairesi Başkanlığı",
+   "dayanak": "4733 sayılı Kanun m.3; Tütün Mamullerinin Üretim ve Ticaretine İlişkin Yönetmelik m.6",
+   "oncelik": "kritik",
+   "teslim_turu": "kurulus",
+   "kosullar": {
+    "lisans_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-ticaret-yetki",
+   "baslik": "Tütün alımında yetki belgesi ve kaynak kısıtı",
+   "hukum": "Üreticiler işleyecekleri tütünü; Tütün Ticareti Yetki Belgesi almak kaydıyla açık artırma merkezlerinden, yetki belgesine sahip kişilerden ve sözleşmeli üretim esasına göre üreticiden alabilir ya da Tütün İthalatı Uygunluk Belgesi almak suretiyle ithal edebilir.",
+   "alan": "tutun",
+   "kurum": "TADB",
+   "kurum_adi": "Tütün ve Alkol Dairesi Başkanlığı",
+   "dayanak": "4733 sayılı Kanun m.5; Tütün Üretimi, İşlenmesi, İç ve Dış Ticareti Yönetmeliği",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-uis",
+   "baslik": "Ürün İzleme Sistemi (BÜİS) kurulumu ve işletimi",
+   "hukum": "Üreticiler, Ürün İzleme Sisteminin kurulumu ve işletimi için yetkili firmalara tesis, ürün, ekipman ve personele erişim sağlar; uygulama kılavuzlarına uyar. Seri üretim yapanlar tarama ve aktivasyon sisteminin ilgili tesislere kurulmasına izin verir. Tesiste kurulu sistem bileşenlerinin güvenliğinden ve hatalı kullanımdan doğan bakım-onarım maliyetinden üretici sorumludur.",
+   "alan": "tutun",
+   "kurum": "GİB",
+   "kurum_adi": "Gelir İdaresi",
+   "dayanak": "Tütün Mamulleri, Makaron, Yaprak Sigara Kâğıdı ve Alkollü İçkilerde Ürün İzleme Sistemi Uygulama Genel Tebliği",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-uretim-faaliyet",
+   "baslik": "Üretim ve Faaliyet Uygunluk Belgesi",
+   "hukum": "Tesis kurulumu tamamlandıktan sonra üretime başlanabilmesi için Bakanlıktan Üretim ve Faaliyet Uygunluk Belgesi alınması zorunludur. Belge kapsamı dışında üretim yapılamaz.",
+   "alan": "lisans",
+   "kurum": "TADB",
+   "kurum_adi": "Tütün ve Alkol Dairesi Başkanlığı",
+   "dayanak": "4733 sayılı Kanun m.6; Tütün Mamullerinin Üretim ve Ticaretine İlişkin Yönetmelik m.8",
+   "oncelik": "kritik",
+   "teslim_turu": "kurulus",
+   "kosullar": {
+    "lisans_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-yasal-uyari",
+   "baslik": "Satış noktası yasal uyarı yazıları",
+   "hukum": "Tütün ürünü satışı yapılan yerlerde, ürünlerin tüketilmemesine ve on sekiz yaşını doldurmamış kişilere satılamayacağına ilişkin yasal uyarı yazılarının yönetmelikte belirlenen şekil ve ölçülerde bulundurulması sağlanır.",
+   "alan": "tuketici",
+   "kurum": "TADB",
+   "kurum_adi": "Tütün ve Alkol Dairesi Başkanlığı",
+   "dayanak": "4207 sayılı Kanun; Yasal Uyarılar Hakkında Yönetmelik",
+   "oncelik": "orta",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "faaliyet_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-yerli-oran",
+   "baslik": "Yurt içi arzda asgari %30 yerli tütün kullanımı",
+   "hukum": "Tütün mamulü üreticilerinin, bir takvim yılı içinde yurt içi piyasaya arz amacıyla ürettikleri ve ithal ettikleri sigara, nargilelik tütün mamulü, sarmalık kıyılmış tütün mamulü ve pipoluk tütün mamulü kategorilerinde kullandıkları toplam tütünün, kategori bazında en az yüzde otuzunun Türkiye'de üretilen tütün olması zorunludur.",
+   "alan": "tutun",
+   "kurum": "TADB",
+   "kurum_adi": "Tütün ve Alkol Dairesi Başkanlığı",
+   "dayanak": "4733 sayılı Kanun (Ek fıkra: 7255 sayılı Kanun m.12)",
+   "oncelik": "kritik",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "faaliyet_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "ucret-bordro",
+   "baslik": "Ücret hesabı pusulası",
+   "hukum": "İşveren, ücretin ödendiğini gösteren imzalı veya elektronik pusulayı işçiye verir.",
+   "alan": "is",
+   "kurum": "ÇSGB",
+   "kurum_adi": "Çalışma ve Sosyal Güvenlik",
+   "dayanak": "4857 sayılı İş K. m.37",
+   "oncelik": "yuksek",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "min_calisan": 1
+   }
+  },
+  {
+   "kod": "uets",
+   "baslik": "UETS — kayıtlı elektronik tebligat",
+   "hukum": "Anonim, limited şirket ve kooperatifler UETS adresi almak ve tebligatı bu adresten takip etmek zorundadır.",
+   "alan": "sirket",
+   "kurum": "GTB",
+   "kurum_adi": "Ticaret Bakanlığı",
+   "dayanak": "7201 sayılı Tebligat Kanunu m.7/a",
+   "oncelik": "kritik",
+   "teslim_turu": "kurulus",
+   "kosullar": {
+    "legal_form": [
+     "as",
+     "ltd",
+     "kooperatif",
+     "sube"
+    ]
+   }
+  },
+  {
+   "kod": "urun-guvenligi",
+   "baslik": "Ürün güvenliği ve teknik düzenleme",
+   "hukum": "Piyasaya arz edilen ürün güvenli olmalı; uygunluk işareti, teknik dosya ve izlenebilirlik sağlanır.",
+   "alan": "cevre",
+   "kurum": "GTB",
+   "kurum_adi": "Ticaret Bakanlığı",
+   "dayanak": "7223 sayılı Kanun",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "faaliyet_ic": [
+     "uretim",
+     "eticaret",
+     "gida"
+    ]
+   }
+  },
+  {
+   "kod": "verbis",
+   "baslik": "VERBİS kaydı",
+   "hukum": "Eşikleri aşan veya özel nitelikli / konum verisi işleyen veri sorumluları Veri Sorumluları Siciline kaydolur.",
+   "alan": "kvkk",
+   "kurum": "KVKK",
+   "kurum_adi": "Kişisel Verileri Koruma Kurumu",
+   "dayanak": "6698 sayılı Kanun m.16; VERBİS tebliği",
+   "oncelik": "kritik",
+   "teslim_turu": "kurulus",
+   "kosullar": {
+    "min_calisan": 50,
+    "kisisel_veri": true
+   }
+  },
+  {
+   "kod": "verbis-ozel",
+   "baslik": "VERBİS (özel nitelikli veri)",
+   "hukum": "Özel nitelikli kişisel veri işleyenler çalışan/ciro eşiğine bakılmaksızın sicile kaydolur.",
+   "alan": "kvkk",
+   "kurum": "KVKK",
+   "kurum_adi": "Kişisel Verileri Koruma Kurumu",
+   "dayanak": "6698 sayılı Kanun m.16",
+   "oncelik": "kritik",
+   "teslim_turu": "kurulus",
+   "kosullar": {
+    "ozel_veri": true
+   }
+  },
+  {
+   "kod": "vuk-defter",
+   "baslik": "VUK’a göre defter ve belge düzeni",
+   "hukum": "Mükellef, VUK’ta yazılı defterleri tutar, belgeleri usulüne göre düzenler ve kanuni süreyle saklar.",
+   "alan": "vergi",
+   "kurum": "GİB",
+   "kurum_adi": "Gelir İdaresi",
+   "dayanak": "213 sayılı VUK m.171–242",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {}
+  },
+  {
+   "kod": "yillik-izin",
+   "baslik": "Yıllık ücretli izin",
+   "hukum": "Kıdeme göre 14–26 gün yıllık izin kullandırılır; izin defteri veya eşdeğeri tutulur.",
+   "alan": "is",
+   "kurum": "ÇSGB",
+   "kurum_adi": "Çalışma ve Sosyal Güvenlik",
+   "dayanak": "4857 sayılı İş K. m.53–59",
+   "oncelik": "yuksek",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "min_calisan": 1
+   }
+  }
+ ]
+}

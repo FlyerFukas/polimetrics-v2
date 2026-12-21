@@ -1,0 +1,2409 @@
+{
+ "surum": 1,
+ "onay": {
+  "onaylayan": "Çağlar (analist)",
+  "tarih": "2026-12-21"
+ },
+ "uyari": "Candidate list — not legal advice.",
+ "sozluk": {
+  "sirket_turu": {
+   "as": "Joint stock company (A.Ş.)",
+   "ltd": "Limited company (Ltd.)",
+   "sahis": "Sole proprietorship",
+   "kooperatif": "Cooperative",
+   "sube": "Branch of a foreign company"
+  },
+  "faaliyet": {
+   "yazilim": "Software / IT",
+   "eticaret": "E-commerce / marketplace",
+   "uretim": "Manufacturing / industry",
+   "insaat": "Construction",
+   "finans": "Finance / fintech",
+   "enerji": "Energy",
+   "saglik": "Health",
+   "gida": "Food",
+   "tutun": "Tobacco products manufacturing",
+   "hizmet": "Services / consulting",
+   "telekom": "Electronic communications",
+   "diger": "Other"
+  },
+  "ciro": {
+   "mikro": "Micro turnover",
+   "kucuk": "Small turnover",
+   "orta": "Medium turnover",
+   "buyuk": "Large turnover"
+  },
+  "ciro_sirasi": {
+   "mikro": 0,
+   "kucuk": 1,
+   "orta": 2,
+   "buyuk": 3
+  },
+  "lisans": {
+   "telekom": "Electronic communications",
+   "odeme": "Payment services",
+   "banka": "Bank",
+   "araci_kurum": "Investment firm",
+   "sigorta": "Insurance",
+   "elektrik": "Electricity licence",
+   "tutun": "Tobacco manufacturing permit"
+  },
+  "bool_gerekce": {
+   "kisisel_veri": "Processes personal data",
+   "ozel_veri": "Special category data",
+   "b2c": "Sells to consumers",
+   "e_ticaret": "Electronic commerce",
+   "icerik_barindirma": "Hosts user content",
+   "halka_acik": "Listed company",
+   "bagimsiz_denetim": "Subject to independent audit",
+   "masak": "MASAK obliged party"
+  },
+  "uretim_faaliyetleri": [
+   "uretim",
+   "insaat",
+   "enerji",
+   "gida",
+   "tutun"
+  ]
+ },
+ "profiller": [
+  {
+   "kod": "telekom",
+   "ad": "Mobile and fixed electronic communications operator",
+   "profil": {
+    "sirket_turu": "as",
+    "faaliyet": "telekom",
+    "calisan": 1200,
+    "ciro": "buyuk",
+    "kisisel_veri": true,
+    "ozel_veri": false,
+    "b2c": true,
+    "e_ticaret": true,
+    "icerik_barindirma": false,
+    "halka_acik": true,
+    "masak": false,
+    "bagimsiz_denetim": true,
+    "lisanslar": [
+     "telekom"
+    ]
+   }
+  },
+  {
+   "kod": "yazilim",
+   "ad": "Software company",
+   "profil": {
+    "sirket_turu": "ltd",
+    "faaliyet": "yazilim",
+    "calisan": 80,
+    "ciro": "orta",
+    "kisisel_veri": true,
+    "ozel_veri": false,
+    "b2c": false,
+    "e_ticaret": false,
+    "icerik_barindirma": false,
+    "halka_acik": false,
+    "masak": false,
+    "bagimsiz_denetim": false,
+    "lisanslar": []
+   }
+  },
+  {
+   "kod": "eticaret",
+   "ad": "E-commerce company",
+   "profil": {
+    "sirket_turu": "as",
+    "faaliyet": "eticaret",
+    "calisan": 120,
+    "ciro": "orta",
+    "kisisel_veri": true,
+    "ozel_veri": false,
+    "b2c": true,
+    "e_ticaret": true,
+    "icerik_barindirma": true,
+    "halka_acik": false,
+    "masak": false,
+    "bagimsiz_denetim": false,
+    "lisanslar": []
+   }
+  },
+  {
+   "kod": "uretim",
+   "ad": "Industrial manufacturer",
+   "profil": {
+    "sirket_turu": "as",
+    "faaliyet": "uretim",
+    "calisan": 300,
+    "ciro": "buyuk",
+    "kisisel_veri": true,
+    "ozel_veri": false,
+    "b2c": false,
+    "e_ticaret": false,
+    "icerik_barindirma": false,
+    "halka_acik": false,
+    "masak": false,
+    "bagimsiz_denetim": true,
+    "lisanslar": []
+   }
+  },
+  {
+   "kod": "tutun",
+   "ad": "Tobacco products manufacturer",
+   "profil": {
+    "sirket_turu": "as",
+    "faaliyet": "tutun",
+    "calisan": 900,
+    "ciro": "buyuk",
+    "kisisel_veri": true,
+    "ozel_veri": false,
+    "b2c": true,
+    "e_ticaret": false,
+    "icerik_barindirma": false,
+    "halka_acik": false,
+    "masak": false,
+    "bagimsiz_denetim": true,
+    "lisanslar": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "halka_acik",
+   "ad": "Listed services company",
+   "profil": {
+    "sirket_turu": "as",
+    "faaliyet": "hizmet",
+    "calisan": 400,
+    "ciro": "buyuk",
+    "kisisel_veri": true,
+    "ozel_veri": false,
+    "b2c": false,
+    "e_ticaret": false,
+    "icerik_barindirma": false,
+    "halka_acik": true,
+    "masak": false,
+    "bagimsiz_denetim": true,
+    "lisanslar": []
+   }
+  },
+  {
+   "kod": "banka",
+   "ad": "Bank",
+   "profil": {
+    "sirket_turu": "as",
+    "faaliyet": "finans",
+    "calisan": 4000,
+    "ciro": "buyuk",
+    "kisisel_veri": true,
+    "ozel_veri": false,
+    "b2c": true,
+    "e_ticaret": false,
+    "icerik_barindirma": false,
+    "halka_acik": true,
+    "masak": true,
+    "bagimsiz_denetim": true,
+    "lisanslar": [
+     "banka"
+    ]
+   }
+  },
+  {
+   "kod": "odeme",
+   "ad": "Payment institution",
+   "profil": {
+    "sirket_turu": "as",
+    "faaliyet": "finans",
+    "calisan": 150,
+    "ciro": "orta",
+    "kisisel_veri": true,
+    "ozel_veri": false,
+    "b2c": true,
+    "e_ticaret": false,
+    "icerik_barindirma": false,
+    "halka_acik": false,
+    "masak": true,
+    "bagimsiz_denetim": false,
+    "lisanslar": [
+     "odeme"
+    ]
+   }
+  },
+  {
+   "kod": "mikro",
+   "ad": "Sole proprietorship (micro)",
+   "profil": {
+    "sirket_turu": "sahis",
+    "faaliyet": "hizmet",
+    "calisan": 2,
+    "ciro": "mikro",
+    "kisisel_veri": true,
+    "ozel_veri": false,
+    "b2c": false,
+    "e_ticaret": false,
+    "icerik_barindirma": false,
+    "halka_acik": false,
+    "masak": false,
+    "bagimsiz_denetim": false,
+    "lisanslar": []
+   }
+  }
+ ],
+ "sablonlar": [
+  {
+   "kod": "5411-banka",
+   "baslik": "Banking licence",
+   "hukum": "Deposit taking and banking activities under Law No. 5411 cannot be carried out without authorisation.",
+   "alan": "lisans",
+   "kurum": "BDDK",
+   "kurum_adi": "Banking Regulation and Supervision Agency (BDDK)",
+   "dayanak": "5411 sayılı Bankacılık Kanunu",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "banka"
+    ]
+   }
+  },
+  {
+   "kod": "5651-log",
+   "baslik": "Retention of traffic data",
+   "hukum": "Hosting and access providers retain the traffic data specified in the law for the required period and protect its confidentiality.",
+   "alan": "dijital",
+   "kurum": "BTK",
+   "kurum_adi": "Information and Communication Technologies Authority (BTK)",
+   "dayanak": "5651 sayılı Kanun m.3, m.5",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "icerik_barindirma": true
+   }
+  },
+  {
+   "kod": "5651-yer",
+   "baslik": "Hosting provider obligations",
+   "hukum": "A hosting provider is not obliged to monitor the content it hosts; it removes access to content notified as unlawful and retains the related information.",
+   "alan": "dijital",
+   "kurum": "BTK",
+   "kurum_adi": "Information and Communication Technologies Authority (BTK)",
+   "dayanak": "5651 sayılı Kanun m.5",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "icerik_barindirma": true
+   }
+  },
+  {
+   "kod": "6493-odeme",
+   "baslik": "Payment services licence and operating permit",
+   "hukum": "Payment services and e-money issuance cannot be carried out without authorisation from the BDDK; minimum capital and a safeguarding account are maintained.",
+   "alan": "lisans",
+   "kurum": "BDDK",
+   "kurum_adi": "Banking Regulation and Supervision Agency (BDDK)",
+   "dayanak": "6493 sayılı Kanun",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "odeme"
+    ]
+   }
+  },
+  {
+   "kod": "6563-bilgi",
+   "baslik": "E-commerce information obligation",
+   "hukum": "The service provider makes its identity, contact details, tax ID and the steps of the contract easily accessible.",
+   "alan": "dijital",
+   "kurum": "GTB",
+   "kurum_adi": "Ministry of Trade",
+   "dayanak": "6563 sayılı Kanun m.3",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "e_ticaret": true
+   }
+  },
+  {
+   "kod": "6563-haksiz",
+   "baslik": "Prohibition of unfair commercial practices (e-commerce)",
+   "hukum": "Intermediaries and service providers refrain from ranking, labelling and coercive practices that qualify as unfair commercial practices.",
+   "alan": "dijital",
+   "kurum": "GTB",
+   "kurum_adi": "Ministry of Trade",
+   "dayanak": "6563 sayılı Kanun m.13 (değişik)",
+   "oncelik": "orta",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "e_ticaret": true
+   }
+  },
+  {
+   "kod": "acil-durum",
+   "baslik": "Emergency plan",
+   "hukum": "The employer identifies emergencies and prepares evacuation and drill plans.",
+   "alan": "isg",
+   "kurum": "ÇSGB",
+   "kurum_adi": "Ministry of Labour and Social Security",
+   "dayanak": "6331 sayılı İSGK m.11",
+   "oncelik": "yuksek",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "min_calisan": 1
+   }
+  },
+  {
+   "kod": "ambalaj",
+   "baslik": "Packaging waste obligation",
+   "hukum": "Those placing packaged products on the market are subject to registration, reporting and recovery obligations.",
+   "alan": "cevre",
+   "kurum": "ÇŞİDB",
+   "kurum_adi": "Ministry of Environment, Urbanisation and Climate Change",
+   "dayanak": "Ambalaj Atıklarının Kontrolü Yönetmeliği",
+   "oncelik": "orta",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "e_ticaret": true
+   }
+  },
+  {
+   "kod": "atik-beyan",
+   "baslik": "Waste declaration and mobile waste tracking (MOTAT)",
+   "hukum": "Waste producers submit their declarations on time via the Integrated Environmental Information System.",
+   "alan": "cevre",
+   "kurum": "ÇŞİDB",
+   "kurum_adi": "Ministry of Environment, Urbanisation and Climate Change",
+   "dayanak": "2872 sayılı Kanun; Atık Yönetimi Yönetmeliği",
+   "oncelik": "yuksek",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "uretim": true
+   }
+  },
+  {
+   "kod": "bagimsiz-denetim",
+   "baslik": "Subject to independent audit",
+   "hukum": "Companies exceeding the thresholds or brought into scope by law submit their financial statements to independent audit.",
+   "alan": "sirket",
+   "kurum": "KGK",
+   "kurum_adi": "Public Oversight Authority (KGK)",
+   "dayanak": "6102 sayılı TTK m.397; bağımsız denetim eşik kararı",
+   "oncelik": "kritik",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "bagimsiz_denetim": true
+   }
+  },
+  {
+   "kod": "bddk-uyum",
+   "baslik": "BDDK information systems and compliance",
+   "hukum": "Payment and e-money institutions establish information systems, internal control and a compliance function.",
+   "alan": "lisans",
+   "kurum": "BDDK",
+   "kurum_adi": "Banking Regulation and Supervision Agency (BDDK)",
+   "dayanak": "6493 sayılı Kanun; BDDK yönetmelikleri",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "odeme",
+     "banka"
+    ]
+   }
+  },
+  {
+   "kod": "bes-otomatik",
+   "baslik": "Automatic enrolment in private pension (BES)",
+   "hukum": "The employer enrols eligible employees in the automatic enrolment system.",
+   "alan": "is",
+   "kurum": "SGK",
+   "kurum_adi": "Social Security Institution (SGK)",
+   "dayanak": "4632 sayılı Kanun; otomatik katılım tebliği",
+   "oncelik": "orta",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "min_calisan": 5
+   }
+  },
+  {
+   "kod": "btk-5809",
+   "baslik": "Electronic communications authorisation",
+   "hukum": "Electronic communications services cannot be provided without BTK authorisation.",
+   "alan": "lisans",
+   "kurum": "BTK",
+   "kurum_adi": "Information and Communication Technologies Authority (BTK)",
+   "dayanak": "5809 sayılı Kanun",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "telekom"
+    ]
+   }
+  },
+  {
+   "kod": "ced",
+   "baslik": "Environmental impact assessment",
+   "hukum": "Projects listed in Annex 1 and Annex 2 cannot start without an EIA 'positive' or 'not required' decision.",
+   "alan": "cevre",
+   "kurum": "ÇŞİDB",
+   "kurum_adi": "Ministry of Environment, Urbanisation and Climate Change",
+   "dayanak": "2872 sayılı Kanun m.10; ÇED Yönetmeliği",
+   "oncelik": "kritik",
+   "teslim_turu": "kurulus",
+   "kosullar": {
+    "faaliyet_ic": [
+     "uretim",
+     "insaat",
+     "enerji"
+    ]
+   }
+  },
+  {
+   "kod": "cevre-izin",
+   "baslik": "Environmental permit or exemption",
+   "hukum": "Facilities in scope are subject to the environmental permit / environmental permit and licence process.",
+   "alan": "cevre",
+   "kurum": "ÇŞİDB",
+   "kurum_adi": "Ministry of Environment, Urbanisation and Climate Change",
+   "dayanak": "2872 sayılı Çevre Kanunu; Çevre İzin Yönetmeliği",
+   "oncelik": "kritik",
+   "teslim_turu": "kurulus",
+   "kosullar": {
+    "uretim": true
+   }
+  },
+  {
+   "kod": "damga",
+   "baslik": "Stamp duty",
+   "hukum": "Documents listed in the law are subject to stamp duty; the e-stamp procedure applies to electronic documents.",
+   "alan": "vergi",
+   "kurum": "GİB",
+   "kurum_adi": "Revenue Administration (GİB)",
+   "dayanak": "488 sayılı Damga Vergisi Kanunu",
+   "oncelik": "orta",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {}
+  },
+  {
+   "kod": "e-arsiv",
+   "baslik": "e-Archive invoice",
+   "hukum": "Taxpayers within the e-Invoice scope issue e-Archive invoices to recipients not registered for e-Invoice.",
+   "alan": "vergi",
+   "kurum": "GİB",
+   "kurum_adi": "Revenue Administration (GİB)",
+   "dayanak": "VUK e-Arşiv Tebliği",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "min_ciro": "kucuk"
+   }
+  },
+  {
+   "kod": "e-defter",
+   "baslik": "e-Ledger and certificate upload",
+   "hukum": "Taxpayers within the e-Ledger scope keep the journal and general ledger electronically and upload certificates on time.",
+   "alan": "vergi",
+   "kurum": "GİB",
+   "kurum_adi": "Revenue Administration (GİB)",
+   "dayanak": "VUK e-Defter Genel Tebliği",
+   "oncelik": "kritik",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "min_ciro": "orta"
+   }
+  },
+  {
+   "kod": "e-fatura",
+   "baslik": "e-Invoice",
+   "hukum": "Taxpayers exceeding the turnover and sector thresholds set by the Revenue Administration switch to e-Invoice; e-invoices are issued when the buyer is also in scope.",
+   "alan": "vergi",
+   "kurum": "GİB",
+   "kurum_adi": "Revenue Administration (GİB)",
+   "dayanak": "213 sayılı VUK Genel Tebliği (e-Belge)",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "min_ciro": "kucuk"
+   }
+  },
+  {
+   "kod": "e-fatura-eticaret",
+   "baslik": "e-Invoice (e-commerce)",
+   "hukum": "Those selling goods and services online may be brought into the e-Invoice scope regardless of the thresholds in the communiqué.",
+   "alan": "vergi",
+   "kurum": "GİB",
+   "kurum_adi": "Revenue Administration (GİB)",
+   "dayanak": "VUK e-Belge tebliğleri",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "e_ticaret": true
+   }
+  },
+  {
+   "kod": "e-irsaliye",
+   "baslik": "e-Waybill",
+   "hukum": "Taxpayers brought into scope issue dispatch notes as e-Waybills.",
+   "alan": "vergi",
+   "kurum": "GİB",
+   "kurum_adi": "Revenue Administration (GİB)",
+   "dayanak": "VUK e-İrsaliye Tebliği",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "uretim": true
+   }
+  },
+  {
+   "kod": "eh-abone-kimlik",
+   "baslik": "Identity verification for subscriptions",
+   "hukum": "When a subscription contract is concluded, the applicant's identity is verified using the methods set out in the regulation; a subscription cannot be established without verification.",
+   "alan": "telekom",
+   "kurum": "BTK",
+   "kurum_adi": "Information and Communication Technologies Authority (BTK)",
+   "dayanak": "5809 sayılı Kanun m.50; Kimlik Doğrulama Yönetmeliği",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "telekom"
+    ]
+   }
+  },
+  {
+   "kod": "eh-abonelik-sozlesme",
+   "baslik": "Subscription contract and information",
+   "hukum": "Subscription contracts contain the minimum elements set out in the regulation; subscribers are informed in advance about tariffs, duration, withdrawal and termination conditions.",
+   "alan": "telekom",
+   "kurum": "BTK",
+   "kurum_adi": "Information and Communication Technologies Authority (BTK)",
+   "dayanak": "5809 sayılı Kanun m.47-50; Tüketici Hakları Yönetmeliği",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "telekom"
+    ]
+   }
+  },
+  {
+   "kod": "eh-acil-cagri",
+   "baslik": "Emergency call services",
+   "hukum": "Operators route emergency calls free of charge and provide the related location/subscriber information to the competent centres.",
+   "alan": "telekom",
+   "kurum": "BTK",
+   "kurum_adi": "Information and Communication Technologies Authority (BTK)",
+   "dayanak": "5809 sayılı Kanun m.34; Acil Yardım Çağrı Hizmetleri Yönetmeliği",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "telekom"
+    ]
+   }
+  },
+  {
+   "kod": "eh-erisim-arabaglanti",
+   "baslik": "Access and interconnection obligations",
+   "hukum": "Access and interconnection requests are met on reasonable and non-discriminatory terms; additional obligations apply to operators with significant market power.",
+   "alan": "telekom",
+   "kurum": "BTK",
+   "kurum_adi": "Information and Communication Technologies Authority (BTK)",
+   "dayanak": "5809 sayılı Kanun m.17-20",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "telekom"
+    ]
+   }
+  },
+  {
+   "kod": "eh-faturalama-itiraz",
+   "baslik": "Billing transparency and complaints",
+   "hukum": "Bills are detailed and clear; subscribers' billing complaints are resolved within the periods set out in the regulation.",
+   "alan": "telekom",
+   "kurum": "BTK",
+   "kurum_adi": "Information and Communication Technologies Authority (BTK)",
+   "dayanak": "Tüketici Hakları Yönetmeliği",
+   "oncelik": "orta",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "telekom"
+    ]
+   }
+  },
+  {
+   "kod": "eh-hizmet-kalitesi",
+   "baslik": "Quality of service measurement and reporting",
+   "hukum": "Operators measure the quality of service criteria set out in the regulation and report the results to the BTK periodically.",
+   "alan": "telekom",
+   "kurum": "BTK",
+   "kurum_adi": "Information and Communication Technologies Authority (BTK)",
+   "dayanak": "Hizmet Kalitesi Yönetmeliği",
+   "oncelik": "orta",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "lisans_ic": [
+     "telekom"
+    ]
+   }
+  },
+  {
+   "kod": "eh-idari-ucret",
+   "baslik": "Annual administrative fee and right-of-use fee",
+   "hukum": "Operators pay the BTK on time the annual administrative fee calculated on net sales and any right-of-use fees.",
+   "alan": "telekom",
+   "kurum": "BTK",
+   "kurum_adi": "Information and Communication Technologies Authority (BTK)",
+   "dayanak": "5809 sayılı Kanun m.11; Yetkilendirme Yönetmeliği",
+   "oncelik": "yuksek",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "lisans_ic": [
+     "telekom"
+    ]
+   }
+  },
+  {
+   "kod": "eh-numara-tasima",
+   "baslik": "Number portability",
+   "hukum": "A subscriber's request to port their number to another operator is fulfilled within the period and procedure set out in the regulation; porting cannot be blocked.",
+   "alan": "telekom",
+   "kurum": "BTK",
+   "kurum_adi": "Information and Communication Technologies Authority (BTK)",
+   "dayanak": "5809 sayılı Kanun m.32; Numara Taşınabilirliği Yönetmeliği",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "telekom"
+    ]
+   }
+  },
+  {
+   "kod": "eh-sebeke-guvenlik",
+   "baslik": "Network and information security measures",
+   "hukum": "Operators set up risk management to ensure network and information security, take measures and notify security breaches to the BTK.",
+   "alan": "telekom",
+   "kurum": "BTK",
+   "kurum_adi": "Information and Communication Technologies Authority (BTK)",
+   "dayanak": "5809 sayılı Kanun m.12; Şebeke ve Bilgi Güvenliği Yönetmeliği",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "telekom"
+    ]
+   }
+  },
+  {
+   "kod": "eh-tarife-onay",
+   "baslik": "Tariff notification and approval",
+   "hukum": "Operators set tariffs in line with the legislation; tariffs subject to approval or notification are submitted to the BTK and announced to subscribers.",
+   "alan": "telekom",
+   "kurum": "BTK",
+   "kurum_adi": "Information and Communication Technologies Authority (BTK)",
+   "dayanak": "5809 sayılı Kanun m.13-14",
+   "oncelik": "orta",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "lisans_ic": [
+     "telekom"
+    ]
+   }
+  },
+  {
+   "kod": "eh-trafik-konum",
+   "baslik": "Processing and retention of traffic and location data",
+   "hukum": "Traffic and location data are processed and retained only for the purposes and periods set out in the legislation; at the end of the period they are deleted or anonymised.",
+   "alan": "telekom",
+   "kurum": "BTK",
+   "kurum_adi": "Information and Communication Technologies Authority (BTK)",
+   "dayanak": "5809 sayılı Kanun m.51; EH Sektöründe Kişisel Verilerin İşlenmesi Yönetmeliği",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "telekom"
+    ]
+   }
+  },
+  {
+   "kod": "eh-yasal-dinleme",
+   "baslik": "Technical support to competent authorities",
+   "hukum": "In the cases set out in the legislation, operators set up and operate the technical infrastructure needed to meet the requests of competent authorities.",
+   "alan": "telekom",
+   "kurum": "BTK",
+   "kurum_adi": "Information and Communication Technologies Authority (BTK)",
+   "dayanak": "5809 sayılı Kanun m.6, m.60",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "telekom"
+    ]
+   }
+  },
+  {
+   "kod": "eh-yetkilendirme-bildirim",
+   "baslik": "Electronic communications authorisation (notification / right of use)",
+   "hukum": "Operators wishing to provide electronic communications services notify the BTK or obtain a right of use depending on the type of service; services outside the scope of authorisation cannot be provided.",
+   "alan": "telekom",
+   "kurum": "BTK",
+   "kurum_adi": "Information and Communication Technologies Authority (BTK)",
+   "dayanak": "5809 sayılı Kanun m.8-9; Yetkilendirme Yönetmeliği",
+   "oncelik": "kritik",
+   "teslim_turu": "kurulus",
+   "kosullar": {
+    "lisans_ic": [
+     "telekom"
+    ]
+   }
+  },
+  {
+   "kod": "engelli-kota",
+   "baslik": "Employment of persons with disabilities",
+   "hukum": "Private sector workplaces with 50 or more workers employ persons with disabilities at a rate of 3%.",
+   "alan": "is",
+   "kurum": "ÇSGB",
+   "kurum_adi": "Ministry of Labour and Social Security",
+   "dayanak": "4857 sayılı İş K. m.30",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "min_calisan": 50
+   }
+  },
+  {
+   "kod": "epdk",
+   "baslik": "Electricity market licence",
+   "hukum": "Generation, distribution, supply and wholesale activities are subject to an EPDK licence.",
+   "alan": "lisans",
+   "kurum": "EPDK",
+   "kurum_adi": "Energy Market Regulatory Authority (EPDK)",
+   "dayanak": "6446 sayılı Elektrik Piyasası Kanunu",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "elektrik"
+    ]
+   }
+  },
+  {
+   "kod": "esit-davranma",
+   "baslik": "Duty of equal treatment",
+   "hukum": "Without a material reason, the employer cannot discriminate between full-time and part-time, or fixed-term and indefinite-term workers.",
+   "alan": "is",
+   "kurum": "ÇSGB",
+   "kurum_adi": "Ministry of Labour and Social Security",
+   "dayanak": "4857 sayılı İş K. m.5",
+   "oncelik": "izleme",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "min_calisan": 1
+   }
+  },
+  {
+   "kod": "etbis",
+   "baslik": "ETBIS registration",
+   "hukum": "E-commerce service providers and intermediaries register with ETBIS (the e-commerce information system) and report changes.",
+   "alan": "dijital",
+   "kurum": "GTB",
+   "kurum_adi": "Ministry of Trade",
+   "dayanak": "6563 sayılı Kanun; ETBIS Yönetmeliği",
+   "oncelik": "kritik",
+   "teslim_turu": "kurulus",
+   "kosullar": {
+    "e_ticaret": true
+   }
+  },
+  {
+   "kod": "fazla-mesai",
+   "baslik": "Overtime procedure",
+   "hukum": "Overtime cannot exceed 270 hours a year; consent is obtained and premium pay or time off is applied.",
+   "alan": "is",
+   "kurum": "ÇSGB",
+   "kurum_adi": "Ministry of Labour and Social Security",
+   "dayanak": "4857 sayılı İş K. m.41–43",
+   "oncelik": "orta",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "min_calisan": 1
+   }
+  },
+  {
+   "kod": "fiyat-etiket",
+   "baslik": "Price labelling",
+   "hukum": "Price labels are placed on or near goods offered for retail sale.",
+   "alan": "tuketici",
+   "kurum": "GTB",
+   "kurum_adi": "Ministry of Trade",
+   "dayanak": "6502 sayılı TKHK m.54; Fiyat Etiketi Yönetmeliği",
+   "oncelik": "orta",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "b2c": true
+   }
+  },
+  {
+   "kod": "gida-5996",
+   "baslik": "Food business registration and hygiene",
+   "hukum": "Food businesses obtain registration or approval and comply with traceability and hygiene rules.",
+   "alan": "cevre",
+   "kurum": "Tarım",
+   "kurum_adi": "Ministry of Agriculture and Forestry",
+   "dayanak": "5996 sayılı Kanun",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "faaliyet_ic": [
+     "gida"
+    ]
+   }
+  },
+  {
+   "kod": "gvk-beyan",
+   "baslik": "Income tax return",
+   "hukum": "A sole proprietorship declares its commercial income on an income tax return.",
+   "alan": "vergi",
+   "kurum": "GİB",
+   "kurum_adi": "Revenue Administration (GİB)",
+   "dayanak": "193 sayılı GVK",
+   "oncelik": "kritik",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "legal_form": [
+     "sahis"
+    ]
+   }
+  },
+  {
+   "kod": "internet-bilgilendirme",
+   "baslik": "Hosting provider information and contact channel",
+   "hukum": "Hosting providers publish their identifying information and a complaints channel accessible to users.",
+   "alan": "dijital",
+   "kurum": "BTK",
+   "kurum_adi": "Information and Communication Technologies Authority (BTK)",
+   "dayanak": "5651 sayılı Kanun; İnternet Ortamında Yapılan Yayınların Düzenlenmesine Dair Usul ve Esaslar Hakkında Yönetmelik",
+   "oncelik": "orta",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "icerik_barindirma": true
+   }
+  },
+  {
+   "kod": "internet-icerik-kaldirma",
+   "baslik": "Implementation of content removal and access blocking decisions",
+   "hukum": "Hosting and access providers implement decisions of competent authorities within the period set out in the legislation and report the outcome.",
+   "alan": "dijital",
+   "kurum": "BTK",
+   "kurum_adi": "Information and Communication Technologies Authority (BTK)",
+   "dayanak": "5651 sayılı Kanun m.8, m.9",
+   "oncelik": "kritik",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "icerik_barindirma": true
+   }
+  },
+  {
+   "kod": "is-kazasi",
+   "baslik": "Reporting of occupational accidents and diseases",
+   "hukum": "Occupational accidents are reported to the SGK within three working days; occupational accidents and diseases are also reported to the Ministry of Labour.",
+   "alan": "isg",
+   "kurum": "SGK",
+   "kurum_adi": "Social Security Institution (SGK)",
+   "dayanak": "6331 sayılı İSGK m.14; 5510 sayılı Kanun m.13",
+   "oncelik": "kritik",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "min_calisan": 1
+   }
+  },
+  {
+   "kod": "is-sozlesmesi",
+   "baslik": "Written employment contract or employment document",
+   "hukum": "Employment contracts of one year or more are made in writing; if there is no written contract, a document showing working conditions is provided within two months at the latest.",
+   "alan": "is",
+   "kurum": "ÇSGB",
+   "kurum_adi": "Ministry of Labour and Social Security",
+   "dayanak": "4857 sayılı İş K. m.8",
+   "oncelik": "yuksek",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "min_calisan": 1
+   }
+  },
+  {
+   "kod": "ise-giris",
+   "baslik": "SGK employment start notification",
+   "hukum": "Insured employees are notified to the SGK before they start work (statutory exceptions for construction/agriculture apply).",
+   "alan": "is",
+   "kurum": "SGK",
+   "kurum_adi": "Social Security Institution (SGK)",
+   "dayanak": "5510 sayılı Kanun m.8",
+   "oncelik": "kritik",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "min_calisan": 1
+   }
+  },
+  {
+   "kod": "isg-egitim",
+   "baslik": "Occupational health and safety training",
+   "hukum": "Employees receive OHS training before starting work and periodically; training is documented.",
+   "alan": "isg",
+   "kurum": "ÇSGB",
+   "kurum_adi": "Ministry of Labour and Social Security",
+   "dayanak": "6331 sayılı İSGK m.17; Eğitim Yönetmeliği",
+   "oncelik": "kritik",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "min_calisan": 1
+   }
+  },
+  {
+   "kod": "isg-kurul",
+   "baslik": "Occupational health and safety committee",
+   "hukum": "An OHS committee is set up in workplaces with 50 or more employees and work lasting more than six months.",
+   "alan": "isg",
+   "kurum": "ÇSGB",
+   "kurum_adi": "Ministry of Labour and Social Security",
+   "dayanak": "6331 sayılı İSGK m.22",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "min_calisan": 50
+   }
+  },
+  {
+   "kod": "isg-risk",
+   "baslik": "OHS risk assessment",
+   "hukum": "The employer has a risk assessment carried out appropriate to the workplace hazard class and keeps it up to date.",
+   "alan": "isg",
+   "kurum": "ÇSGB",
+   "kurum_adi": "Ministry of Labour and Social Security",
+   "dayanak": "6331 sayılı İSGK m.10; Risk Değerlendirmesi Yönetmeliği",
+   "oncelik": "kritik",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "min_calisan": 1
+   }
+  },
+  {
+   "kod": "issizlik-prim",
+   "baslik": "Unemployment insurance premium",
+   "hukum": "The unemployment insurance premium is collected through employee, employer and state contributions.",
+   "alan": "is",
+   "kurum": "SGK",
+   "kurum_adi": "Social Security Institution (SGK)",
+   "dayanak": "4447 sayılı Kanun",
+   "oncelik": "yuksek",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "min_calisan": 1
+   }
+  },
+  {
+   "kod": "isyeri-hekimi",
+   "baslik": "Workplace physician and OHS specialist",
+   "hukum": "Depending on the hazard class and number of employees, a workplace physician and an OHS specialist are appointed or services are obtained from a joint health and safety unit (OSGB).",
+   "alan": "isg",
+   "kurum": "ÇSGB",
+   "kurum_adi": "Ministry of Labour and Social Security",
+   "dayanak": "6331 sayılı İSGK m.6; İSG Hizmetleri Yönetmeliği",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "min_calisan": 1
+   }
+  },
+  {
+   "kod": "isyeri-vergi",
+   "baslik": "Workplace notification and inspection",
+   "hukum": "Start of business, address and activity changes are notified to the tax office.",
+   "alan": "vergi",
+   "kurum": "GİB",
+   "kurum_adi": "Revenue Administration (GİB)",
+   "dayanak": "213 sayılı VUK m.153 vd.",
+   "oncelik": "yuksek",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {}
+  },
+  {
+   "kod": "kdv-beyan",
+   "baslik": "VAT return",
+   "hukum": "VAT taxpayers file their periodic VAT returns on time.",
+   "alan": "vergi",
+   "kurum": "GİB",
+   "kurum_adi": "Revenue Administration (GİB)",
+   "dayanak": "3065 sayılı KDVK m.40–46",
+   "oncelik": "kritik",
+   "teslim_turu": "periyodik",
+   "kosullar": {}
+  },
+  {
+   "kod": "kidem",
+   "baslik": "Severance and notice pay provision",
+   "hukum": "Severance and notice pay are calculated in statutory termination cases; the one-year seniority requirement and the 30-day ceiling are observed.",
+   "alan": "is",
+   "kurum": "ÇSGB",
+   "kurum_adi": "Ministry of Labour and Social Security",
+   "dayanak": "4857 sayılı İş K. m.17, geçici m.6; 1475 m.14",
+   "oncelik": "orta",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "min_calisan": 1
+   }
+  },
+  {
+   "kod": "kkd",
+   "baslik": "Personal protective equipment",
+   "hukum": "Where a risk cannot be eliminated at source, suitable PPE is provided and its use is supervised.",
+   "alan": "isg",
+   "kurum": "ÇSGB",
+   "kurum_adi": "Ministry of Labour and Social Security",
+   "dayanak": "6331 sayılı İSGK m.5; KKD Yönetmeliği",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "uretim": true
+   }
+  },
+  {
+   "kod": "koop-1163",
+   "baslik": "Cooperative bodies and registration",
+   "hukum": "A cooperative sets up its mandatory bodies under Law No. 1163 and registers them with the trade registry.",
+   "alan": "sirket",
+   "kurum": "GTB",
+   "kurum_adi": "Ministry of Trade",
+   "dayanak": "1163 sayılı Kooperatifler Kanunu",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "legal_form": [
+     "kooperatif"
+    ]
+   }
+  },
+  {
+   "kod": "kvk-beyan",
+   "baslik": "Corporate tax return",
+   "hukum": "Capital companies file the corporate tax return within the statutory period and pay the assessed tax.",
+   "alan": "vergi",
+   "kurum": "GİB",
+   "kurum_adi": "Revenue Administration (GİB)",
+   "dayanak": "5520 sayılı KVK m.14–32",
+   "oncelik": "kritik",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "legal_form": [
+     "as",
+     "ltd",
+     "kooperatif",
+     "sube"
+    ]
+   }
+  },
+  {
+   "kod": "kvkk-12",
+   "baslik": "Data security measures",
+   "hukum": "The data controller takes appropriate technical and organisational measures to prevent unlawful processing and access.",
+   "alan": "kvkk",
+   "kurum": "KVKK",
+   "kurum_adi": "Personal Data Protection Authority (KVKK)",
+   "dayanak": "6698 sayılı Kanun m.12",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "kisisel_veri": true
+   }
+  },
+  {
+   "kod": "kvkk-aktarim",
+   "baslik": "Transfers of data abroad",
+   "hukum": "Transfers abroad are made only through one of the routes in Article 9 (adequacy, appropriate safeguards, derogations).",
+   "alan": "kvkk",
+   "kurum": "KVKK",
+   "kurum_adi": "Personal Data Protection Authority (KVKK)",
+   "dayanak": "6698 sayılı Kanun m.9",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "kisisel_veri": true
+   }
+  },
+  {
+   "kod": "kvkk-aydinlatma",
+   "baslik": "Duty to inform",
+   "hukum": "When processing personal data, the data controller informs the data subject of the elements listed in Article 10.",
+   "alan": "kvkk",
+   "kurum": "KVKK",
+   "kurum_adi": "Personal Data Protection Authority (KVKK)",
+   "dayanak": "6698 sayılı Kanun m.10",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "kisisel_veri": true
+   }
+  },
+  {
+   "kod": "kvkk-basvuru",
+   "baslik": "Data subject requests",
+   "hukum": "Data subject requests are concluded within 30 days; refusals are notified with reasons.",
+   "alan": "kvkk",
+   "kurum": "KVKK",
+   "kurum_adi": "Personal Data Protection Authority (KVKK)",
+   "dayanak": "6698 sayılı Kanun m.11–13",
+   "oncelik": "yuksek",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "kisisel_veri": true
+   }
+  },
+  {
+   "kod": "kvkk-envanter",
+   "baslik": "Personal data processing inventory",
+   "hukum": "Data categories, purposes, recipients, retention and transfers abroad are recorded in the inventory.",
+   "alan": "kvkk",
+   "kurum": "KVKK",
+   "kurum_adi": "Personal Data Protection Authority (KVKK)",
+   "dayanak": "6698 sayılı Kanun m.16; sicil yönetmeliği",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "kisisel_veri": true
+   }
+  },
+  {
+   "kod": "kvkk-ihlal",
+   "baslik": "Data breach notification",
+   "hukum": "A breach is notified to the Board within 72 hours at the latest and to the data subject without delay.",
+   "alan": "kvkk",
+   "kurum": "KVKK",
+   "kurum_adi": "Personal Data Protection Authority (KVKK)",
+   "dayanak": "6698 sayılı Kanun m.12/5",
+   "oncelik": "kritik",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "kisisel_veri": true
+   }
+  },
+  {
+   "kod": "kvkk-isleyen",
+   "baslik": "Data processor agreement",
+   "hukum": "The data processor acts in line with instructions and the law; the relationship is governed by a contract.",
+   "alan": "kvkk",
+   "kurum": "KVKK",
+   "kurum_adi": "Personal Data Protection Authority (KVKK)",
+   "dayanak": "6698 sayılı Kanun m.12",
+   "oncelik": "orta",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "kisisel_veri": true
+   }
+  },
+  {
+   "kod": "kvkk-ozel",
+   "baslik": "Processing of special category data",
+   "hukum": "Data such as health, biometric, trade union membership and criminal convictions are, as a rule, processed with explicit consent or under the exceptions in the law; adequate measures are required.",
+   "alan": "kvkk",
+   "kurum": "KVKK",
+   "kurum_adi": "Personal Data Protection Authority (KVKK)",
+   "dayanak": "6698 sayılı Kanun m.6",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "ozel_veri": true
+   }
+  },
+  {
+   "kod": "kvkk-riza",
+   "baslik": "Explicit consent and processing conditions",
+   "hukum": "Personal data may be processed with explicit consent only if none of the conditions in Article 5 applies; consent must be freely given, specific and informed.",
+   "alan": "kvkk",
+   "kurum": "KVKK",
+   "kurum_adi": "Personal Data Protection Authority (KVKK)",
+   "dayanak": "6698 sayılı Kanun m.5–6",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "kisisel_veri": true
+   }
+  },
+  {
+   "kod": "kvkk-silme",
+   "baslik": "Erasure, destruction and anonymisation",
+   "hukum": "When the reason for processing ceases, data are erased, destroyed or anonymised ex officio or on request.",
+   "alan": "kvkk",
+   "kurum": "KVKK",
+   "kurum_adi": "Personal Data Protection Authority (KVKK)",
+   "dayanak": "6698 sayılı Kanun m.7",
+   "oncelik": "yuksek",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "kisisel_veri": true
+   }
+  },
+  {
+   "kod": "masak-kyk",
+   "baslik": "Know your customer (KYC) and identification",
+   "hukum": "Obliged parties identify customers in permanent business relationships and transactions above the threshold and determine the beneficial owner.",
+   "alan": "mali_suc",
+   "kurum": "MASAK",
+   "kurum_adi": "Financial Crimes Investigation Board (MASAK)",
+   "dayanak": "5549 sayılı Kanun m.3; MASAK Genel Tebliği",
+   "oncelik": "kritik",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "masak": true
+   }
+  },
+  {
+   "kod": "masak-supheli",
+   "baslik": "Suspicious transaction reporting",
+   "hukum": "Where money laundering or terrorist financing is suspected, the obliged party reports to MASAK before proceeding with the transaction.",
+   "alan": "mali_suc",
+   "kurum": "MASAK",
+   "kurum_adi": "Financial Crimes Investigation Board (MASAK)",
+   "dayanak": "5549 sayılı Kanun m.4",
+   "oncelik": "kritik",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "masak": true
+   }
+  },
+  {
+   "kod": "masak-uyum",
+   "baslik": "MASAK compliance programme",
+   "hukum": "Designated obliged parties appoint a compliance officer and run a risk policy and training programme.",
+   "alan": "mali_suc",
+   "kurum": "MASAK",
+   "kurum_adi": "Financial Crimes Investigation Board (MASAK)",
+   "dayanak": "5549 sayılı Kanun m.2/2; 17 sayılı yönetmelik",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "masak": true
+   }
+  },
+  {
+   "kod": "muhtasar",
+   "baslik": "Withholding tax and premium service return",
+   "hukum": "Wages and income subject to withholding, together with SGK premium notifications, are filed through the combined withholding and premium return (MPHB).",
+   "alan": "vergi",
+   "kurum": "GİB",
+   "kurum_adi": "Revenue Administration (GİB)",
+   "dayanak": "193 sayılı GVK; 5510 sayılı Kanun",
+   "oncelik": "kritik",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "min_calisan": 1
+   }
+  },
+  {
+   "kod": "rk-4",
+   "baslik": "Prohibition of anti-competitive agreements",
+   "hukum": "Agreements and concerted practices between undertakings that directly or indirectly restrict competition are unlawful.",
+   "alan": "rekabet",
+   "kurum": "RK",
+   "kurum_adi": "Competition Authority",
+   "dayanak": "4054 sayılı Kanun m.4",
+   "oncelik": "izleme",
+   "teslim_turu": "surekli",
+   "kosullar": {}
+  },
+  {
+   "kod": "rk-6",
+   "baslik": "Prohibition of abuse of dominance",
+   "hukum": "Dominant undertakings cannot abuse their position. The obligation depends on dominance in the relevant market, not on turnover; a small undertaking can also be dominant in a narrow market.",
+   "alan": "rekabet",
+   "kurum": "RK",
+   "kurum_adi": "Competition Authority",
+   "dayanak": "4054 sayılı Kanun m.6",
+   "oncelik": "izleme",
+   "teslim_turu": "surekli",
+   "kosullar": {}
+  },
+  {
+   "kod": "rk-birlesme",
+   "baslik": "Merger and acquisition notification",
+   "hukum": "Mergers and acquisitions above certain thresholds require authorisation from the Competition Authority to become legally valid. The thresholds are set by turnover in Communiqué No. 2010/4 and are assessed only when a transaction takes place.",
+   "alan": "rekabet",
+   "kurum": "RK",
+   "kurum_adi": "Competition Authority",
+   "dayanak": "4054 sayılı Kanun m.7; tebliğ 2010/4",
+   "oncelik": "orta",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {}
+  },
+  {
+   "kod": "saglik-gozetim",
+   "baslik": "Health surveillance",
+   "hukum": "Employees undergo pre-employment and periodic medical examinations.",
+   "alan": "isg",
+   "kurum": "ÇSGB",
+   "kurum_adi": "Ministry of Labour and Social Security",
+   "dayanak": "6331 sayılı İSGK m.15",
+   "oncelik": "yuksek",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "min_calisan": 1
+   }
+  },
+  {
+   "kod": "seddk",
+   "baslik": "Insurance activity",
+   "hukum": "Insurance and private pension activities are subject to SEDDK authorisation.",
+   "alan": "lisans",
+   "kurum": "SEDDK",
+   "kurum_adi": "Insurance and Private Pension Regulation and Supervision Agency (SEDDK)",
+   "dayanak": "5684 sayılı Sigortacılık Kanunu; 4632 sayılı Kanun",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "sigorta"
+    ]
+   }
+  },
+  {
+   "kod": "sg-denetim-bilgi",
+   "baslik": "Cybersecurity audits and information requests",
+   "hukum": "Audit and information requests of the competent unit are answered within the period and scope set out in the legislation; audit findings are remedied.",
+   "alan": "siber_guvenlik",
+   "kurum": "SGB",
+   "kurum_adi": "Cybersecurity Directorate",
+   "dayanak": "7545 sayılı Kanun",
+   "oncelik": "yuksek",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "lisans_ic": [
+     "telekom",
+     "banka",
+     "elektrik",
+     "odeme",
+     "araci_kurum",
+     "sigorta"
+    ]
+   }
+  },
+  {
+   "kod": "sg-kritik-altyapi",
+   "baslik": "Cybersecurity obligations (critical infrastructure)",
+   "hukum": "Institutions and businesses within the scope of the law take and maintain cybersecurity measures in line with the procedures and principles set by the Cybersecurity Directorate.",
+   "alan": "siber_guvenlik",
+   "kurum": "SGB",
+   "kurum_adi": "Cybersecurity Directorate",
+   "dayanak": "7545 sayılı Siber Güvenlik Kanunu",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "telekom",
+     "banka",
+     "elektrik",
+     "odeme",
+     "araci_kurum",
+     "sigorta"
+    ]
+   }
+  },
+  {
+   "kod": "sg-olay-bildirim",
+   "baslik": "Cyber incident reporting",
+   "hukum": "Cybersecurity incidents are reported to the competent unit within the period and in the form set out in the legislation; incident records are retained.",
+   "alan": "siber_guvenlik",
+   "kurum": "SGB",
+   "kurum_adi": "Cybersecurity Directorate",
+   "dayanak": "7545 sayılı Kanun; 177 sayılı CBK",
+   "oncelik": "kritik",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "lisans_ic": [
+     "telekom",
+     "banka",
+     "elektrik",
+     "odeme",
+     "araci_kurum",
+     "sigorta"
+    ]
+   }
+  },
+  {
+   "kod": "sg-tedarik-guvenlik",
+   "baslik": "Rules for procuring cybersecurity products and services",
+   "hukum": "Organisations within the scope of the law procure cybersecurity products and services in line with the approval/authorisation conditions set out in the legislation.",
+   "alan": "siber_guvenlik",
+   "kurum": "SGB",
+   "kurum_adi": "Cybersecurity Directorate",
+   "dayanak": "7545 sayılı Kanun",
+   "oncelik": "orta",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "lisans_ic": [
+     "telekom",
+     "banka",
+     "elektrik",
+     "odeme",
+     "araci_kurum",
+     "sigorta"
+    ]
+   }
+  },
+  {
+   "kod": "sgk-prim",
+   "baslik": "SGK premium assessment and payment",
+   "hukum": "The employer assesses and pays premiums at the statutory rate and within the statutory period.",
+   "alan": "is",
+   "kurum": "SGK",
+   "kurum_adi": "Social Security Institution (SGK)",
+   "dayanak": "5510 sayılı Kanun m.80–88",
+   "oncelik": "kritik",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "min_calisan": 1
+   }
+  },
+  {
+   "kod": "spk-araci",
+   "baslik": "Investment firm authorisation",
+   "hukum": "Investment services and activities cannot be provided without an authorisation certificate from the SPK.",
+   "alan": "lisans",
+   "kurum": "SPK",
+   "kurum_adi": "Capital Markets Board (SPK)",
+   "dayanak": "6362 sayılı SPKn m.37–40",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "araci_kurum"
+    ]
+   }
+  },
+  {
+   "kod": "spk-finansal",
+   "baslik": "Financial reporting and independent audit",
+   "hukum": "Listed companies disclose their financial reports in line with TAS/TFRS and the communiqué.",
+   "alan": "sermaye",
+   "kurum": "SPK",
+   "kurum_adi": "Capital Markets Board (SPK)",
+   "dayanak": "6362 sayılı SPKn m.14, m.16",
+   "oncelik": "kritik",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "halka_acik": true
+   }
+  },
+  {
+   "kod": "spk-genel-kurul",
+   "baslik": "SPK general meeting procedure",
+   "hukum": "Call, proxy and electronic general meeting (e-GKS) obligations of listed companies are regulated separately.",
+   "alan": "sermaye",
+   "kurum": "SPK",
+   "kurum_adi": "Capital Markets Board (SPK)",
+   "dayanak": "6362 sayılı SPKn; II-30.1 Tebliğ",
+   "oncelik": "yuksek",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "halka_acik": true
+   }
+  },
+  {
+   "kod": "spk-kap",
+   "baslik": "Public Disclosure Platform (KAP)",
+   "hukum": "Listed companies make their material event disclosures on time via KAP.",
+   "alan": "sermaye",
+   "kurum": "SPK",
+   "kurum_adi": "Capital Markets Board (SPK)",
+   "dayanak": "6362 sayılı SPKn m.15; Özel Durumlar Tebliği",
+   "oncelik": "kritik",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "halka_acik": true
+   }
+  },
+  {
+   "kod": "spk-ky",
+   "baslik": "Corporate governance principles",
+   "hukum": "Companies whose shares are traded on the exchange are subject to the comply-or-explain regime in the corporate governance communiqué.",
+   "alan": "sermaye",
+   "kurum": "SPK",
+   "kurum_adi": "Capital Markets Board (SPK)",
+   "dayanak": "II-17.1 Kurumsal Yönetim Tebliği",
+   "oncelik": "yuksek",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "halka_acik": true
+   }
+  },
+  {
+   "kod": "sube-tescil",
+   "baslik": "Registration of a foreign company branch",
+   "hukum": "A foreign company opening a branch in Türkiye registers the branch with the trade registry and appoints a legal representative.",
+   "alan": "sirket",
+   "kurum": "GTB",
+   "kurum_adi": "Ministry of Trade",
+   "dayanak": "6102 sayılı TTK m.262, m.837 vd.",
+   "oncelik": "kritik",
+   "teslim_turu": "kurulus",
+   "kosullar": {
+    "legal_form": [
+     "sube"
+    ]
+   }
+  },
+  {
+   "kod": "telsiz-uygunluk",
+   "baslik": "Radio equipment conformity and common charger",
+   "hukum": "Radio equipment placed on the market undergoes conformity assessment under the regulation, is marked, and devices in scope meet the common charger (USB Type-C) requirement.",
+   "alan": "telekom",
+   "kurum": "BTK",
+   "kurum_adi": "Information and Communication Technologies Authority (BTK)",
+   "dayanak": "Telsiz Ekipmanları Yönetmeliği (2014/53/AB)",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "faaliyet_ic": [
+     "uretim",
+     "eticaret",
+     "telekom"
+    ]
+   }
+  },
+  {
+   "kod": "ticari-elektronik",
+   "baslik": "Consent for commercial electronic messages",
+   "hukum": "Commercial electronic messages are, as a rule, sent to consumers with prior consent; consents are registered in the message management system (İYS).",
+   "alan": "dijital",
+   "kurum": "GTB",
+   "kurum_adi": "Ministry of Trade",
+   "dayanak": "6563 sayılı Kanun m.6; İleti Yönetim Sistemi",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "b2c": true
+   }
+  },
+  {
+   "kod": "titck",
+   "baslik": "Medical device and product registration",
+   "hukum": "Medical devices and cosmetic products cannot be placed on the market without registration in TİTCK systems.",
+   "alan": "lisans",
+   "kurum": "TİTCK",
+   "kurum_adi": "Medicines and Medical Devices Agency (TİTCK)",
+   "dayanak": "Tıbbi Cihaz Yönetmeliği; 7223 sayılı Kanun",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "faaliyet_ic": [
+     "saglik"
+    ]
+   }
+  },
+  {
+   "kod": "tkhk-ayip",
+   "baslik": "Defective goods and services",
+   "hukum": "Goods and services sold to consumers must be free of defects; consumers have optional rights in case of defects.",
+   "alan": "tuketici",
+   "kurum": "GTB",
+   "kurum_adi": "Ministry of Trade",
+   "dayanak": "6502 sayılı TKHK m.8–16",
+   "oncelik": "yuksek",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "b2c": true
+   }
+  },
+  {
+   "kod": "tkhk-cayma",
+   "baslik": "Right of withdrawal in distance contracts",
+   "hukum": "Consumers may withdraw from a distance contract within 14 days without giving any reason.",
+   "alan": "tuketici",
+   "kurum": "GTB",
+   "kurum_adi": "Ministry of Trade",
+   "dayanak": "6502 sayılı TKHK m.48; Mesafeli Sözleşmeler Yönetmeliği",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "b2c": true,
+    "e_ticaret": true
+   }
+  },
+  {
+   "kod": "tkhk-garanti",
+   "baslik": "Warranty certificate and after-sales service",
+   "hukum": "A warranty certificate is issued for goods specified in the regulation; spare parts and service are provided.",
+   "alan": "tuketici",
+   "kurum": "GTB",
+   "kurum_adi": "Ministry of Trade",
+   "dayanak": "6502 sayılı TKHK m.56–58",
+   "oncelik": "orta",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "b2c": true
+   }
+  },
+  {
+   "kod": "tkhk-onbilgi",
+   "baslik": "Pre-contractual information",
+   "hukum": "In distance contracts, the consumer is informed of the matters in the regulation before the contract is concluded.",
+   "alan": "tuketici",
+   "kurum": "GTB",
+   "kurum_adi": "Ministry of Trade",
+   "dayanak": "6502 sayılı TKHK m.48",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "b2c": true,
+    "e_ticaret": true
+   }
+  },
+  {
+   "kod": "tkhk-reklam",
+   "baslik": "Misleading commercial practices and advertising",
+   "hukum": "Commercial practices and advertisements that mislead consumers or are aggressive are prohibited.",
+   "alan": "tuketici",
+   "kurum": "GTB",
+   "kurum_adi": "Ministry of Trade",
+   "dayanak": "6502 sayılı TKHK m.61–63; 4054 atıfları",
+   "oncelik": "orta",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "b2c": true
+   }
+  },
+  {
+   "kod": "ttk-as-sermaye",
+   "baslik": "Minimum capital for joint stock companies",
+   "hukum": "The share capital of a joint stock company cannot be below the statutory minimum; subscription and payment deadlines are monitored.",
+   "alan": "sirket",
+   "kurum": "GTB",
+   "kurum_adi": "Ministry of Trade",
+   "dayanak": "6102 sayılı TTK m.332",
+   "oncelik": "yuksek",
+   "teslim_turu": "kurulus",
+   "kosullar": {
+    "legal_form": [
+     "as"
+    ]
+   }
+  },
+  {
+   "kod": "ttk-defter",
+   "baslik": "Keeping commercial books",
+   "hukum": "Every merchant keeps the journal, general ledger and inventory book in line with the Turkish Commercial Code and Tax Procedure Law, and has opening and closing certifications done on time.",
+   "alan": "sirket",
+   "kurum": "GTB",
+   "kurum_adi": "Ministry of Trade",
+   "dayanak": "6102 sayılı TTK m.64–82; 213 sayılı VUK",
+   "oncelik": "kritik",
+   "teslim_turu": "periyodik",
+   "kosullar": {}
+  },
+  {
+   "kod": "ttk-faaliyet-raporu",
+   "baslik": "Annual activity report",
+   "hukum": "The management body prepares the company's annual activity report in line with the Turkish Commercial Code and the relevant communiqué.",
+   "alan": "sirket",
+   "kurum": "GTB",
+   "kurum_adi": "Ministry of Trade",
+   "dayanak": "6102 sayılı TTK m.516, m.610",
+   "oncelik": "orta",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "legal_form": [
+     "as",
+     "ltd"
+    ]
+   }
+  },
+  {
+   "kod": "ttk-genel-kurul",
+   "baslik": "General meeting and minutes",
+   "hukum": "The general meeting of a joint stock company convenes within the statutory period; call, quorum, minutes and registration obligations are fulfilled.",
+   "alan": "sirket",
+   "kurum": "GTB",
+   "kurum_adi": "Ministry of Trade",
+   "dayanak": "6102 sayılı TTK m.407–450",
+   "oncelik": "yuksek",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "legal_form": [
+     "as"
+    ]
+   }
+  },
+  {
+   "kod": "ttk-ltd-sermaye",
+   "baslik": "Minimum capital for limited companies",
+   "hukum": "The share capital of a limited company cannot fall below the statutory minimum.",
+   "alan": "sirket",
+   "kurum": "GTB",
+   "kurum_adi": "Ministry of Trade",
+   "dayanak": "6102 sayılı TTK m.580",
+   "oncelik": "yuksek",
+   "teslim_turu": "kurulus",
+   "kosullar": {
+    "legal_form": [
+     "ltd"
+    ]
+   }
+  },
+  {
+   "kod": "ttk-mersis",
+   "baslik": "MERSİS registration and up-to-date registry information",
+   "hukum": "Company incorporation and subsequent changes are handled via MERSİS (the central registry system); address, capital, bodies and representation information are kept up to date.",
+   "alan": "sirket",
+   "kurum": "GTB",
+   "kurum_adi": "Ministry of Trade",
+   "dayanak": "Ticaret Sicili Yönetmeliği; TTK m.27",
+   "oncelik": "yuksek",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {}
+  },
+  {
+   "kod": "ttk-mudur",
+   "baslik": "Managers and representation",
+   "hukum": "In a limited company, managers are registered as legal representatives; limits on representation authority are effective against third parties through the registry.",
+   "alan": "sirket",
+   "kurum": "GTB",
+   "kurum_adi": "Ministry of Trade",
+   "dayanak": "6102 sayılı TTK m.623–630",
+   "oncelik": "yuksek",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "legal_form": [
+     "ltd"
+    ]
+   }
+  },
+  {
+   "kod": "ttk-pay-defteri",
+   "baslik": "Share register",
+   "hukum": "A joint stock company records shares and changes in shareholding in the share register.",
+   "alan": "sirket",
+   "kurum": "GTB",
+   "kurum_adi": "Ministry of Trade",
+   "dayanak": "6102 sayılı TTK m.499",
+   "oncelik": "orta",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "legal_form": [
+     "as"
+    ]
+   }
+  },
+  {
+   "kod": "ttk-sicil",
+   "baslik": "Trade registry registration and announcement",
+   "hukum": "Commercial enterprises and companies register the matters specified in the law with the trade registry and announce them in the Turkish Trade Registry Gazette.",
+   "alan": "sirket",
+   "kurum": "GTB",
+   "kurum_adi": "Ministry of Trade",
+   "dayanak": "6102 sayılı TTK m.26–32",
+   "oncelik": "kritik",
+   "teslim_turu": "kurulus",
+   "kosullar": {}
+  },
+  {
+   "kod": "ttk-unvan",
+   "baslik": "Trade name and business name",
+   "hukum": "Every merchant must carry out transactions relating to its business under its trade name and display the trade name legibly with the business name.",
+   "alan": "sirket",
+   "kurum": "GTB",
+   "kurum_adi": "Ministry of Trade",
+   "dayanak": "6102 sayılı TTK m.39–46",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {}
+  },
+  {
+   "kod": "ttk-website",
+   "baslik": "Website requirement",
+   "hukum": "Companies subject to independent audit and joint stock companies whose shares are listed maintain a website publishing the content listed in the law.",
+   "alan": "sirket",
+   "kurum": "GTB",
+   "kurum_adi": "Ministry of Trade",
+   "dayanak": "6102 sayılı TTK m.1524",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "bagimsiz_denetim": true
+   }
+  },
+  {
+   "kod": "tutun-akredite-olcum",
+   "baslik": "Verification of emission measurements by accredited laboratories",
+   "hukum": "Emission measurements are verified by independent, accredited laboratories approved and monitored by the Ministry. Physical, chemical and filter analysis fees requested by the Ministry, including measurement and verification fees, are borne by manufacturers.",
+   "alan": "tutun",
+   "kurum": "TADB",
+   "kurum_adi": "Tobacco and Alcohol Department",
+   "dayanak": "Tütün Mamullerinin Üretim Şekline, Etiketlenmesine ve Denetlenmesine İlişkin Yönetmelik",
+   "oncelik": "yuksek",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "faaliyet_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-asgari-kapasite",
+   "baslik": "Minimum production capacity and technology requirement",
+   "hukum": "Those wishing to manufacture tobacco products must set up a facility with an annual theoretical single-shift capacity of at least two billion cigarettes, or at least fifteen tonnes for other tobacco products, with complete new technology including tobacco preparation sections and unused machinery (excluding auxiliary technical units).",
+   "alan": "lisans",
+   "kurum": "TADB",
+   "kurum_adi": "Tobacco and Alcohol Department",
+   "dayanak": "Tütün Mamullerinin Üretim ve Ticaretine İlişkin Yönetmelik m.5",
+   "oncelik": "kritik",
+   "teslim_turu": "kurulus",
+   "kosullar": {
+    "lisans_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-bandrol",
+   "baslik": "Banderole application and activation date alignment",
+   "hukum": "The production date and coding information for each product variant produced for the domestic market must be printed on the unit pack during production, and the production date must match the banderole activation date.",
+   "alan": "vergi",
+   "kurum": "GİB",
+   "kurum_adi": "Revenue Administration (GİB)",
+   "dayanak": "Üretim ve Ticaret Yönetmeliği m.9; Bandrol Denetimi Esaslarına İlişkin Genel Tebliğ",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-birlesik-uyari",
+   "baslik": "Combined health warnings and equal distribution planning",
+   "hukum": "Combined health warnings must appear on unit packs and outer packaging. Companies plan and carry out production and import programmes so that each combined warning appears an equal number of times within the year and on each product variant.",
+   "alan": "tuketici",
+   "kurum": "TADB",
+   "kurum_adi": "Tobacco and Alcohol Department",
+   "dayanak": "4207 sayılı Kanun m.5; Etiketleme Yönetmeliği",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "faaliyet_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-denetim-erisim",
+   "baslik": "Access for market surveillance and sampling",
+   "hukum": "For inspections, analyses and sampling to ensure market safety, manufacturers give the Ministry and authorised bodies access to facilities, products, equipment and records.",
+   "alan": "tutun",
+   "kurum": "TADB",
+   "kurum_adi": "Tobacco and Alcohol Department",
+   "dayanak": "4733 sayılı Kanun m.3/d",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "faaliyet_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-duz-paket",
+   "baslik": "Plain and standardised packaging",
+   "hukum": "Tobacco products manufactured in or imported into Türkiye are placed on the market in plain, standardised packaging designed identically, including the brand's lettering, font and size, its position on the pack, pack colours and other text, wording and shapes.",
+   "alan": "tuketici",
+   "kurum": "TADB",
+   "kurum_adi": "Tobacco and Alcohol Department",
+   "dayanak": "4207 sayılı Kanun m.6 (Ek: 7151 sayılı Kanun m.24); Etiketleme Yönetmeliği",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "faaliyet_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-emisyon-limit",
+   "baslik": "Maximum tar, nicotine and carbon monoxide emission levels",
+   "hukum": "Cigarettes must comply with maximum tar, nicotine and carbon monoxide emission levels; products exceeding these levels cannot be placed on the market.",
+   "alan": "tutun",
+   "kurum": "TADB",
+   "kurum_adi": "Tobacco and Alcohol Department",
+   "dayanak": "Tütün Mamullerinin Üretim Şekline, Etiketlenmesine ve Denetlenmesine İlişkin Yönetmelik m.1-2",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "faaliyet_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-esigara-ithalat",
+   "baslik": "Import restriction on e-cigarettes and similar devices",
+   "hukum": "Imports of e-cigarettes and similar devices, and of certain tobacco and tobacco-like products, are prohibited by Presidential Decision; their import and placing on the market cannot be planned.",
+   "alan": "tutun",
+   "kurum": "TADB",
+   "kurum_adi": "Tobacco and Alcohol Department",
+   "dayanak": "2149 sayılı Cumhurbaşkanı Kararı",
+   "oncelik": "orta",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "faaliyet_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-filtre-kagit-iade",
+   "baslik": "Restriction on cigarette paper and filter rods",
+   "hukum": "Cigarette paper and filter rods obtained domestically or from abroad for tobacco manufacturing cannot be returned to the seller or sold, except for export.",
+   "alan": "tutun",
+   "kurum": "TADB",
+   "kurum_adi": "Tobacco and Alcohol Department",
+   "dayanak": "Tütün Mamullerinin Üretim ve Ticaretine İlişkin Yönetmelik m.11 (Ek/Değişik 2024-2025)",
+   "oncelik": "orta",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "faaliyet_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-girdi-bildirim",
+   "baslik": "Ingredient list and annual reporting",
+   "hukum": "Manufacturers submit to the Ministry the list of ingredients used in their products and a statement explaining why each ingredient is included. Annual reports are submitted to the Ministry by the end of January of the following year at the latest.",
+   "alan": "tutun",
+   "kurum": "TADB",
+   "kurum_adi": "Tobacco and Alcohol Department",
+   "dayanak": "Tütün Mamullerinin Üretim Şekline, Etiketlenmesine ve Denetlenmesine İlişkin Yönetmelik",
+   "oncelik": "kritik",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "faaliyet_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-ithalat-uygunluk",
+   "baslik": "Tobacco Import Conformity Certificate",
+   "hukum": "Tobacco is imported with a Tobacco Import Conformity Certificate obtained from the Ministry. Measures are taken to prevent imports for export from being used for other purposes; exports of broken and scrap tobacco are also subject to Ministry permission.",
+   "alan": "tutun",
+   "kurum": "TADB",
+   "kurum_adi": "Tobacco and Alcohol Department",
+   "dayanak": "4733 sayılı Kanun m.5",
+   "oncelik": "yuksek",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "lisans_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-kodlama",
+   "baslik": "Coding information on unit packs",
+   "hukum": "Coding information (for cigarettes, at least the production date as day/month/year, production site, line/machine number and shift number or production time) appears visibly, without cold stamping, on the bottom of the unit pack and on one of the short sides of the outer packaging. Coding is required for all production, including machine tests, product trials and sample production.",
+   "alan": "tutun",
+   "kurum": "TADB",
+   "kurum_adi": "Tobacco and Alcohol Department",
+   "dayanak": "Etiketleme Yönetmeliği m.18; Üretim ve Ticaret Yönetmeliği m.9",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "faaliyet_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-marka-yayilimi",
+   "baslik": "Brand stretching ban",
+   "hukum": "Tobacco product manufacturers, importers and distributors, and the names, brands, emblems, logos or other signs directly evoking tobacco products, cannot be associated with companies or products in sectors other than tobacco, or used in a way that suggests a link between a tobacco product and another product or service.",
+   "alan": "tuketici",
+   "kurum": "TADB",
+   "kurum_adi": "Tobacco and Alcohol Department",
+   "dayanak": "4207 sayılı Kanun m.3/15 (Ek: 6354 sayılı Kanun m.9)",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "faaliyet_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-marka-yazim",
+   "baslik": "Brand lettering rules on packs",
+   "hukum": "The brand is written only on the front of the pack, positioned relative to the combined health warning, covering no more than five percent of that surface, in Pantone Cool Gray 2 C with a matt finish, with the first letter capitalised and the rest lower case, in uniform point size, in Helvetica, without signs other than alphanumerics and '&', and without embossing or foil.",
+   "alan": "tuketici",
+   "kurum": "TADB",
+   "kurum_adi": "Tobacco and Alcohol Department",
+   "dayanak": "Tütün Mamullerinin Üretim Şekline, Etiketlenmesine ve Denetlenmesine İlişkin Yönetmelik",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "faaliyet_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-oncelikli-katki",
+   "baslik": "Priority additives report",
+   "hukum": "Within eighteen months at the latest after an additive is added to the priority additives list, manufacturers submit a report on that additive to the Ministry.",
+   "alan": "tutun",
+   "kurum": "TADB",
+   "kurum_adi": "Tobacco and Alcohol Department",
+   "dayanak": "Tütün Mamullerinin Üretim Şekline, Etiketlenmesine ve Denetlenmesine İlişkin Yönetmelik",
+   "oncelik": "orta",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "faaliyet_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-otv",
+   "baslik": "Special consumption tax (List III)",
+   "hukum": "Tobacco products are subject to special consumption tax; the chargeable event, tax base and minimum specific amount are set by the law and Presidential decisions. Banderole and product tracking records must reconcile with tax returns.",
+   "alan": "vergi",
+   "kurum": "GİB",
+   "kurum_adi": "Revenue Administration (GİB)",
+   "dayanak": "4760 sayılı Özel Tüketim Vergisi Kanunu (III sayılı liste)",
+   "oncelik": "kritik",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "lisans_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-piyasaya-arz-uygunluk",
+   "baslik": "Market Placement Conformity Certificate (per product variant)",
+   "hukum": "A Market Placement Conformity Certificate is required to place each tobacco product variant on the market; the certificate is updated when the product, packaging or label changes. An application is deemed complete when samples and analysis results reach the Ministry.",
+   "alan": "tutun",
+   "kurum": "TADB",
+   "kurum_adi": "Tobacco and Alcohol Department",
+   "dayanak": "Tütün Mamullerinin Üretim ve Ticaretine İlişkin Yönetmelik; Etiketleme Yönetmeliği geçici m.1",
+   "oncelik": "kritik",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "lisans_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-proje-tadilat",
+   "baslik": "Project modification, machinery relocation and transfer permit",
+   "hukum": "Project modifications at processing or production facilities, and relocating installed machinery to another factory, transferring it to another company or taking it abroad, require Ministry permission; ceasing activity is subject to notification.",
+   "alan": "lisans",
+   "kurum": "TADB",
+   "kurum_adi": "Tobacco and Alcohol Department",
+   "dayanak": "4733 sayılı Kanun m.8/d; Tütün Mamullerinin Üretim ve Ticaretine İlişkin Yönetmelik",
+   "oncelik": "yuksek",
+   "teslim_turu": "olaya_bagli",
+   "kosullar": {
+    "lisans_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-promosyon-yasagi",
+   "baslik": "Ban on promotions, gifts and free distribution",
+   "hukum": "Companies cannot distribute tobacco products they produce or market to dealers or consumers as incentives, gifts, samples, promotions, free of charge or as aid, for any purpose. Tobacco products cannot be sold by opening packs and selling single units or splitting them into smaller packs.",
+   "alan": "tuketici",
+   "kurum": "TADB",
+   "kurum_adi": "Tobacco and Alcohol Department",
+   "dayanak": "4207 sayılı Kanun m.3; 4733 sayılı Kanun m.8",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "faaliyet_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-reklam-yasagi",
+   "baslik": "Advertising, promotion and sponsorship ban",
+   "hukum": "Tobacco products cannot be advertised, promoted or the subject of incentive campaigns; companies cannot sponsor any event using a tobacco brand, emblem or logo. Announcements and press advertisements using the names, logos or emblems of tobacco products are prohibited for any purpose.",
+   "alan": "tuketici",
+   "kurum": "TADB",
+   "kurum_adi": "Tobacco and Alcohol Department",
+   "dayanak": "4207 sayılı Kanun m.3",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "faaliyet_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-stok-raporlama",
+   "baslik": "Reporting of production, stock, shipment and banderole movements",
+   "hukum": "Manufacturers report to the Ministry, in certified reports, raw material stock movements, production quantities, quantities shipped from production to finished goods warehouses and onward to other domestic warehouses, sales, imports, exports, returns and banderole movements.",
+   "alan": "tutun",
+   "kurum": "TADB",
+   "kurum_adi": "Tobacco and Alcohol Department",
+   "dayanak": "Tütün Mamullerinin Üretim Şekline, Etiketlenmesine ve Denetlenmesine İlişkin Yönetmelik",
+   "oncelik": "kritik",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "faaliyet_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-teminat",
+   "baslik": "Production and import guarantee",
+   "hukum": "A guarantee, set according to capacity, is taken from those engaged in tobacco and tobacco product production and import. The guarantee given at the facility establishment stage is updated and maintained when the Production and Operation Conformity Certificate is obtained.",
+   "alan": "lisans",
+   "kurum": "TADB",
+   "kurum_adi": "Tobacco and Alcohol Department",
+   "dayanak": "4733 sayılı Kanun; Teminat Alınmasına Dair Yönetmelik m.2 ve m.9",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-teshir",
+   "baslik": "Point-of-sale display and placement rules",
+   "hukum": "Tobacco products cannot be placed on shelves, stands and display units at points of sale in a way that breaches advertising and promotion rules or Ministry regulations or gives an advantage to any company.",
+   "alan": "tuketici",
+   "kurum": "TADB",
+   "kurum_adi": "Tobacco and Alcohol Department",
+   "dayanak": "4733 sayılı Kanun m.8; Satış ve Sunum Yönetmeliği",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "faaliyet_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-tesis-kurma",
+   "baslik": "Facility Establishment Conformity Certificate",
+   "hukum": "A Facility Establishment Conformity Certificate from the Ministry is required to set up a tobacco product manufacturing facility in Türkiye. The certificate is valid for eighteen months from issue; if production and operation do not start within that period, it lapses.",
+   "alan": "lisans",
+   "kurum": "TADB",
+   "kurum_adi": "Tobacco and Alcohol Department",
+   "dayanak": "4733 sayılı Kanun m.3; Tütün Mamullerinin Üretim ve Ticaretine İlişkin Yönetmelik m.6",
+   "oncelik": "kritik",
+   "teslim_turu": "kurulus",
+   "kosullar": {
+    "lisans_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-ticaret-yetki",
+   "baslik": "Tobacco purchase authorisation and source restriction",
+   "hukum": "Manufacturers may buy the tobacco they process, subject to holding a Tobacco Trade Authorisation Certificate, from auction centres, authorised persons and growers under contract farming, or import it with a Tobacco Import Conformity Certificate.",
+   "alan": "tutun",
+   "kurum": "TADB",
+   "kurum_adi": "Tobacco and Alcohol Department",
+   "dayanak": "4733 sayılı Kanun m.5; Tütün Üretimi, İşlenmesi, İç ve Dış Ticareti Yönetmeliği",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-uis",
+   "baslik": "Product Tracking System (BÜİS) installation and operation",
+   "hukum": "Manufacturers give authorised companies access to facilities, products, equipment and staff for installing and operating the Product Tracking System and follow the implementation guidelines. Mass producers allow the scanning and activation system to be installed at their facilities. The manufacturer is responsible for the security of system components installed at the facility and for maintenance costs arising from misuse.",
+   "alan": "tutun",
+   "kurum": "GİB",
+   "kurum_adi": "Revenue Administration (GİB)",
+   "dayanak": "Tütün Mamulleri, Makaron, Yaprak Sigara Kâğıdı ve Alkollü İçkilerde Ürün İzleme Sistemi Uygulama Genel Tebliği",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "lisans_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-uretim-faaliyet",
+   "baslik": "Production and Operation Conformity Certificate",
+   "hukum": "After installation of the facility, a Production and Operation Conformity Certificate from the Ministry is required before production can start. Production outside the certificate's scope is not allowed.",
+   "alan": "lisans",
+   "kurum": "TADB",
+   "kurum_adi": "Tobacco and Alcohol Department",
+   "dayanak": "4733 sayılı Kanun m.6; Tütün Mamullerinin Üretim ve Ticaretine İlişkin Yönetmelik m.8",
+   "oncelik": "kritik",
+   "teslim_turu": "kurulus",
+   "kosullar": {
+    "lisans_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-yasal-uyari",
+   "baslik": "Point-of-sale legal warnings",
+   "hukum": "Points of sale for tobacco products display legal warnings, in the form and size set out in the regulation, that the products should not be consumed and cannot be sold to persons under eighteen.",
+   "alan": "tuketici",
+   "kurum": "TADB",
+   "kurum_adi": "Tobacco and Alcohol Department",
+   "dayanak": "4207 sayılı Kanun; Yasal Uyarılar Hakkında Yönetmelik",
+   "oncelik": "orta",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "faaliyet_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "tutun-yerli-oran",
+   "baslik": "Minimum 30% domestic tobacco for the domestic market",
+   "hukum": "At least thirty percent of the total tobacco used, by category, in cigarettes, hookah tobacco, roll-your-own tobacco and pipe tobacco that manufacturers produce and import for the domestic market in a calendar year must be tobacco grown in Türkiye.",
+   "alan": "tutun",
+   "kurum": "TADB",
+   "kurum_adi": "Tobacco and Alcohol Department",
+   "dayanak": "4733 sayılı Kanun (Ek fıkra: 7255 sayılı Kanun m.12)",
+   "oncelik": "kritik",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "faaliyet_ic": [
+     "tutun"
+    ]
+   }
+  },
+  {
+   "kod": "ucret-bordro",
+   "baslik": "Wage slip",
+   "hukum": "The employer gives the worker a signed or electronic slip showing that wages have been paid.",
+   "alan": "is",
+   "kurum": "ÇSGB",
+   "kurum_adi": "Ministry of Labour and Social Security",
+   "dayanak": "4857 sayılı İş K. m.37",
+   "oncelik": "yuksek",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "min_calisan": 1
+   }
+  },
+  {
+   "kod": "uets",
+   "baslik": "UETS — registered electronic notification",
+   "hukum": "Joint stock companies, limited companies and cooperatives must obtain a UETS address and follow official notifications sent to it.",
+   "alan": "sirket",
+   "kurum": "GTB",
+   "kurum_adi": "Ministry of Trade",
+   "dayanak": "7201 sayılı Tebligat Kanunu m.7/a",
+   "oncelik": "kritik",
+   "teslim_turu": "kurulus",
+   "kosullar": {
+    "legal_form": [
+     "as",
+     "ltd",
+     "kooperatif",
+     "sube"
+    ]
+   }
+  },
+  {
+   "kod": "urun-guvenligi",
+   "baslik": "Product safety and technical regulations",
+   "hukum": "Products placed on the market must be safe; conformity marking, a technical file and traceability are ensured.",
+   "alan": "cevre",
+   "kurum": "GTB",
+   "kurum_adi": "Ministry of Trade",
+   "dayanak": "7223 sayılı Kanun",
+   "oncelik": "yuksek",
+   "teslim_turu": "surekli",
+   "kosullar": {
+    "faaliyet_ic": [
+     "uretim",
+     "eticaret",
+     "gida"
+    ]
+   }
+  },
+  {
+   "kod": "verbis",
+   "baslik": "VERBİS registration",
+   "hukum": "Data controllers exceeding the thresholds or processing special category / location data register with the Data Controllers' Registry (VERBİS).",
+   "alan": "kvkk",
+   "kurum": "KVKK",
+   "kurum_adi": "Personal Data Protection Authority (KVKK)",
+   "dayanak": "6698 sayılı Kanun m.16; VERBİS tebliği",
+   "oncelik": "kritik",
+   "teslim_turu": "kurulus",
+   "kosullar": {
+    "min_calisan": 50,
+    "kisisel_veri": true
+   }
+  },
+  {
+   "kod": "verbis-ozel",
+   "baslik": "VERBİS (special category data)",
+   "hukum": "Those processing special category personal data register with the registry regardless of employee or turnover thresholds.",
+   "alan": "kvkk",
+   "kurum": "KVKK",
+   "kurum_adi": "Personal Data Protection Authority (KVKK)",
+   "dayanak": "6698 sayılı Kanun m.16",
+   "oncelik": "kritik",
+   "teslim_turu": "kurulus",
+   "kosullar": {
+    "ozel_veri": true
+   }
+  },
+  {
+   "kod": "vuk-defter",
+   "baslik": "Books and records under the Tax Procedure Law",
+   "hukum": "Taxpayers keep the books listed in the Tax Procedure Law, issue documents properly and retain them for the statutory period.",
+   "alan": "vergi",
+   "kurum": "GİB",
+   "kurum_adi": "Revenue Administration (GİB)",
+   "dayanak": "213 sayılı VUK m.171–242",
+   "oncelik": "kritik",
+   "teslim_turu": "surekli",
+   "kosullar": {}
+  },
+  {
+   "kod": "yillik-izin",
+   "baslik": "Annual paid leave",
+   "hukum": "Annual leave of 14–26 days is granted depending on seniority; a leave register or equivalent is kept.",
+   "alan": "is",
+   "kurum": "ÇSGB",
+   "kurum_adi": "Ministry of Labour and Social Security",
+   "dayanak": "4857 sayılı İş K. m.53–59",
+   "oncelik": "yuksek",
+   "teslim_turu": "periyodik",
+   "kosullar": {
+    "min_calisan": 1
+   }
+  }
+ ],
+ "dil": "en",
+ "ceviri_notu": "English translation of the approved Turkish catalogue (/veri/profil.json). Legal basis citations are kept in Turkish."
+}

@@ -1,0 +1,45 @@
+name: Polimetrics Ücretsiz Haber ve Regülasyon Radarı
+
+on:
+  schedule:
+    # Günde 3 kez (TSİ 08:00, 14:00, 20:00 -> UTC 05:00, 11:00, 17:00) ücretsiz çalışır
+    - cron: '0 5,11,17 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  collect-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repo kodunu çek
+        uses: actions/checkout@v4
+
+      - name: Python 3.12 kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Hafif HTTP istemcisini yükle
+        run: pip install httpx
+
+      - name: Açık kaynakları tara ve HTML/JSON paketini güncelle
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ -n "$GEMINI_API_KEY" ]; then
+            python scripts/crawler_bot.py --collect --provider gemini
+          else
+            python scripts/crawler_bot.py --collect --provider rule_fallback
+          fi
+
+      - name: Yeni sinyaller varsa commit at (Vercel otomatik deploy eder)
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "polimetrics-bot"
+            git config user.email "bot@polimetrics.tr"
+            git add veri/ index.html en/index.html
+            git commit -m "chore(veri): otomatik regülasyon sinyali güncellemesi"
+            git push
+          fi

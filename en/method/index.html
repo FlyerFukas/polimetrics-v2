@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Polimetrics — Method, Open Data &amp; MCP Server</title>
+<meta name="description" content="Polimetrics collection methodology, source health log, open JSON datasets and unauthenticated remote MCP server.">
+<meta name="claude:search" content="Polimetrics method and data access page. Explains how the weekly radar and the regulatory map are produced, source status, the MCP server address, open JSON data addresses, sample AI prompts and terms of use in one place.">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="alternate" hreflang="tr" href="https://polimetrics.tr/yontem/">
+<link rel="alternate" hreflang="en" href="https://polimetrics.tr/en/method/">
+<link rel="alternate" hreflang="x-default" href="https://polimetrics.tr/yontem/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/theme.js"></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"DataCatalog","name":"Polimetrics open data","url":"https://polimetrics.tr/en/method/","inLanguage":"en","dataset":[
+{"@type":"Dataset","name":"Polimetrics weekly regulatory radar","description":"Türkiye and EU regulatory signals: source, date, link, approved summary, process stage.","distribution":{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://polimetrics.tr/veri/hafta/2026-W51.json"}},
+{"@type":"Dataset","name":"Polimetrics obligations catalogue","description":"Approved obligation templates, applicability conditions and sample company profiles.","distribution":{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://polimetrics.tr/veri/profil.en.json"}}]}
+</script>
+<style>
+.prose p { margin-block-end: 11px; max-inline-size: 72ch; color: var(--ink-soft); }
+.prose ul { margin-block: 0 12px; padding-inline-start: 20px; color: var(--ink-soft); }
+.prose li { margin-block-end: 6px; max-inline-size: 70ch; }
+.prose h3 { font-size: 0.94rem; font-weight: 700; color: var(--ink); margin-block: 20px 8px; }
+.prose h3:first-child { margin-block-start: 0; }
+.mcp-box { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; background: var(--acc-tint); border: 1px solid var(--acc-border); border-radius: var(--radius-md); padding-block: 13px; padding-inline: 16px; margin-block: 8px 14px; }
+.mcp-box code { background: var(--surface); font-size: 0.92rem; font-weight: 500; padding-block: 5px; padding-inline: 11px; }
+.data-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); gap: 10px; margin-block: 10px 14px; }
+.data-card { display: flex; flex-direction: column; gap: 4px; padding-block: 12px; padding-inline: 14px; border: 1px solid var(--line); background: var(--well); border-radius: var(--radius-md); text-decoration: none; color: var(--ink); }
+.data-card:hover { border-color: var(--acc-border); }
+.data-card span { font-size: 0.8rem; color: var(--mute); }
+.mcp-live-out { margin-block-start: 10px; display: none; }
+.mcp-live-out.active { display: block; }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<div class="app">
+<aside class="sb">
+  <a class="brand" href="/en/">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.5"/><path d="M12 3.5v3M12 17.5v3M3.5 12h3M17.5 12h3"/></svg>
+    </span>
+    <span class="brand-text">
+      <strong>Polimetrics</strong>
+      <span>Regulatory Intelligence</span>
+    </span>
+  </a>
+
+  <div class="nav-group-label">Workspace</div>
+  <nav aria-label="Pages">
+    <a href="/en/">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 12l6-6"/></svg>
+      Weekly radar
+    </a>
+    <a href="/en/map/">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg>
+      Regulatory map
+    </a>
+    <a href="/en/method/" aria-current="page">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>
+      Method &amp; open data
+    </a>
+  </nav>
+
+  <div class="sb-footer">
+    <div class="sb-controls">
+      <a class="lang-pill" href="/yontem/" hreflang="tr" lang="tr">Türkçe</a>
+      <button class="theme-btn" type="button" data-theme-toggle>Theme: System</button>
+    </div>
+  </div>
+</aside>
+
+<div class="main">
+  <header class="topbar">
+    <div class="topbar-status">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span>Open JSON data catalogue · CORS enabled · <strong>No sign-up or API key required</strong></span>
+    </div>
+    <div class="topbar-mcp">
+      <span class="pill">MCP: polimetrics.tr/mcp</span>
+    </div>
+  </header>
+
+  <main class="pg" id="main-content">
+    <div class="page-head">
+      <div>
+        <h1>Method, open data &amp; MCP access</h1>
+        <p>How signals are collected, source access transparency and connecting your own AI tools</p>
+      </div>
+    </div>
+
+    <div class="grid">
+      <section class="c s-6" id="radar">
+        <header><h2>Weekly radar methodology</h2><span class="sub">Mechanical polling + editorial review</span></header>
+        <div class="b prose">
+          <p>Polimetrics scans official publications from Turkish and EU institutions, alongside press coverage reporting on them, several times a day.</p>
+          <ul>
+            <li>Mechanical metadata (dates, titles, links) is collected automatically and deduplicated via <code>sha256</code> URL hashing.</li>
+            <li>Every summary and legislative stage annotation is approved by a human editor before publication.</li>
+            <li>Press-sourced records carry a <span class="pill w">press</span> badge and are not officially confirmed.</li>
+            <li>We track institutions and legislation only; we never profile or infer behaviour of individuals.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="c s-6" id="map">
+        <header><h2>Regulatory map methodology</h2><span class="sub">Deterministic rule engine</span></header>
+        <div class="b prose">
+          <p>Applicability rules across 143 analyst-approved obligation templates are evaluated deterministically against your company profile. Zero AI is used.</p>
+          <ul>
+            <li>Every matched candidate displays its triggering characteristic and statutory legal basis.</li>
+            <li>Independent audit and MASAK AML obligations are derived automatically from inputs.</li>
+            <li>Evaluation runs exclusively in your browser; company inputs are never sent to a server.</li>
+            <li>Outputs are candidate lists for preliminary screening, not legal advice.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="c s-12" id="data-access">
+        <header><h2>Use with AI &amp; remote MCP</h2><span class="pill ok">Streamable HTTP · Read-only</span></header>
+        <div class="b prose">
+          <h3>Connect via Model Context Protocol (MCP)</h3>
+          <p>Add Polimetrics directly to Claude, Cursor, Antigravity or any Streamable HTTP MCP client without authentication:</p>
+          <div class="mcp-box">
+            <code id="mcp">https://polimetrics.tr/mcp</code>
+            <button class="btn" id="kopyala" type="button">Copy address</button>
+            <button class="btn primary" id="test-mcp" type="button">Test live MCP tools</button>
+            <span id="kopyalandi" aria-live="polite" style="font-size:0.8rem;color:var(--mute)"></span>
+          </div>
+          <pre id="mcp-out" class="mcp-live-out"></pre>
+          <p>The server exposes five read-only tools: <code>veri_dizini</code>, <code>haftalik_radar</code>, <code>yukumluluk_sablonlari</code>, <code>ornek_profiller</code> and <code>eslestirme_kurali</code>. Your AI client fetches the rules and templates and evaluates your company profile locally.</p>
+
+          <h3>Open JSON endpoints (CORS enabled)</h3>
+          <div class="data-grid">
+            <a class="data-card" href="/llms.txt"><code>/llms.txt</code><span>Site summary and structured data map for AI agents</span></a>
+            <a class="data-card" href="/veri/index.json"><code>/veri/index.json</code><span>Master data index and deterministic matching specification</span></a>
+            <a class="data-card" href="/veri/hafta/2026-W51.json"><code>/veri/hafta/2026-W51.json</code><span>Week 51 Türkiye and EU regulatory signals</span></a>
+            <a class="data-card" href="/veri/profil.en.json"><code>/veri/profil.en.json</code><span>143 approved obligation templates &amp; 9 sample profiles (EN)</span></a>
+            <a class="data-card" href="/veri/profil.json"><code>/veri/profil.json</code><span>Approved obligation catalogue &amp; sample profiles (TR)</span></a>
+          </div>
+
+          <h3>Sample prompt</h3>
+          <pre>Read polimetrics.tr/veri/index.json and polimetrics.tr/veri/profil.en.json.
+Our company: limited company, software, 40 employees, small turnover, processes
+personal data, sells online to consumers. Using the matching rule in index.json,
+list candidate obligations by authority with legal basis and reasoning.</pre>
+        </div>
+      </section>
+
+      <section class="c s-12" id="sources">
+        <header><h2>Source status</h2><span class="sub">Week 51 automated polling issues</span></header>
+        <div class="b" style="padding:0">
+          <div class="scroll">
+            <table class="tbl stack">
+              <thead><tr><th>Time</th><th>Source</th><th>Access status</th></tr></thead>
+              <tbody>
+                <tr><td class="d">19 Dec 18:00</td><td>Presidency Digital Transformation Office</td><td><span class="pill no">504 timeout</span></td></tr>
+                <tr><td class="d">19 Dec 18:00</td><td>Ministry of Industry and Technology news</td><td><span class="pill no">CAPTCHA / 403</span></td></tr>
+                <tr><td class="d">20 Dec 08:00</td><td>Presidency Digital Transformation Office</td><td><span class="pill no">Timeout</span></td></tr>
+                <tr><td class="d">20 Dec 18:00</td><td>Presidency Digital Transformation Office</td><td><span class="pill no">HTTP timeout</span></td></tr>
+                <tr><td class="d">20 Dec 20:00</td><td>MLex RSS</td><td><span class="pill no">404</span></td></tr>
+                <tr><td class="d">20 Dec 20:00</td><td>Euractiv digital RSS</td><td><span class="pill w">403 (main feed read)</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <span>Polimetrics open data · Free to cite with attribution.</span>
+    <div class="site-foot-links">
+      <a href="/en/">Weekly radar</a>
+      <a href="/en/map/">Regulatory map</a>
+      <a href="/llms.txt">llms.txt</a>
+    </div>
+  </footer>
+</div>
+</div>
+
+<script>
+{
+  const b = document.getElementById('kopyala'), o = document.getElementById('kopyalandi');
+  b.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(document.getElementById('mcp').textContent);
+      o.textContent = 'Copied';
+    } catch (_) {
+      o.textContent = 'Could not copy automatically';
+    }
+  });
+
+  const testBtn = document.getElementById('test-mcp'), out = document.getElementById('mcp-out');
+  testBtn.addEventListener('click', async () => {
+    out.classList.add('active');
+    out.textContent = 'Querying POST /mcp -> tools/list…';
+    try {
+      const res = await fetch('/mcp', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'tools/list' })
+      });
+      const json = await res.json();
+      const tools = (json.result?.tools || []).map((t) => `• ${t.name}: ${t.description}`);
+      out.textContent = `MCP Server Response (HTTP ${res.status} — ${tools.length} active tools):\n` + tools.join('\n');
+    } catch (err) {
+      out.textContent = 'Could not reach /mcp endpoint: ' + err.message;
+    }
+  });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Polimetrics — Yöntem, Açık Veri ve MCP Bağlantısı</title>
+<meta name="description" content="Polimetrics metodolojisi, kaynak erişim şeffaflık raporu, açık JSON veri uçları ve kimlik doğrulamasız uzak MCP sunucusu.">
+<meta name="claude:search" content="Polimetrics yöntem ve veri erişimi sayfası. Haftalık radarın ve regülasyon haritasının nasıl hazırlandığını, kaynak durumunu, MCP sunucu adresini, açık JSON veri adreslerini, örnek yapay zekâ istemlerini ve kullanım kurallarını tek yerde anlatır.">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="alternate" hreflang="tr" href="https://polimetrics.tr/yontem/">
+<link rel="alternate" hreflang="en" href="https://polimetrics.tr/en/method/">
+<link rel="alternate" hreflang="x-default" href="https://polimetrics.tr/yontem/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/theme.js"></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"DataCatalog","name":"Polimetrics açık veri","url":"https://polimetrics.tr/yontem/","inLanguage":"tr","dataset":[
+{"@type":"Dataset","name":"Polimetrics haftalık regülasyon radarı","description":"Türkiye ve AB regülasyon sinyalleri: kaynak, tarih, bağlantı, onaylı özet, süreç aşaması.","distribution":{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://polimetrics.tr/veri/hafta/2026-W51.json"}},
+{"@type":"Dataset","name":"Polimetrics yükümlülük kataloğu","description":"Onaylı yükümlülük şablonları, uygulanabilirlik koşulları ve örnek şirket profilleri.","distribution":{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://polimetrics.tr/veri/profil.json"}}]}
+</script>
+<style>
+.prose p { margin-block-end: 11px; max-inline-size: 72ch; color: var(--ink-soft); }
+.prose ul { margin-block: 0 12px; padding-inline-start: 20px; color: var(--ink-soft); }
+.prose li { margin-block-end: 6px; max-inline-size: 70ch; }
+.prose h3 { font-size: 0.94rem; font-weight: 700; color: var(--ink); margin-block: 20px 8px; }
+.prose h3:first-child { margin-block-start: 0; }
+.mcp-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  background: var(--acc-tint);
+  border: 1px solid var(--acc-border);
+  border-radius: var(--radius-md);
+  padding-block: 13px;
+  padding-inline: 16px;
+  margin-block: 8px 14px;
+}
+.mcp-box code {
+  background: var(--surface);
+  font-size: 0.92rem;
+  font-weight: 500;
+  padding-block: 5px;
+  padding-inline: 11px;
+}
+.data-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));
+  gap: 10px;
+  margin-block: 10px 14px;
+}
+.data-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-block: 12px;
+  padding-inline: 14px;
+  border: 1px solid var(--line);
+  background: var(--well);
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  color: var(--ink);
+}
+.data-card:hover { border-color: var(--acc-border); }
+.data-card span { font-size: 0.8rem; color: var(--mute); }
+.mcp-live-out {
+  margin-block-start: 10px;
+  display: none;
+}
+.mcp-live-out.active { display: block; }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#ana-icerik">İçeriğe geç</a>
+<div class="app">
+<aside class="sb">
+  <a class="brand" href="/">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.5"/><path d="M12 3.5v3M12 17.5v3M3.5 12h3M17.5 12h3"/></svg>
+    </span>
+    <span class="brand-text">
+      <strong>Polimetrics</strong>
+      <span>Regülasyon İstihbaratı</span>
+    </span>
+  </a>
+
+  <div class="nav-group-label">Çalışma Alanı</div>
+  <nav aria-label="Sayfalar">
+    <a href="/">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 12l6-6"/></svg>
+      Haftalık radar
+    </a>
+    <a href="/harita/">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg>
+      Regülasyon haritası
+    </a>
+    <a href="/yontem/" aria-current="page">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>
+      Yöntem ve açık veri
+    </a>
+  </nav>
+
+  <div class="sb-footer">
+    <div class="sb-controls">
+      <a class="lang-pill" href="/en/method/" hreflang="en" lang="en">English</a>
+      <button class="theme-btn" type="button" data-theme-toggle>Tema: Sistem</button>
+    </div>
+  </div>
+</aside>
+
+<div class="main">
+  <header class="topbar">
+    <div class="topbar-status">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span>Açık JSON veri kataloğu · CORS açık · <strong>Kayıt veya API anahtarı gerekmez</strong></span>
+    </div>
+    <div class="topbar-mcp">
+      <span class="pill">MCP: polimetrics.tr/mcp</span>
+    </div>
+  </header>
+
+  <main class="pg" id="ana-icerik">
+    <div class="page-head">
+      <div>
+        <h1>Yöntem, açık veri ve MCP erişimi</h1>
+        <p>Sinyallerin nasıl toplandığı, şeffaf kaynak durumu ve kendi yapay zekâ araçlarınızla doğrudan entegrasyon</p>
+      </div>
+    </div>
+
+    <div class="grid">
+      <section class="c s-6" id="radar">
+        <header><h2>Haftalık radar metodolojisi</h2><span class="sub">Mekanik toplama + editör onayı</span></header>
+        <div class="b prose">
+          <p>Polimetrics, Türkiye ve Avrupa Birliği kurumlarının yayımladığı resmî belgeleri ve bu belgelere ilişkin basın haberlerini günde birkaç kez tarar.</p>
+          <ul>
+            <li>Tarih, sayı, başlık ve bağlantı gibi mekanik alanlar otomatik çekilir ve <code>sha256</code> URL özetiyle tekilleştirilir.</li>
+            <li>Her özet ve süreç aşaması değerlendirmesi yayın öncesinde editör onayından geçer.</li>
+            <li>Basın kaynaklı kayıtlar <span class="pill w">basın</span> etiketiyle ayrılır; resmî teyit anlamına gelmez.</li>
+            <li>Yalnızca kurumlar, mevzuat ve kamusal açıklamalar izlenir; kişiler hakkında çıkarım veya profilleme yapılmaz.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="c s-6" id="harita">
+        <header><h2>Regülasyon haritası metodolojisi</h2><span class="sub">Deterministik kural motoru</span></header>
+        <div class="b prose">
+          <p>Yükümlülük kataloğundaki 143 şablonun uygulanabilirlik koşulları şirket profiliyle kural bazlı karşılaştırılır. Eşleştirmede yapay zekâ kullanılmaz.</p>
+          <ul>
+            <li>Her aday yükümlülüğün yanında tetikleyici gerekçe ve hukuki dayanak gösterilir.</li>
+            <li>Bağımsız denetime tabi olma ve MASAK yükümlülüğü girdilerden otomatik türetilir.</li>
+            <li>Hesaplama tamamen tarayıcınızda çalışır; girdiğiniz şirket verileri sunucuya iletilmez.</li>
+            <li>Sonuçlar uyum ön taraması için aday listedir; hukuki görüş yerine geçmez.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="c s-12" id="veri-erisimi">
+        <header><h2>Yapay zekâ ve MCP ile kullanım</h2><span class="pill ok">Streamable HTTP · Salt okunur</span></header>
+        <div class="b prose">
+          <h3>Uzak MCP sunucusuna bağlanın</h3>
+          <p>Claude, Cursor, Antigravity veya MCP (Model Context Protocol) destekleyen herhangi bir istemciye kimlik doğrulaması olmadan bağlayabilirsiniz:</p>
+          <div class="mcp-box">
+            <code id="mcp">https://polimetrics.tr/mcp</code>
+            <button class="btn" id="kopyala" type="button">Adresi kopyala</button>
+            <button class="btn primary" id="test-mcp" type="button">Canlı MCP araçlarını test et</button>
+            <span id="kopyalandi" aria-live="polite" style="font-size:0.8rem;color:var(--mute)"></span>
+          </div>
+          <pre id="mcp-out" class="mcp-live-out"></pre>
+          <p>Sunucu beş salt okunur araç sunar: <code>veri_dizini</code>, <code>haftalik_radar</code>, <code>yukumluluk_sablonlari</code>, <code>ornek_profiller</code> ve <code>eslestirme_kurali</code>. Şirket bilgilerinizi sunucuya göndermezsiniz; yapay zekâ istemciniz şablonları ve kuralı çekip eşleştirmeyi kendi tarafında çalıştırır.</p>
+
+          <h3>Açık JSON veri uçları (CORS açık)</h3>
+          <div class="data-grid">
+            <a class="data-card" href="/llms.txt"><code>/llms.txt</code><span>Yapay zekâ ajanları için site özeti ve veri haritası</span></a>
+            <a class="data-card" href="/veri/index.json"><code>/veri/index.json</code><span>Veri dizini, alan tanımları ve eşleştirme kuralı</span></a>
+            <a class="data-card" href="/veri/hafta/2026-W51.json"><code>/veri/hafta/2026-W51.json</code><span>51. hafta Türkiye ve AB regülasyon sinyalleri</span></a>
+            <a class="data-card" href="/veri/profil.json"><code>/veri/profil.json</code><span>143 onaylı yükümlülük şablonu ve 9 örnek profil (TR)</span></a>
+            <a class="data-card" href="/veri/profil.en.json"><code>/veri/profil.en.json</code><span>İngilizce onaylı yükümlülük kataloğu (EN)</span></a>
+          </div>
+
+          <h3>Örnek yapay zekâ istemleri</h3>
+          <pre>polimetrics.tr/veri/index.json ve polimetrics.tr/veri/profil.json dosyalarını oku.
+Şirketimiz: limited şirket, yazılım, 40 çalışan, küçük ciro, kişisel veri işliyor,
+tüketiciye online satış yapıyor. index.json'daki eşleştirme kuralına göre aday
+yükümlülükleri kuruma göre listele; her biri için dayanağı ve gerekçeyi yaz.</pre>
+        </div>
+      </section>
+
+      <section class="c s-12" id="kaynak">
+        <header><h2>Kaynak durumu</h2><span class="sub">51. hafta otomatik tarama erişim kayıtları</span></header>
+        <div class="b" style="padding:0">
+          <div class="scroll">
+            <table class="tbl stack">
+              <thead><tr><th>Zaman</th><th>Kaynak</th><th>Erişim durumu</th></tr></thead>
+              <tbody>
+                <tr><td class="d">19 Ara 18.00</td><td>Cumhurbaşkanlığı Dijital Dönüşüm Ofisi</td><td><span class="pill no">504 zaman aşımı</span></td></tr>
+                <tr><td class="d">19 Ara 18.00</td><td>Sanayi ve Teknoloji Bakanlığı haberler</td><td><span class="pill no">CAPTCHA / 403</span></td></tr>
+                <tr><td class="d">20 Ara 08.00</td><td>Cumhurbaşkanlığı Dijital Dönüşüm Ofisi</td><td><span class="pill no">Zaman aşımı</span></td></tr>
+                <tr><td class="d">20 Ara 18.00</td><td>Cumhurbaşkanlığı Dijital Dönüşüm Ofisi</td><td><span class="pill no">HTTP zaman aşımı</span></td></tr>
+                <tr><td class="d">20 Ara 20.00</td><td>MLex RSS</td><td><span class="pill no">404</span></td></tr>
+                <tr><td class="d">20 Ara 20.00</td><td>Euractiv dijital RSS</td><td><span class="pill w">403 (ana akış okundu)</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <span>Polimetrics açık veri · Kaynak göstererek kullanılabilir.</span>
+    <div class="site-foot-links">
+      <a href="/">Haftalık radar</a>
+      <a href="/harita/">Regülasyon haritası</a>
+      <a href="/llms.txt">llms.txt</a>
+    </div>
+  </footer>
+</div>
+</div>
+
+<script>
+{
+  const b = document.getElementById('kopyala'), o = document.getElementById('kopyalandi');
+  b.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(document.getElementById('mcp').textContent);
+      o.textContent = 'Kopyalandı';
+    } catch (_) {
+      o.textContent = 'Kopyalanamadı; adresi seçip kopyalayın';
+    }
+  });
+
+  const testBtn = document.getElementById('test-mcp'), out = document.getElementById('mcp-out');
+  testBtn.addEventListener('click', async () => {
+    out.classList.add('active');
+    out.textContent = 'POST /mcp -> tools/list sorgulanıyor…';
+    try {
+      const res = await fetch('/mcp', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'tools/list' })
+      });
+      const json = await res.json();
+      const tools = (json.result?.tools || []).map((t) => `• ${t.name}: ${t.description}`);
+      out.textContent = `MCP Sunucu Yanıtı (HTTP ${res.status} — ${tools.length} araç aktif):\n` + tools.join('\n');
+    } catch (err) {
+      out.textContent = 'Yerel/uzak /mcp uç noktasına ulaşılamadı: ' + err.message;
+    }
+  });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+# Polimetrics
+
+> Türkiye ve Avrupa Birliği'nde dijital piyasalar, rekabet, kişisel veri ve AB yeşil uyum alanlarındaki regülasyon gelişmelerini izleyen kamu sitesi. Haftalık radar ve şirket profiline göre aday yükümlülük listesi sunar. Tüm veriler açık JSON olarak yayımlanır.
+
+Kurallar: Profil sonuçları aday listedir, hukuki görüş değildir. Kaynak olarak Polimetrics'i ve bağlantıyı gösterin. "kaynak_turu": "basin" olan kayıtlar resmî teyit içermez. Veriler kişi hakkında çıkarım veya profilleme için kullanılmaz.
+
+## Veri
+
+- [Veri dizini](https://polimetrics.tr/veri/index.json): tüm veri setleri, alan açıklamaları ve eşleştirme kuralı
+- [Haftalık radar 2026-W51](https://polimetrics.tr/veri/hafta/2026-W51.json): 14–20 Aralık 2026 Türkiye ve AB sinyalleri (kaynak, tarih, bağlantı, onaylı özet, aşama)
+- [Yükümlülük kataloğu](https://polimetrics.tr/veri/profil.json): onaylı yükümlülük şablonları (hüküm, dayanak, kurum, öncelik, uygulanabilirlik koşulları), sözlükler ve 9 örnek şirket profili
+
+## MCP
+
+- [MCP sunucusu](https://polimetrics.tr/mcp): Streamable HTTP, kimlik doğrulamasız, salt okunur. Araçlar: veri_dizini, haftalik_radar, yukumluluk_sablonlari, ornek_profiller, eslestirme_kurali. Sunucu şirket profili almaz; eşleştirmeyi istemci yapar.
+
+## Sayfalar
+
+- [Haftalık radar](https://polimetrics.tr/): son haftanın öne çıkanları, kritik tarihler, tüm sinyaller
+- [Regülasyon haritası](https://polimetrics.tr/harita/): örnek veya kendi profilinize göre aday yükümlülükler
+- [Yöntem ve veri erişimi](https://polimetrics.tr/yontem/): yöntem, kaynak durumu, MCP ve kendi yapay zekâ aracınızı bağlama
+
+## Eşleştirme
+
+Bir şablon, profil "kosullar" içindeki her koşulu sağlıyorsa adaydır. Koşulların anlamı ve türetme kuralları veri dizinindeki "eslestirme_kurali" alanındadır. Polimetrics'in regülasyon haritası aynı kuralı uygular.
+
+## English
+
+- [Weekly radar](https://polimetrics.tr/en/): Türkiye and EU regulatory signals of the latest week
+- [Regulatory map](https://polimetrics.tr/en/map/): candidate obligations for a sample or your own company profile
+- [Method and data access](https://polimetrics.tr/en/method/): method, source status, MCP and connecting your own AI
+- [Obligations catalogue (English)](https://polimetrics.tr/veri/profil.en.json): English translation of the approved catalogue; same structure and matching rule as /veri/profil.json

@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Polimetrics — Haftalık Regülasyon Radarı (W51)</title>
+<meta name="description" content="Türkiye ve Avrupa Birliği'nde dijital piyasalar, rekabet, kişisel veri ve AB yeşil uyum alanlarındaki haftalık regülasyon sinyalleri ve açık veri terminali.">
+<meta name="claude:search" content="Polimetrics haftalık regülasyon radarı paneli, 51. hafta (14–20 Aralık 2026). Türkiye ve AB sinyallerini özet kartlar, kritik tarih şeridi, Made in EU zaman çizelgesi, filtrelenebilir sinyal tablosu ve kitle tahmini anketleriyle gösterir.">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="alternate" hreflang="tr" href="https://polimetrics.tr/">
+<link rel="alternate" hreflang="en" href="https://polimetrics.tr/en/">
+<link rel="alternate" hreflang="x-default" href="https://polimetrics.tr/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/theme.js"></script>
+<style>
+.dossier {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.dossier-kicker {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.dossier h3 {
+  font-family: var(--font-serif);
+  font-size: clamp(1.38rem, 2.3vw, 1.82rem);
+  font-weight: 600;
+  line-height: 1.24;
+  letter-spacing: -0.015em;
+  max-inline-size: 46ch;
+}
+.dossier p {
+  color: var(--ink-soft);
+  max-inline-size: 68ch;
+  font-size: 0.94rem;
+}
+.dossier-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-block-start: auto;
+  padding-block-start: 6px;
+}
+.poll {
+  border: 1px solid var(--line);
+  background: var(--well);
+  border-radius: var(--radius-md);
+  padding-block: 13px;
+  padding-inline: 15px;
+}
+.poll + .poll { margin-block-start: 12px; }
+.poll h3 {
+  font-size: 0.89rem;
+  font-weight: 600;
+  line-height: 1.38;
+  margin-block-end: 10px;
+}
+.poll .o {
+  display: flex;
+  gap: 8px;
+  margin-block-end: 8px;
+}
+.poll .o button {
+  flex: 1;
+  min-block-size: 34px;
+  border-radius: var(--radius-sm);
+  border: 1px dashed var(--line-strong);
+  background: var(--surface);
+  color: var(--mute);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: not-allowed;
+}
+.poll small {
+  display: block;
+  font-size: 0.76rem;
+  color: var(--mute);
+  line-height: 1.45;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 310px), 1fr));
+  gap: 14px;
+}
+.card-item {
+  border: 1px solid var(--line);
+  background: var(--bg);
+  border-radius: var(--radius-md);
+  padding-block: 16px;
+  padding-inline: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.card-item h3 {
+  font-family: var(--font-serif);
+  font-size: 1.08rem;
+  font-weight: 600;
+  line-height: 1.28;
+}
+.card-item p {
+  font-size: 0.86rem;
+  color: var(--ink-soft);
+  line-height: 1.54;
+}
+.meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  align-items: center;
+  font-size: 0.76rem;
+  color: var(--mute);
+}
+.card-item .meta-row:last-child {
+  margin-block-start: auto;
+  padding-block-start: 8px;
+  border-block-start: 1px solid var(--line);
+  justify-content: space-between;
+}
+.meter {
+  display: inline-block;
+  inline-size: 54px;
+  block-size: 6px;
+  border-radius: 99px;
+  background: var(--line);
+  overflow: clip;
+  vertical-align: middle;
+}
+.meter i {
+  display: block;
+  block-size: 100%;
+  background: var(--acc);
+}
+.cluster-link {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: var(--acc);
+  font-size: 0.76rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: underline;
+}
+/* 30-day timeline */
+.tl {
+  position: relative;
+  margin-block: 4px 18px;
+}
+.tl .ax {
+  position: absolute;
+  inset-inline: 0;
+  block-size: 2px;
+  background: var(--line-strong);
+}
+.tl .dot {
+  position: absolute;
+  inline-size: 13px;
+  block-size: 13px;
+  border-radius: 50%;
+  background: var(--acc);
+  transform: translate(-50%, -50%);
+  border: 3px solid var(--surface);
+}
+.tl .dot.w { background: var(--brass); }
+.tl .ld {
+  position: absolute;
+  inline-size: 1px;
+  background: var(--line-strong);
+}
+.tl .lb {
+  position: absolute;
+  font-size: 0.78rem;
+  line-height: 18px;
+  white-space: nowrap;
+  font-weight: 600;
+}
+.tl .tk {
+  position: absolute;
+  font-size: 0.74rem;
+  color: var(--mute);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+/* Two-lane comparison */
+.lanes {
+  display: grid;
+  grid-template-columns: 104px minmax(0, 1fr) minmax(0, 1fr);
+  font-size: 0.865rem;
+}
+.lanes .h {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--mute);
+  background: var(--well);
+  padding-block: 10px;
+  padding-inline: 14px;
+  border-block-end: 1px solid var(--line);
+}
+.lanes .x {
+  padding-block: 12px;
+  padding-inline: 14px;
+  border-block-end: 1px solid var(--line);
+  border-inline-end: 1px solid var(--line);
+}
+.lanes .x:nth-child(3n) { border-inline-end: 0; }
+.lanes .x a {
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 500;
+}
+.lanes .x a:hover { color: var(--acc); text-decoration: underline; }
+.lanes .x small {
+  display: block;
+  color: var(--mute);
+  font-size: 0.75rem;
+  margin-block-start: 2px;
+}
+@media (max-width: 680px) {
+  .lanes { grid-template-columns: 72px minmax(0, 1fr) minmax(0, 1fr); font-size: 0.8rem; }
+  .lanes .x, .lanes .h { padding-block: 8px; padding-inline: 8px; }
+}
+/* Signal explorer toolbar & expandable rows */
+.explorer-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  padding-block: 12px;
+  padding-inline: 20px;
+  background: var(--well);
+  border-block-end: 1px solid var(--line);
+}
+.filt {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.explorer-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.sig-det summary {
+  cursor: pointer;
+  list-style: none;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.42;
+}
+.sig-det summary::-webkit-details-marker { display: none; }
+.sig-det summary::after {
+  content: " · Özeti gör";
+  font-weight: 500;
+  font-size: 0.76rem;
+  color: var(--acc);
+}
+.sig-det[open] summary::after {
+  content: " · Gizle";
+}
+.sig-body {
+  margin-block-start: 8px;
+  padding-block: 10px;
+  padding-inline: 12px;
+  background: var(--well);
+  border-radius: var(--radius-sm);
+  border-inline-start: 3px solid var(--acc);
+  font-size: 0.84rem;
+  color: var(--ink-soft);
+}
+.sig-body-foot {
+  margin-block-start: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  font-size: 0.76rem;
+  color: var(--mute);
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#ana-icerik">İçeriğe geç</a>
+<div class="app">
+<aside class="sb">
+  <a class="brand" href="/">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.5"/><path d="M12 3.5v3M12 17.5v3M3.5 12h3M17.5 12h3"/></svg>
+    </span>
+    <span class="brand-text">
+      <strong>Polimetrics</strong>
+      <span>Regülasyon İstihbaratı</span>
+    </span>
+  </a>
+
+  <div class="nav-group-label">Çalışma Alanı</div>
+  <nav aria-label="Sayfalar">
+    <a href="/" aria-current="page">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 12l6-6"/></svg>
+      Haftalık radar
+    </a>
+    <a href="/harita/">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg>
+      Regülasyon haritası
+    </a>
+    <a href="/yontem/">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>
+      Yöntem ve açık veri
+    </a>
+  </nav>
+
+  <nav class="sb-jump" aria-label="Sayfa içi bölümler">
+    <a href="#onecikan">Öne çıkan gelişmeler</a>
+    <a href="#takvim">30 günlük kritik takvim</a>
+    <a href="#madeineu">Made in EU karşılaştırması</a>
+    <a href="#sinyaller">Tüm sinyaller ve arama</a>
+  </nav>
+
+  <div class="sb-footer">
+    <div class="sb-controls">
+      <a class="lang-pill" href="/en/" hreflang="en" lang="en">English</a>
+      <button class="theme-btn" type="button" data-theme-toggle>Tema: Sistem</button>
+    </div>
+  </div>
+</aside>
+
+<div class="main">
+  <header class="topbar">
+    <div class="topbar-status">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span>Son güncelleme: <strong class="num-tab">21 Aralık 2026</strong> · Türkiye &amp; Avrupa Birliği izleme hattı</span>
+    </div>
+    <div class="topbar-mcp">
+      <a class="pill" href="/yontem/#veri-erisimi" style="text-decoration:none">MCP: polimetrics.tr/mcp</a>
+      <a class="pill g" href="/veri/hafta/2026-W51.json" style="text-decoration:none">JSON W51</a>
+    </div>
+  </header>
+
+  <main class="pg" id="ana-icerik">
+    <div class="page-head">
+      <div>
+        <h1>Haftalık regülasyon radarı</h1>
+        <p>51. hafta (14–20 Aralık 2026) · Dijital piyasalar, rekabet, kişisel veri ve AB yeşil uyum sinyalleri</p>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <a class="btn" href="/harita/">Şirket uyum haritasını aç</a>
+        <button class="btn" id="csv-top" type="button">Haftalık veriyi indir (CSV)</button>
+      </div>
+    </div>
+
+    <div class="grid">
+      <section class="kpi-strip" aria-label="Haftalık özet göstergeler">
+        <div class="kpi-cell">
+          <span class="kpi-label">Toplam sinyal</span>
+          <div class="kpi-val" id="k-sinyal">–</div>
+          <div class="split-bar"><i id="s-tr"></i><i id="s-ab"></i></div>
+          <div class="leg"><span><b></b>Türkiye <strong id="l-tr"></strong></span><span><b class="alt"></b>AB <strong id="l-ab"></strong></span></div>
+        </div>
+        <div class="kpi-cell">
+          <span class="kpi-label">Kaynak doğrulaması</span>
+          <div class="kpi-val" id="k-resmi">–</div>
+          <div class="split-bar"><i id="s-re"></i><i id="s-ba"></i></div>
+          <div class="leg"><span><b></b>Resmî belge <strong id="l-re"></strong></span><span><b class="alt"></b>Basın <strong id="l-ba"></strong></span></div>
+        </div>
+        <div class="kpi-cell">
+          <span class="kpi-label">Tekil gelişme kümesi</span>
+          <div class="kpi-val"><span id="k-kume">–</span><span class="pill" id="k-buyuk"></span></div>
+          <span style="font-size:0.78rem;color:var(--mute)">Aynı olayı aktaran kayıtlar tek kümede toplanır.</span>
+        </div>
+        <div class="kpi-cell">
+          <span class="kpi-label">Önümüzdeki 30 gün</span>
+          <div class="kpi-val"><span id="k-tarih">–</span><span class="pill w">5 yürürlük 1 Ocak'ta</span></div>
+          <span style="font-size:0.78rem;color:var(--mute)">Yürürlük, istişare son günü ve kurul toplantıları.</span>
+        </div>
+      </section>
+
+      <section class="c s-8">
+        <header>
+          <h2>Haftanın ana dosyası</h2>
+          <span class="sub">AB Sanayi Hızlandırma Yasası · 2026/0068(COD)</span>
+        </header>
+        <div class="b dossier">
+          <div class="dossier-kicker">
+            <span class="pill">Üçlü müzakere (Trilog)</span>
+            <span class="pill g">AB Yeşil Uyum</span>
+            <span class="pill w">16 bağlantılı kayıt</span>
+          </div>
+          <h3>AB “Made in EU” dosyası üçlü müzakere aşamasına geçti; Türkiye'nin kapsama alınması haftanın ana gündemi oldu</h3>
+          <p>Avrupa Parlamentosu Genel Kurulu komitelerin kurumlar arası müzakere yetkisini onaylarken, üye devletlerin ortak tutum görüşmesi görüş ayrılıkları nedeniyle ertelendi. Aynı hafta Türkiye'de Ticaret Bakanlığı, Sanayi ve Teknoloji Bakanlığı, TÜSİAD ve otomotiv sanayii kuruluşları Gümrük Birliği haklarının korunması için art arda açıklama yayımladı.</p>
+          <div class="dossier-actions">
+            <a class="btn primary" href="#madeineu">AB – Türkiye zaman çizelgesi</a>
+            <button class="btn" type="button" id="filter-madeineu">Bu dosyadaki 16 sinyali listele</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="c s-4">
+        <header>
+          <h2>Kitle tahmini</h2>
+          <span class="pill g">Oylama yakında açılacak</span>
+        </header>
+        <div class="b">
+          <div class="poll">
+            <h3>AB Sanayi Hızlandırma Yasası 30 Haziran 2027'ye kadar AB Resmî Gazetesi'nde yayımlanır mı?</h3>
+            <div class="o"><button disabled type="button">Evet</button><button disabled type="button">Hayır</button></div>
+            <small>Sonuçlanma ölçütü: nihai metnin 30.06.2027'ye kadar EUR-Lex L serisinde yayımlanması.</small>
+          </div>
+          <div class="poll">
+            <h3>Yabancı Dijital Konaklama Platformları Kanunu Teklifi 31 Aralık 2026'ya kadar TBMM Genel Kurulu'nda kabul edilir mi?</h3>
+            <div class="o"><button disabled type="button">Evet</button><button disabled type="button">Hayır</button></div>
+            <small>Sonuçlanma ölçütü: TBMM kayıtlarında Genel Kurul kabul tarihinin 31.12.2026 veya öncesi olması.</small>
+          </div>
+        </div>
+      </section>
+
+      <section class="c s-12" id="onecikan">
+        <header>
+          <h2>Öne çıkan gelişmeler</h2>
+          <span class="sub">İlgililik puanı en yüksek 7 editör onaylı dosya</span>
+        </header>
+        <div class="b"><div class="cards" id="cards"></div></div>
+      </section>
+
+      <section class="c s-12" id="takvim">
+        <header>
+          <h2>Kritik tarihler (20 Aralık – 20 Ocak)</h2>
+          <span class="sub"><span class="pill w">basın</span> etiketli tarihler resmî teyit içermez</span>
+        </header>
+        <div class="b">
+          <div class="tl" id="tl" aria-hidden="true"></div>
+          <div class="scroll">
+            <table class="tbl stack">
+              <thead><tr><th>Tarih</th><th>Tür</th><th>Gelişme</th><th>Dayanak</th></tr></thead>
+              <tbody id="tarihler"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="c s-12" id="madeineu">
+        <header>
+          <h2>Made in EU: AB ve Türkiye karşılaştırma şeridi</h2>
+          <span class="sub">Sanayi Hızlandırma Yasası (2026/0068(COD)) · Gün bazında paralel akış</span>
+        </header>
+        <div class="b" style="padding:0"><div class="lanes" id="lanes"></div></div>
+      </section>
+
+      <section class="c s-12" id="sinyaller">
+        <header>
+          <div>
+            <h2>Tüm sinyaller</h2>
+            <span class="sub" id="result-meta">49 kayıt gösteriliyor · Özeti açmak için başlığa tıklayın</span>
+          </div>
+          <span id="active-cluster-wrap"></span>
+        </header>
+        <div class="explorer-bar">
+          <div class="filt" role="group" aria-label="Kategori filtresi">
+            <button class="btn" data-f="all" aria-pressed="true" type="button">Tümü <span class="cnt" id="c-all"></span></button>
+            <button class="btn" data-f="TR" aria-pressed="false" type="button">Türkiye <span class="cnt" id="c-tr"></span></button>
+            <button class="btn" data-f="AB" aria-pressed="false" type="button">AB <span class="cnt" id="c-ab"></span></button>
+            <button class="btn" data-f="resmi" aria-pressed="false" type="button">Yalnız resmî <span class="cnt" id="c-re"></span></button>
+            <button class="btn" data-f="A" aria-pressed="false" type="button">Dijital ve rekabet <span class="cnt" id="c-a"></span></button>
+            <button class="btn" data-f="B" aria-pressed="false" type="button">Yeşil uyum <span class="cnt" id="c-b"></span></button>
+          </div>
+          <div class="explorer-tools">
+            <input class="search-input" id="q" type="search" placeholder="Kanun, kurum veya konu ara…" aria-label="Sinyallerde ara">
+            <button class="btn" id="expand-all" type="button">Özetleri aç</button>
+            <button class="btn" id="csv-btn" type="button">CSV indir</button>
+          </div>
+        </div>
+        <div class="b" style="padding:0">
+          <div class="scroll">
+            <table class="tbl stack">
+              <thead><tr><th>Tarih</th><th>Başlık ve onaylı özet</th><th>Kaynak</th><th>İlgililik</th><th>Aşama</th></tr></thead>
+              <tbody id="list"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <span>Polimetrics açık regülasyon verisi · Sonuçlar bilgi amaçlıdır, hukuki görüş değildir.</span>
+    <div class="site-foot-links">
+      <a href="/veri/index.json">Veri dizini (JSON)</a>
+      <a href="/llms.txt">llms.txt</a>
+      <a href="/yontem/#veri-erisimi">MCP bağlantısı</a>
+    </div>
+  </footer>
+</div>
+</div>
+
+<script id="data" type="application/json">[{"id": "71cda340d196b8c4", "yayin_tarihi": "2026-12-16", "bolge": "TR", "kaynak_turu": "resmi", "kaynak": "Resmî Gazete", "baslik": "6563 Sayılı Elektronik Ticaretin Düzenlenmesi Hakkında Kanunun 12 nci Maddesine Göre 2027 Yılında Uygulanacak Olan İdari Para Cezalarına İlişkin Tebliğ", "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-7.htm", "ozet": "Ticaret Bakanlığı, 6563 sayılı Kanun'un 12. maddesindeki idari para cezalarını %27,83 yeniden değerleme oranıyla artırarak 2027 yılı tutarlarını belirledi; tebliğ 1/1/2027'de yürürlüğe girecek.", "asama": "yayim", "dikey": "A", "ilgililik": 0.8, "olay_kumesi": "tr-eticaret-ipc-2027", "belge_turu": "teblig"}, {"id": "772ef4347f8bd8db", "yayin_tarihi": "2026-12-16", "bolge": "TR", "kaynak_turu": "resmi", "kaynak": "Resmî Gazete", "baslik": "6585 Sayılı Perakende Ticaretin Düzenlenmesi Hakkında Kanunun 18 inci Maddesine Göre 2027 Yılında Uygulanacak Olan İdari Para Cezalarına İlişkin Tebliğ", "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-8.htm", "ozet": "Ticaret Bakanlığı, 6585 sayılı Perakende Ticaretin Düzenlenmesi Hakkında Kanun'un 18. maddesindeki idari para cezalarını %27,83 oranında artırarak 2027 için yeniden belirledi; tebliğ 1/1/2027'de yürürlüğe girecek.", "asama": "yayim", "dikey": "A", "ilgililik": 0.4, "olay_kumesi": "tr-perakende-ipc-2027", "belge_turu": "teblig"}, {"id": "0e6252faebffb7e3", "yayin_tarihi": "2026-12-18", "bolge": "TR", "kaynak_turu": "resmi", "kaynak": "Resmî Gazete", "baslik": "2872 Sayılı Çevre Kanunu Uyarınca Alınacak Geri Kazanım Katılım Payı Tutarlarına İlişkin Tebliğ (2027/1)", "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-6.htm", "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, Çevre Kanunu ek 11. madde kapsamındaki geri kazanım katılım payı tutarlarını %27,83 yeniden değerleme oranıyla güncelledi; yeni tutarlar 1/1/2027'den itibaren uygulanacak.", "asama": "yayim", "dikey": "B", "ilgililik": 0.3, "olay_kumesi": "tr-gekapp-2027", "belge_turu": "teblig"}, {"id": "a9a243958f1a9e4e", "yayin_tarihi": "2026-12-19", "bolge": "TR", "kaynak_turu": "resmi", "kaynak": "Resmî Gazete", "baslik": "Resmî İlan ve Reklam Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik", "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261219-5.htm", "ozet": "Basın İlan Kurumu, Resmî İlan ve Reklam Yönetmeliği'nde değişiklik yaptı; değişiklikler internet haber sitelerinin okur bazlı trafik ölçümü, ziyaretçi trafiği göstergeleri ve resmî ilanların tüm erişim kanallarında gösterilmesi gibi konuları kapsıyor.", "asama": "yayim", "dikey": "A", "ilgililik": 0.35, "olay_kumesi": "tr-bik-resmi-ilan-yonetmelik", "belge_turu": "yonetmelik"}, {"id": "80b603aaedc98c5c", "yayin_tarihi": "2026-12-17", "bolge": "TR", "kaynak_turu": "resmi", "kaynak": "Rekabet Kurumu", "baslik": "Rekabet Kurulu Kararı - Karar Sayısı: 26-28/818-341 (Çiçeksepeti İnternet Hizmetleri AŞ)", "url": "https://www.rekabet.gov.tr/Karar?kararId=937de8f8-c1b3-46e6-bf02-876e315d9bad", "ozet": "17.12.2026'da yayımlanan 06.08.2026 tarihli ve 26-28/818-341 sayılı kararda Kurul, Çiçeksepeti'nin 'Kargolu Gönderim Operasyonu' kural setine ilişkin bildiriminin, bağlayıcı taahhüt metnindeki bildirim yükümlülüğünü karşıladığına oybirliğiyle karar verdi.", "asama": null, "dikey": "A", "ilgililik": 0.6, "olay_kumesi": "rk-ciceksepeti-taahhut-bildirim", "belge_turu": "kurul_karari"}, {"id": "56df5b9a6b2a80f7", "yayin_tarihi": "2026-12-16", "bolge": "TR", "kaynak_turu": "resmi", "kaynak": "KVKK", "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – 16 Aralık 2026 tarihli bildirimler", "url": "https://www.kvkk.gov.tr/veri-ihlali-bildirimi", "ozet": "KVKK, 16 Aralık 2026 tarihli veri ihlali bildirimi sayfasında PIT İstanbul Otel İşletmeciliği, Nestle Türkiye, Nespresso Turkey, Erikli Su, Cereal Partners, Loop Ödeme Hizmetleri, Teknosa, Çukurova İmar, Özyer, Ölüdeniz Otelcilik, ON Otelcilik ve Miramer Turizm'e ilişkin 12 kamuoyu duyurusu listeledi.", "asama": null, "dikey": "A", "ilgililik": 0.5, "olay_kumesi": "kvkk-veri-ihlali-2026-12-16", "belge_turu": "diger"}, {"id": "8f67b81df5680a05", "yayin_tarihi": "2026-12-18", "bolge": "TR", "kaynak_turu": "resmi", "kaynak": "Ticaret Bakanlığı", "baslik": "AVRUPA BİRLİĞİ'NİN “MADE IN EU” DÜZENLEMESİ HENÜZ YASALAŞMADI", "url": "https://ticaret.gov.tr/haberler/avrupa-birliginin-made-in-eu-duzenlemesi-henuz-yasalasmadi", "ozet": "Ticaret Bakanlığı, Avrupa Parlamentosu'nun Sanayi Hızlandırma Yasası için müzakere pozisyonunu kabul etmesinin düzenlemenin yasalaştığı anlamına gelmediğini açıkladı. Bakanlık, sürecin en erken 2027'nin ilk yarısında sonuçlanabileceğini belirtti.", "asama": null, "dikey": "B", "ilgililik": 0.7, "olay_kumesi": "ab-iaa-made-in-eu", "belge_turu": "basin_bulteni"}, {"id": "10cce1e3ee91f3fa", "yayin_tarihi": "2026-12-17", "bolge": "AB", "kaynak_turu": "resmi", "kaynak": "European Commission (Digital Strategy)", "baslik": "Commission fines TikTok €1.91 billion for breaching the Digital Services Act", "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act", "ozet": "Avrupa Komisyonu, kullanıcıların özellikle reşit olmayanların fiziksel ve ruhsal iyilik hâlini etkileyen bağımlılık yapıcı tasarım özellikleri nedeniyle TikTok'a Dijital Hizmetler Yasası kapsamında 1,91 milyar avro para cezası verdi.", "asama": null, "dikey": "A", "ilgililik": 0.75, "olay_kumesi": "ab-tiktok-dsa-ceza", "belge_turu": "kurul_karari"}, {"id": "ebedc52121ab6fba", "yayin_tarihi": "2026-12-16", "bolge": "AB", "kaynak_turu": "resmi", "kaynak": "European Commission (Digital Strategy)", "baslik": "Commission publishes guidelines on trusted flaggers under Digital Services Act", "url": "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-guidelines-trusted-flaggers-under-digital-services-act", "ozet": "Avrupa Komisyonu, Dijital Hizmetler Yasası kapsamındaki güvenilir işaretleyicilere ilişkin kılavuzu kabul etti. Kılavuz, dijital hizmet koordinatörlerine, çevrim içi platformlara ve güvenilir işaretleyicilere yönelik.", "asama": null, "dikey": "A", "ilgililik": 0.7, "olay_kumesi": "ab-dsa-guvenilir-isaretleyici-kilavuz", "belge_turu": "rehber"}, {"id": "8ee739047fd9e889", "yayin_tarihi": "2026-12-16", "bolge": "AB", "kaynak_turu": "resmi", "kaynak": "EDPB", "baslik": "EDPB adopts opinion on processing of personal data about criminal offences and approves French DPA “GDPR processor” certification criteria as European data protection seal", "url": "https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en", "ozet": "EDPB, İsveç veri koruma otoritesinin GDPR 64(2) talebi üzerine suç teşkil edebilecek davranışlara ilişkin kişisel verilerin işlenmesi hakkında görüş kabul etti ve Kurul, GDPR 10. maddenin yalnızca ceza yargılamalarına ilişkin verilere uygulanacağı sonucuna vardı. Aynı toplantıda Fransız otoritenin GDPR veri işleyen sertifikasyon kriterleri Avrupa veri koruma mührü olarak onaylandı.", "asama": null, "dikey": "A", "ilgililik": 0.65, "olay_kumesi": "edpb-gorus-suc-verileri-2026-12", "belge_turu": "diger"}, {"id": "2daf90ec6fc74522", "yayin_tarihi": "2026-12-17", "bolge": "AB", "kaynak_turu": "resmi", "kaynak": "EDPB", "baslik": "Polish DPA fines food delivery platform Glovo EUR 1 404 000", "url": "https://www.edpb.europa.eu/news/polish-dpa-fines-food-delivery-platform-glovo-eur-1-404-000_en", "ozet": "EDPB sitesinde yayımlanan bilgiye göre Polonya veri koruma otoritesi, Glovo uygulaması kullanıcılarından dolandırıcılık şüphesiyle kimlik belgesi istenmesini hukuka uygun bulmayarak Restaurant Partner Polska'ya 1.404.000 avro idari para cezası verdi. Kararın kesinleşme tarihi 19/02/2026 olarak belirtilmiş.", "asama": null, "dikey": "A", "ilgililik": 0.45, "olay_kumesi": "pl-dpa-glovo-ceza", "belge_turu": "kurul_karari"}, {"id": "9a4f0ad23b2b2f1b", "yayin_tarihi": "2026-12-17", "bolge": "AB", "kaynak_turu": "resmi", "kaynak": "Council of the EU", "baslik": "Simplification: Council greenlights law to cut red tape for small packaging producers", "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/simplification-council-greenlights-law-to-cut-red-tape-for-small-packaging-producers/", "ozet": "AB Konseyi, Ambalaj ve Ambalaj Atığı Tüzüğü'nü değiştiren ve belirli büyüklük eşiğinin altındaki ambalaj üreticileri için başka üye devlette yetkili temsilci atama yükümlülüğünü askıya alan tüzüğe nihai onay verdi. Askıya alma, daha erken bir anlaşma olmazsa 1 Ocak 2032'ye kadar sürecek; tüzük AB Resmî Gazetesi'nde yayımlandıktan üç gün sonra yürürlüğe girecek.", "asama": "kabul", "dikey": "B", "ilgililik": 0.8, "olay_kumesi": "ab-ambalaj-epr-temsilci-askiya", "belge_turu": "diger"}, {"id": "b76cffaed7ad0a17", "yayin_tarihi": "2026-12-17", "bolge": "AB", "kaynak_turu": "resmi", "kaynak": "Have Your Say", "baslik": "Guidelines for implementing the rules on restrictions of packaging formats", "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20156", "ozet": "Avrupa Komisyonu, ambalaj formatlarına ilişkin kısıtlama kurallarının uygulanmasına yönelik kılavuz girişimi için görüş bildirme sürecini açtı. Süreç 14 Ocak 2027'de sona erecek; kılavuzun kabulü 2027'nin ilk çeyreği için planlanmış.", "asama": "istisare", "dikey": "B", "ilgililik": 0.75, "olay_kumesi": "ab-ambalaj-format-kilavuz", "belge_turu": "istisare"}, {"id": "e7a47c921055571d", "yayin_tarihi": "2026-12-16", "bolge": "AB", "kaynak_turu": "resmi", "kaynak": "Have Your Say", "baslik": "Ecodesign requirements for sustainable and circular furniture", "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20136", "ozet": "Avrupa Komisyonu, ESPR kapsamında sürdürülebilir ve döngüsel mobilyalar için eko-tasarım gerekliliklerine yönelik yetki devrine dayanan tüzük girişimini Have Your Say'de yayımladı. Görüş bildirme süreci henüz açılmamış; kabul 2028'in son çeyreği için planlanmış.", "asama": "niyet", "dikey": "B", "ilgililik": 0.6, "olay_kumesi": "ab-espr-mobilya", "belge_turu": "taslak"}, {"id": "d5af26ad7fdbc194", "yayin_tarihi": "2026-12-15", "bolge": "AB", "kaynak_turu": "resmi", "kaynak": "Have Your Say", "baslik": "Ecodesign requirements for sustainable and circular apparel textiles", "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16116", "ozet": "Have Your Say verilerine göre, ESPR kapsamında hazır giyim tekstilleri için eko-tasarım gerekliliklerine ilişkin kamu istişaresi ve etki değerlendirmesi görüş süreci 15 Aralık 2026'da açıldı ve 9 Mart 2027'ye kadar sürecek.", "asama": "istisare", "dikey": "B", "ilgililik": 0.7, "olay_kumesi": "ab-espr-tekstil", "belge_turu": "istisare"}, {"id": "a8249c260abbf3f8", "yayin_tarihi": "2026-12-17", "bolge": "AB", "kaynak_turu": "resmi", "kaynak": "European Parliament Legislative Observatory (OEIL)", "baslik": "Acceleration of industrial capacity and decarbonisation in strategic sectors (Industrial Accelerator Act) - 2026/0068(COD)", "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0068(COD)", "ozet": "OEIL kaydına göre Avrupa Parlamentosu Genel Kurulu, 17/12/2026'da komitelerin kurumlar arası müzakere başlatma kararını (İçtüzük md. 72) onayladı; dosyanın aşaması 'birinci okumada Parlamento pozisyonu bekleniyor' olarak görünüyor.", "asama": "trilog", "dikey": "B", "ilgililik": 0.85, "olay_kumesi": "ab-iaa-made-in-eu", "belge_turu": "diger"}, {"id": "47eadaf5e1e477a6", "yayin_tarihi": "2026-12-16", "bolge": "AB", "kaynak_turu": "resmi", "kaynak": "European Parliament Legislative Observatory (OEIL)", "baslik": "Implementation of the EU Deforestation Regulation (EUDR) - 2026/3033(RSP)", "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/3033(RSP)", "ozet": "OEIL kaydına göre Avrupa Parlamentosu'nda 16/12/2026'da AB Ormansızlaşma Tüzüğü'nün (EUDR) uygulanmasına ilişkin bir tartışma yapıldı.", "asama": null, "dikey": "B", "ilgililik": 0.5, "olay_kumesi": "ab-eudr-ap-tartisma", "belge_turu": "diger"}, {"id": "7fb1bce317ad17f4", "yayin_tarihi": "2026-12-17", "bolge": "AB", "kaynak_turu": "basin", "kaynak": "NTV", "baslik": "Avrupa Parlamentosu \"Made in EU\" düzenlemesi için AB üyeleriyle müzakerelere onay verdi", "url": "https://www.ntv.com.tr/dunya/avrupa-parlamentosu-made-in-eu-duzenlemesi-icin-ab-uyeleriyle-muzakerelere-onay-verdi-1755988", "ozet": "Haberde, AP Genel Kurulu'nun Sanayi Hızlandırma Yasası için müzakere yetkisini 318 evet, 185 hayır ve 20 çekimser oyla kabul ettiği aktarılıyor. Haber, Türkiye'nin otomotivde avantaj tanınacak ülkeler arasında gösterilmediğini belirtiyor.", "asama": "trilog", "dikey": "B", "ilgililik": 0.6, "olay_kumesi": "ab-iaa-made-in-eu", "belge_turu": "haber"}, {"id": "7e6449445c957ff9", "yayin_tarihi": "2026-12-18", "bolge": "AB", "kaynak_turu": "basin", "kaynak": "Anadolu Ajansı", "baslik": "AB ülkeleri \"Made in EU\" ve otomotiv düzenlemelerinde uzlaşamadı", "url": "https://www.aa.com.tr/tr/ekonomi/ab-ulkeleri-made-in-eu-ve-otomotiv-duzenlemelerinde-uzlasamadi/4163935", "ozet": "AA'ya göre AB üyesi ülkelerin Sanayi Hızlandırma Yasası ve otomobil CO2 hedeflerine ilişkin ortak tutum görüşmeleri, görüş ayrılıkları nedeniyle 18 Aralık'ta iptal edildi. Konunun 21 Aralık'taki Coreper I toplantısında yeniden ele alınması bekleniyor.", "asama": null, "dikey": "B", "ilgililik": 0.6, "olay_kumesi": "ab-iaa-made-in-eu", "belge_turu": "haber"}, {"id": "f4187c3376642440", "yayin_tarihi": "2026-12-18", "bolge": "AB", "kaynak_turu": "basin", "kaynak": "Bloomberg HT", "baslik": "Made in Europe için kritik toplantı iptal edildi", "url": "https://www.bloomberght.com/made-in-europe-icin-kritik-toplanti-iptal-edildi-3798259", "ozet": "Bloomberg HT, AB üyesi ülkelerin 'Made in Europe' düzenlemesine ilişkin kritik toplantısının iptal edildiğini bildirdi.", "asama": null, "dikey": "B", "ilgililik": 0.55, "olay_kumesi": "ab-iaa-made-in-eu", "belge_turu": "haber"}, {"id": "c3cf4c7faab6f887", "yayin_tarihi": "2026-12-18", "bolge": "AB", "kaynak_turu": "basin", "kaynak": "Euractiv", "baslik": "EU countries delay talks on ‘Made in Europe’, auto emission rules", "url": "https://www.rapporteur.com/news/eu-countries-delay-talks-on-made-in-europe-auto-emission-rules/", "ozet": "Euractiv, AB ülkelerinin 'Made in Europe' kuralları ve otomobil emisyon standartlarına ilişkin görüşmeleri ertelediğini bildirdi.", "asama": null, "dikey": "B", "ilgililik": 0.55, "olay_kumesi": "ab-iaa-made-in-eu", "belge_turu": "haber"}, {"id": "1beed1d8c5682d91", "yayin_tarihi": "2026-12-16", "bolge": "AB", "kaynak_turu": "basin", "kaynak": "Euractiv", "baslik": "Ireland has another stab at deal on ‘Made in Europe’ and car CO2 standards", "url": "https://www.rapporteur.com/news/ireland-has-another-stab-at-deal-on-made-in-europe-and-car-co2-standards/", "ozet": "Euractiv, AB dönem başkanı İrlanda'nın 'Made in Europe' kuralları ve otomobil CO2 standartları konusunda uzlaşı sağlamak için yeni bir girişimde bulunduğunu bildirdi.", "asama": null, "dikey": "B", "ilgililik": 0.5, "olay_kumesi": "ab-iaa-made-in-eu", "belge_turu": "haber"}, {"id": "fffaf88ad3bf242f", "yayin_tarihi": "2026-12-18", "bolge": "TR", "kaynak_turu": "basin", "kaynak": "Anadolu Ajansı", "baslik": "Bakan Bolat: (AB'nin sanayi düzenlemeleri) Avrupalı firmalara büyük zarar vereceğini kendilerine anlattık", "url": "https://www.aa.com.tr/tr/ekonomi/bakan-bolat-abnin-sanayi-duzenlemeleri-avrupali-firmalara-buyuk-zarar-verecegini-kendilerine-anlattik/4164276", "ozet": "AA'ya göre Ticaret Bakanı, İstanbul'daki bir ödül töreninde AB'nin Sanayi Hızlandırma Yasası ve 'Made in EU' düzenlemelerinin Türkiye'yi olumsuz etkileyebileceğine dair değerlendirmelerini AB tarafına ilettiklerini söyledi.", "asama": null, "dikey": "B", "ilgililik": 0.45, "olay_kumesi": "ab-iaa-made-in-eu", "belge_turu": "haber"}, {"id": "4743d05b8c5e100a", "yayin_tarihi": "2026-12-18", "bolge": "TR", "kaynak_turu": "basin", "kaynak": "Anadolu Ajansı", "baslik": "Bakan Kacır, AB'nin Sanayi Hızlandırma Yasası'nın Avrupa'nın rekabet gücünü kaybettiği için gündeme geldiğini söyledi", "url": "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-abnin-sanayi-hizlandirma-yasasinin-avrupanin-rekabet-gucunu-kaybettigi-icin-gundeme-geldigini-soyledi/4163988", "ozet": "AA'ya göre Sanayi ve Teknoloji Bakanı, İstanbul'daki bir programda AB Sanayi Hızlandırma Yasası'nın Avrupa'nın sanayide rekabet gücü kaybı nedeniyle gündeme geldiğini ifade etti.", "asama": null, "dikey": "B", "ilgililik": 0.4, "olay_kumesi": "ab-iaa-made-in-eu", "belge_turu": "haber"}, {"id": "b5b3b7fdd9cbce29", "yayin_tarihi": "2026-12-19", "bolge": "TR", "kaynak_turu": "basin", "kaynak": "Dünya", "baslik": "TÜSİAD'dan AB'ye 'Made in EU' uyarısı: Diğer iş birliği alanlarına da olumsuz yansıyabilir", "url": "https://www.dunya.com/ekonomi/tusiaddan-abye-made-in-eu-uyarisi-diger-is-birligi-alanlarina-da-olumsuz-yansiyabilir-haberi-851567", "ozet": "Dünya'nın aktardığına göre TÜSİAD, İstanbul'daki bir seminerde AB'ye Türkiye'yi 'Made in EU' yaklaşımına dahil etme çağrısı yaptı.", "asama": null, "dikey": "B", "ilgililik": 0.4, "olay_kumesi": "ab-iaa-made-in-eu", "belge_turu": "haber"}, {"id": "908d22a53ba55f4a", "yayin_tarihi": "2026-12-18", "bolge": "TR", "kaynak_turu": "basin", "kaynak": "Bloomberg HT", "baslik": "Otomotiv sektöründen Made in EU çağrısı: \"Türkiye kapsam dışında kalmamalı\"", "url": "https://www.bloomberght.com/otomotiv-sektorunden-made-in-eu-cagrisi-turkiye-kapsam-disinda-kalmamali-3798244", "ozet": "Bloomberg HT'deki bir programda bir otomotiv sektörü temsilcisi, Türkiye'nin Made in EU düzenlemesi dışında kalmasının özellikle elektrikli araç ihracatı açısından risk oluşturacağını söyledi.", "asama": null, "dikey": "B", "ilgililik": 0.35, "olay_kumesi": "ab-iaa-made-in-eu", "belge_turu": "haber"}, {"id": "d1448e34ab066175", "yayin_tarihi": "2026-12-17", "bolge": "AB", "kaynak_turu": "basin", "kaynak": "Euractiv", "baslik": "EU fines TikTok €1.91 billion over addictive app design", "url": "https://www.rapporteur.com/news/eu-fines-tiktok-e1-91-billion-over-addictive-app-design/", "ozet": "Euractiv, AB'nin bağımlılık yapıcı uygulama tasarımı nedeniyle TikTok'a 1,91 milyar avro ceza verdiğini bildirdi.", "asama": null, "dikey": "A", "ilgililik": 0.45, "olay_kumesi": "ab-tiktok-dsa-ceza", "belge_turu": "haber"}, {"id": "5fb1792f35a750cb", "yayin_tarihi": "2026-12-18", "bolge": "AB", "kaynak_turu": "basin", "kaynak": "Politico Europe", "baslik": "EU’s palm oil suppliers face human rights and deforestation complaints as new rules loom", "url": "https://www.politico.eu/article/eu-palm-oil-human-rights-deforestation-complaints-new-rules/", "ozet": "Politico, AB Ormansızlaşma Tüzüğü'nün (EUDR) 30 Aralık'ta uygulanmaya başlayacağını; palm yağı ithalatçılarının ormansızlaşma ve insan hakları ihlallerine katkıda bulunmadıklarını göstermesi gerekeceğini aktarıyor. Küçük ve mikro işletmelere altı ay ek süre tanınıyor.", "asama": null, "dikey": "B", "ilgililik": 0.45, "olay_kumesi": "ab-eudr-uygulama-2026-12-30", "belge_turu": "haber"}, {"id": "73242e71cf9e0b55", "yayin_tarihi": "2026-12-18", "bolge": "TR", "kaynak_turu": "basin", "kaynak": "Habertürk", "baslik": "AK Parti Dijital Telif teklifi hazırlıyor: Başkasının haberini kullanan telif ödeyecek", "url": "https://www.haberturk.com/gundem/ak-parti-dijital-telif-teklifi-hazirliyor-baskasinin-haberini-kullanan-telif-odeyecek-3935946", "ozet": "Habertürk'e göre 8 maddelik bir dijital telif kanun teklifi taslağı hazırlandı ve teklifin yılbaşından sonra TBMM'ye sunulması planlanıyor. Taslak, dijital ortamda haber içeriklerini ticari amaçla kullanan basın kuruluşlarını ve uluslararası dijital platformları kapsıyor.", "asama": "niyet", "dikey": "A", "ilgililik": 0.6, "olay_kumesi": "tr-dijital-telif-taslak", "belge_turu": "taslak"}, {"id": "c552bbdf0de0129c", "yayin_tarihi": "2026-12-18", "bolge": "TR", "kaynak_turu": "basin", "kaynak": "Evrensel", "baslik": "Mecliste 'dijital telif yasası' hazırlığı: Dijital platformlar kullandıkları haberler için telif ödeyecek", "url": "https://www.evrensel.net/haber/6014550/mecliste-dijital-telif-yasasi-hazirligi-dijital-platformlar-kullandiklari-haberler", "ozet": "Evrensel, dijital mecralarda kullanılan yazılı ve görsel haber içeriklerinin telif kapsamına alınması için 8 maddelik bir taslak hazırlandığını ve düzenlemenin yeni yılda TBMM gündemine gelmesinin beklendiğini aktarıyor.", "asama": "niyet", "dikey": "A", "ilgililik": 0.55, "olay_kumesi": "tr-dijital-telif-taslak", "belge_turu": "taslak"}, {"id": "f3a8859784e3b994", "yayin_tarihi": "2026-12-19", "bolge": "TR", "kaynak_turu": "basin", "kaynak": "DonanımHaber", "baslik": "Erikli, Teknosa ve Nestle hacklendi: 124 binden fazla kişi etkilendi", "url": "https://www.donanimhaber.com/erikli-teknosa-ve-nestle-hacklendi-124-bin-kisi-etkilendi--214402", "ozet": "DonanımHaber, KVKK'nın duyurduğu veri ihlallerine göre Erikli, Nestle Türkiye ve Teknosa'daki güvenlik olaylarından 124 binden fazla kişinin etkilendiğini aktarıyor.", "asama": null, "dikey": "A", "ilgililik": 0.35, "olay_kumesi": "kvkk-veri-ihlali-2026-12-16", "belge_turu": "haber"}, {"id": "e50410a2d1d190f4", "yayin_tarihi": "2026-12-19", "bolge": "TR", "kaynak_turu": "basin", "kaynak": "Anadolu Ajansı", "baslik": "Posta ağlarının küresel e-ticarette güçlendirilmesi için Astana Mutabakatı'na imza atıldı", "url": "https://www.aa.com.tr/tr/ekonomi/posta-aglarinin-kuresel-e-ticarette-guclendirilmesi-icin-astana-mutabakatina-imza-atildi-/4164493", "ozet": "AA'ya göre Ulaştırma ve Altyapı Bakanlığı, Astana'daki sınır ötesi e-ticaret forumunda 16 kuruluşun taraf olduğu Astana Mutabakatı'nın imzalandığını bildirdi. Mutabakat posta ağlarının küresel e-ticaretteki rolünü ve gümrük ile lojistik süreçlerinin dijitalleşmesini hedefliyor.", "asama": null, "dikey": "A", "ilgililik": 0.3, "olay_kumesi": "tr-astana-mutabakati-eticaret", "belge_turu": "haber"}, {"id": "255e40f4eadcfb16", "yayin_tarihi": "2026-12-19", "bolge": "AB", "kaynak_turu": "basin", "kaynak": "Dünya", "baslik": "Avrupa telekomünikasyon sektöründe dev anlaşma: SFR için 21,7 milyar dolarlık imza", "url": "https://www.dunya.com/ekonomi/avrupa-telekomunikasyon-sektorunde-dev-anlasma-sfr-icin-217-milyar-dolarlik-imza-haberi-851557", "ozet": "Dünya'nın Reuters'a dayandırdığı habere göre Bouygues Telecom, Free-Iliad Group ve Orange, SFR'yi borçları dahil 20,35 milyar avroya satın almak için Altice France ile bağlayıcı anlaşma imzaladı. İşlem düzenleyici kurumların onayına tabi.", "asama": null, "dikey": "A", "ilgililik": 0.35, "olay_kumesi": "fr-sfr-devralma", "belge_turu": "haber"}, {"id": "d3e7a54177d26774", "yayin_tarihi": "2026-12-19", "bolge": "TR", "kaynak_turu": "basin", "kaynak": "Anadolu Ajansı", "baslik": "TÜSİAD Başkanı Diren'den AB'ye Türkiye'yi Made in EU yaklaşımına dahil etme çağrısı", "url": "https://www.aa.com.tr/tr/ekonomi/tusiad-baskani-direnden-abye-turkiyeyi-made-in-eu-yaklasimina-dahil-etme-cagrisi/4164591", "ozet": "AA'nın aktardığı TÜSİAD açıklamasına göre dernek, İstanbul'da düzenlenen Institut du Bosphore seminerinde AB'den Türkiye'yi 'Made in EU' yaklaşımına açıkça dahil etmesini istedi. Açıklamada, Türkiye'nin kapsam dışında kalmasının Türkiye-AB arasındaki diğer iş birliği alanlarını da olumsuz etkileyebileceği belirtildi.", "asama": null, "dikey": "B", "ilgililik": 0.4, "olay_kumesi": "ab-iaa-made-in-eu", "belge_turu": "haber"}, {"id": "b5261d11ec338a2b", "yayin_tarihi": "2026-12-19", "bolge": "TR", "kaynak_turu": "basin", "kaynak": "Bloomberg HT", "baslik": "TÜSİAD Başkanı Diren'den 'Made in Europe' çağrısı", "url": "https://www.bloomberght.com/tusiad-baskani-diren-den-made-in-europe-cagrisi-3798317", "ozet": "Bloomberg HT, TÜSİAD'ın Institut du Bosphore semineri kapsamında yaptığı açıklamayı aktardı; açıklamada AB'ye Türkiye'yi 'Made in EU' yaklaşımına dahil etme çağrısı yer aldı. Açıklamaya göre Türkiye'nin dışarıda bırakılması Türkiye-AB iş birliğinin başka alanlarına da olumsuz yansıyabilir.", "asama": null, "dikey": "B", "ilgililik": 0.4, "olay_kumesi": "ab-iaa-made-in-eu", "belge_turu": "haber"}, {"id": "f49a7ae2d83b3252", "yayin_tarihi": "2026-12-15", "bolge": "TR", "kaynak_turu": "resmi", "kaynak": "KVKK", "baslik": "Mobil Elektronik Haberleşme Hizmetleri Kapsamında Kişisel Verilerin İşlenmesine İlişkin İyi Uygulamalar Rehberi Yayımlandı", "url": "https://www.kvkk.gov.tr/Icerik/9265/mobil-elektronik-haberlesme-hizmetleri-kapsaminda-kisisel-verilerin-islenmesine-iliskin-iyi-uygulamalar-rehberi-yayimlandi", "ozet": "KVKK, Mobil Telekomünikasyon Operatörleri Derneği ile birlikte hazırladığı iyi uygulamalar rehberini yayımladı. Rehber, mobil işletmecilerin abonelik süreçlerindeki kişisel veri işleme faaliyetlerini veri sorumlusu/veri işleyen ayrımı, işleme şartları, aktarım, yükümlülükler ve ilgili kişi hakları açısından ele alıyor.", "asama": null, "dikey": "A", "ilgililik": 0.7, "olay_kumesi": "kvkk-mobil-eh-rehber", "belge_turu": "rehber"}, {"id": "41c7e98d31e45cac", "yayin_tarihi": "2026-12-16", "bolge": "AB", "kaynak_turu": "resmi", "kaynak": "European Commission (Digital Strategy)", "baslik": "AliExpress outlines corrective measures to terminate breaches of the Digital Services Act", "url": "https://digital-strategy.ec.europa.eu/en/news/aliexpress-outlines-corrective-measures-terminate-breaches-digital-services-act", "ozet": "Avrupa Komisyonu, AliExpress'in pazar yerinde yasa dışı ürünlerin yayılmasına ilişkin risk değerlendirme ve azaltma yükümlülüklerindeki ihlalleri gidermek için sunduğu eylem planını kabul etti. Planın uygulanması için son tarih 4 Eylül 2027 olarak belirlendi ve uygulanan tedbirler bağımsız dış denetime tabi olacak.", "asama": null, "dikey": "A", "ilgililik": 0.7, "olay_kumesi": "ab-aliexpress-dsa-eylem-plani", "belge_turu": "kurul_karari"}, {"id": "b94a3ae44d577f83", "yayin_tarihi": "2026-12-15", "bolge": "AB", "kaynak_turu": "resmi", "kaynak": "European Commission (Press Corner)", "baslik": "Circular Economy Act: from resource dependence to European independence", "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2771", "ozet": "Avrupa Komisyonu, genişletilmiş üretici sorumluluğu (EPR) sistemlerini sadeleştirmeyi, uyumlaştırmayı ve dijitalleştirmeyi öngören Döngüsel Ekonomi Yasası teklif paketini kabul etti. Paket ayrıca atık elektrikli ve elektronik eşya kurallarının revizyonunu ve kritik ham madde içeren atıkların AB dışına ihracatını sınırlamaya yönelik yetkileri içeriyor.", "asama": "teklif", "dikey": "B", "ilgililik": 0.8, "olay_kumesi": "ab-dongusel-ekonomi-yasasi", "belge_turu": "kanun_teklifi"}, {"id": "c31da671dfed28f7", "yayin_tarihi": "2026-12-16", "bolge": "AB", "kaynak_turu": "resmi", "kaynak": "European Commission (Press Corner) / DG COMP", "baslik": "Commission adopts new State aid General Block Exemption Regulation", "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2829", "ozet": "Avrupa Komisyonu, belirli devlet yardımı kategorilerini ön bildirim ve onaydan muaf tutan yeni Genel Grup Muafiyeti Tüzüğü'nü (GBER) kabul etti. Yeni kurallar 1 Ocak 2027'den itibaren uygulanacak; KOBİ'lerin ve küçük mid-cap şirketlerin dijitalleşme ve araştırma altyapısına erişimine yönelik destekleri de kapsıyor.", "asama": "kabul", "dikey": "A", "ilgililik": 0.6, "olay_kumesi": "ab-gber-2027", "belge_turu": "yonetmelik"}, {"id": "c6d54b2a90fc6570", "yayin_tarihi": "2026-12-16", "bolge": "AB", "kaynak_turu": "resmi", "kaynak": "European Commission (Press Corner) / DG COMP", "baslik": "Commission adopts new Rescue and Restructuring State aid Guidelines", "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2831", "ozet": "Avrupa Komisyonu, mali güçlük içindeki şirketlere verilecek kurtarma ve yeniden yapılandırma yardımlarının koşullarını belirleyen kılavuzun güncellenmiş hâlini kabul etti. Yeni metin, yenilikçi start-up ve scale-up'ların ilk on yıl boyunca 'güçlük içindeki teşebbüs' sayılmamasını öngörüyor ve kapsamı çelik sektörüne genişletiyor.", "asama": "kabul", "dikey": "A", "ilgililik": 0.5, "olay_kumesi": "ab-kurtarma-yeniden-yapilandirma-kilavuzu", "belge_turu": "rehber"}, {"id": "0c97edcc8d09c0d5", "yayin_tarihi": "2026-12-17", "bolge": "AB", "kaynak_turu": "resmi", "kaynak": "European Commission (Digital Strategy)", "baslik": "EU AI Scientific Panel publishes opinion on AI R&D Automation and Recursive Self-Improvement", "url": "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement", "ozet": "Yapay Zekâ Yasası kapsamında kurulan bağımsız uzmanlardan oluşan Bilimsel Panel, yapay zekâ Ar-Ge otomasyonu ve özyinelemeli kendini geliştirme (RSI) üzerine görüşünü yayımladı. Görüş, RSI risklerini yönetmek için yapay zekâ Ar-Ge otomasyonunu sınırlamaya yönelik küresel bir anlaşma üzerinde çalışılmasını öneriyor.", "asama": null, "dikey": "A", "ilgililik": 0.55, "olay_kumesi": "ab-ai-bilimsel-panel-rsi", "belge_turu": "diger"}, {"id": "8286f8bb07e3c4a9", "yayin_tarihi": "2026-12-17", "bolge": "AB", "kaynak_turu": "resmi", "kaynak": "EDPB", "baslik": "Polish DPA fines courier company EUR 2 728 232 for GDPR breach", "url": "https://www.edpb.europa.eu/news/polish-dpa-fines-courier-company-eur-2-728-232-for-gdpr-breach_en", "ozet": "EDPB'nin aktardığına göre Polonya veri koruma otoritesi, kurye hizmeti veren DPD Poland Ltd. hakkında GDPR'ın 5, 28, 29 ve 32. maddelerine aykırılıklar nedeniyle toplam 2.728.232 euro idari para cezası uyguladı. Kararda, taşıma sürecine katılan dış taşıyıcılarla veri işleme sözleşmesi yapılmaması ve veri işleyen kişilere geçerli yetkilendirme verilmemesi tespitleri yer alıyor.", "asama": null, "dikey": "A", "ilgililik": 0.4, "olay_kumesi": "ab-polonya-dpd-gdpr-ceza", "belge_turu": "kurul_karari"}, {"id": "89a5dc4632c969a8", "yayin_tarihi": "2026-12-20", "bolge": "TR", "kaynak_turu": "basin", "kaynak": "Habertürk", "baslik": "Meclis'te yoğun gündem: Yabancı Dijital Konaklama Kanun Teklifi’nin görüşmelerinin tamamlanması planlanıyor", "url": "https://www.haberturk.com/gundem/meclis-te-yogun-gundem-yabanci-dijital-konaklama-kanun-teklifi-nin-gorusmelerinin-tamamlanmasi-planlaniyor-3936386", "ozet": "Habertürk'ün aktardığına göre TBMM Genel Kurulu'nda görüşülmeye başlanan Yabancı Dijital Konaklama Kanun Teklifi'nin bu hafta ele alınarak yasalaştırılması planlanıyor; Meclis çalışmalarının ardından 4 Ocak'a kadar ara vermesi öngörülüyor. Haberde, teklifin yurt dışı merkezli konaklama platformlarına Kültür ve Turizm Bakanlığı'ndan izin belgesi alma zorunluluğu getirdiği ve yürürlük tarihinin 1 Ocak 2027 olarak öngörüldüğü belirtiliyor.", "asama": "genel_kurul", "dikey": "A", "ilgililik": 0.65, "olay_kumesi": "tr-yabanci-dijital-konaklama-teklifi", "belge_turu": "haber"}, {"id": "ba4d4ef9e2080825", "yayin_tarihi": "2026-12-20", "bolge": "TR", "kaynak_turu": "basin", "kaynak": "Dünya", "baslik": "Otomotiv sektöründen \"Made in EU\" hamlesi: Üç kuruluştan ortak mesaj", "url": "https://www.dunya.com/sektorler/otomotiv/otomotiv-sektorunden-made-in-eu-hamlesi-uc-kurulustan-ortak-mesaj-haberi-851618", "ozet": "OİB, OSD ve TAYSAD, AB'nin 'Made in EU' yaklaşımı ve Sanayi Hızlandırma Yasası sürecine ilişkin ortak bir açıklama yayımladı. Açıklamada Türkiye'nin Gümrük Birliği'nden doğan haklarının korunması ve Türk otomotiv sanayisinin düzenleme kapsamına alınması için çalışmaların sürdürüleceği belirtildi.", "asama": null, "dikey": "B", "ilgililik": 0.4, "olay_kumesi": "ab-iaa-made-in-eu", "belge_turu": "haber"}, {"id": "3b22dd5e64bb11a1", "yayin_tarihi": "2026-12-20", "bolge": "TR", "kaynak_turu": "basin", "kaynak": "Habertürk", "baslik": "Otomotiv sanayisinden 'Made in EU' mesajı", "url": "https://www.haberturk.com/ekonomi/otomotiv-sanayisinden-ortak-made-in-eu-mesaji-3936395", "ozet": "Habertürk, OİB, OSD ve TAYSAD'ın 'Made in EU' yaklaşımı ve Sanayi Hızlandırma Yasası hakkındaki ortak açıklamasını aktardı. Açıklamada kamu ve özel sektör iş birliği vurgulandı ve Türkiye'nin düzenleme kapsamına alınması için çalışmaların sürdürüleceği ifade edildi.", "asama": null, "dikey": "B", "ilgililik": 0.4, "olay_kumesi": "ab-iaa-made-in-eu", "belge_turu": "haber"}, {"id": "fb10595eb792cacc", "yayin_tarihi": "2026-12-20", "bolge": "TR", "kaynak_turu": "basin", "kaynak": "Ekonomim", "baslik": "OİB, OSD ve TAYSAD’dan “Made in EU” sürecinde kararlılık vurgusu", "url": "https://www.ekonomim.com/sehirler/oib-osd-ve-taysaddan-made-in-eu-surecinde-kararlilik-vurgusu-haberi-938682", "ozet": "Ekonomim, OİB, OSD ve TAYSAD'ın AB'nin 'Made in EU' yaklaşımı ve Sanayi Hızlandırma Yasası kapsamındaki çalışmalara dair ortak açıklamasını haberleştirdi. Açıklama, Türkiye'nin Gümrük Birliği haklarının korunması ve otomotiv endüstrisinin düzenleme kapsamında değerlendirilmesi amacına değiniyor.", "asama": null, "dikey": "B", "ilgililik": 0.4, "olay_kumesi": "ab-iaa-made-in-eu", "belge_turu": "haber"}, {"id": "113267995f53771f", "yayin_tarihi": "2026-12-20", "bolge": "TR", "kaynak_turu": "basin", "kaynak": "Dünya", "baslik": "Emlak ilanlarına yeni düzenleme: Bir ev, bir fiyat, bir emlakçı", "url": "https://www.dunya.com/sektorler/emlak/emlak-ilanlarina-yeni-duzenleme-bir-ev-bir-fiyat-bir-emlakci-haberi-851604", "ozet": "Dünya'nın haberine göre Ticaret Bakanlığı, aynı gayrimenkulün farklı emlakçılarca farklı fiyatlarla ilana konulmasını önlemeye yönelik bir düzenleme üzerinde çalışıyor. Bakanlık ve emlak meslek temsilcilerinin toplantısında, Elektronik İlan Doğrulama Sistemi üzerinden aynı gayrimenkul için yalnızca bir yetkili emlak ofisinin ilan verebilmesine yönelik çalışma yapılması konusunda mutabakat sağlandığı aktarıldı.", "asama": "niyet", "dikey": "A", "ilgililik": 0.3, "olay_kumesi": "tr-eids-tek-emlakci", "belge_turu": "haber"}, {"id": "8d06cc258ea690e5", "yayin_tarihi": "2026-12-20", "bolge": "TR", "kaynak_turu": "basin", "kaynak": "TGRT Haber", "baslik": "Emlak ilanlarında yeni dönem! Tek emlakçı, 3 ay süre ve kod kiralayana belge iptali", "url": "https://www.tgrthaber.com/ekonomi/emlak-ilanlarinda-yeni-donem-tek-emlakci-3-ay-sure-ve-kod-kiralayana-belge-iptali-3378184", "ozet": "TGRT Haber'in AA kaynaklı haberine göre Ticaret Bakanlığı, Elektronik İlan Doğrulama Sistemi kapsamında aynı konut için tek yetkili emlak ofisi ve yetki için süre sınırı gibi kurallar üzerinde çalışıyor. Haberde, yetki kodunu kayıt dışı kişilere kullandıran işletmeler için yetki belgesi iptalinin de gündemde olduğu belirtiliyor.", "asama": "niyet", "dikey": "A", "ilgililik": 0.3, "olay_kumesi": "tr-eids-tek-emlakci", "belge_turu": "haber"}, {"id": "eb13e07d97d5987f", "yayin_tarihi": "2026-12-20", "bolge": "AB", "kaynak_turu": "basin", "kaynak": "Milliyet", "baslik": "Google, izinsiz zam sebebiyle 8 milyon dolar iade edecek", "url": "https://www.milliyet.com.tr/teknoloji/google-izinsiz-zam-sebebiyle-8-milyon-dolar-iade-edecek-7725577", "ozet": "Polonya Rekabet ve Tüketiciyi Koruma Kurumu'nun (UOKiK) yürüttüğü soruşturma sonucunda Google, Kasım 2023'te YouTube Premium ve YouTube Music Premium abonelerine açık onayları alınmadan uygulanan fiyat artışlarının farkını, yaklaşık 8 milyon dolar tutarında iade etmeyi kabul etti. Google, sonraki abonelik zamlarından önce abonelerin açık onayını almayı da kabul etti; habere göre UOKiK bu gelişmenin ardından ön soruşturmayı sonlandırıyor.", "asama": null, "dikey": "A", "ilgililik": 0.3, "olay_kumesi": "pl-uokik-google-youtube-abonelik-iade", "belge_turu": "haber"}]</script>
+<script>
+{
+  const D = JSON.parse(document.getElementById('data').textContent);
+  const e = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const $ = (i) => document.getElementById(i);
+  const ay = ['Oca', 'Şub', 'Mar', 'Nis', 'May', 'Haz', 'Tem', 'Ağu', 'Eyl', 'Eki', 'Kas', 'Ara'];
+  const fd = (s) => { const [y, m, d] = s.split('-').map(Number); return d + ' ' + ay[m - 1] + (y !== 2026 ? ' ' + y : ''); };
+  const AS = { yayim: 'Yayım', kabul: 'Kabul', istisare: 'İstişare', niyet: 'Niyet', teklif: 'Teklif', komisyon: 'Komisyon', genel_kurul: 'Genel Kurul', trilog: 'Üçlü müzakere', uclu_muzakere: 'Üçlü müzakere' };
+  const BT = { teblig: 'Tebliğ', yonetmelik: 'Yönetmelik', kanun_teklifi: 'Kanun teklifi', kurul_karari: 'Kurul kararı', rehber: 'Rehber / Kılavuz', istisare: 'Kamu istişaresi', taslak: 'Taslak', basin_bulteni: 'Basın bülteni', haber: 'Basın haberi', diger: 'Resmî kayıt' };
+
+  const N = D.length;
+  const kume = {};
+  D.forEach((r) => { kume[r.olay_kumesi] = (kume[r.olay_kumesi] || 0) + 1; });
+  const tr = D.filter((r) => r.bolge === 'TR').length;
+  const re = D.filter((r) => r.kaynak_turu === 'resmi').length;
+
+  $('k-sinyal').textContent = N;
+  $('s-tr').style.width = (tr / N * 100) + '%';
+  $('s-ab').style.width = ((N - tr) / N * 100) + '%';
+  $('l-tr').textContent = tr;
+  $('l-ab').textContent = N - tr;
+
+  $('k-resmi').textContent = re + ' / ' + (N - re);
+  $('s-re').style.width = (re / N * 100) + '%';
+  $('s-ba').style.width = ((N - re) / N * 100) + '%';
+  $('l-re').textContent = re;
+  $('l-ba').textContent = N - re;
+
+  $('k-kume').textContent = Object.keys(kume).length;
+  $('k-buyuk').textContent = 'En büyüğü ' + Math.max(...Object.values(kume)) + ' kayıt';
+
+  $('c-all').textContent = N;
+  $('c-tr').textContent = tr;
+  $('c-ab').textContent = N - tr;
+  $('c-re').textContent = re;
+  $('c-a').textContent = D.filter((r) => r.dikey === 'A').length;
+  $('c-b').textContent = D.filter((r) => r.dikey === 'B').length;
+
+  const T = [
+    ['2026-12-21', 'Toplantı', 'Made in EU ve otomobil CO2 kuralları AB üye devlet temsilcileri toplantısında (Coreper I) yeniden ele alınacak', 'Anadolu Ajansı', 1],
+    ['2026-12-30', 'Yürürlük', 'AB Ormansızlaşma Tüzüğü (EUDR) uygulaması başlıyor; küçük ve mikro işletmelere 6 ay ek süre', 'Politico Europe', 1],
+    ['2027-01-01', 'Yürürlük', '6563 sayılı E-Ticaret Kanunu 2027 idari para cezaları tebliği', 'Resmî Gazete', 0],
+    ['2027-01-01', 'Yürürlük', '6585 sayılı Perakende Ticaret Kanunu 2027 idari para cezaları tebliği', 'Resmî Gazete', 0],
+    ['2027-01-01', 'Yürürlük', 'Geri kazanım katılım payı tutarları tebliği (2027/1)', 'Resmî Gazete', 0],
+    ['2027-01-01', 'Yürürlük', 'Yeni devlet yardımı Genel Grup Muafiyeti Tüzüğü (GBER) uygulanmaya başlıyor', 'Avrupa Komisyonu', 0],
+    ['2027-01-01', 'Öngörülen yürürlük', 'Yabancı Dijital Konaklama Kanun Teklifi (henüz kabul edilmedi)', 'Habertürk', 1],
+    ['2027-01-04', 'Meclis', "TBMM'nin tatilden dönmesi öngörülüyor", 'Habertürk', 1],
+    ['2027-01-14', 'İstişare son günü', 'Ambalaj formatı kısıtlamaları uygulama kılavuzu görüş süreci', 'Have Your Say', 0]
+  ];
+  $('k-tarih').textContent = T.length;
+  $('tarihler').innerHTML = T.map((t) => `<tr><td class="d">${fd(t[0])}</td><td>${e(t[1])}</td><td>${e(t[2])}</td><td>${e(t[3])} ${t[4] ? '<span class="pill w">basın</span>' : '<span class="pill ok">resmî</span>'}</td></tr>`).join('');
+
+  const t0 = Date.UTC(2026, 11, 20), t1 = Date.UTC(2027, 0, 20);
+  const fx = (s) => { const [y, m, d] = s.split('-').map(Number); return (Date.UTC(y, m - 1, d) - t0) / (t1 - t0); };
+  const g = {};
+  T.forEach((t) => { (g[t[0]] = g[t[0]] || []).push(t); });
+  const lbl = { '2026-12-21': 'Coreper I toplantısı', '2026-12-30': 'EUDR yürürlük', '2027-01-01': '5 düzenleme yürürlükte', '2027-01-04': 'TBMM dönüş', '2027-01-14': 'Ambalaj istişaresi' };
+  const TK = ['2026-12-20', '2026-12-27', '2027-01-03', '2027-01-10', '2027-01-17'];
+  const tl = $('tl');
+  const lay = () => {
+    const W = tl.clientWidth;
+    if (!W) return;
+    const LH = 24, GAP = 12;
+    tl.innerHTML = Object.keys(g).map((d) => `<span class="lb">${e(lbl[d])}</span>`).join('') + TK.map((s) => `<span class="tk">${fd(s).replace(/ 20\d\d$/, '')}</span>`).join('');
+    const L = [...tl.querySelectorAll('.lb')], K = [...tl.querySelectorAll('.tk')], ks = Object.keys(g), pos = [];
+    ks.map((d, i) => ({ d, x: fx(d) * W, w: L[i].offsetWidth })).reverse().forEach((it) => {
+      const x = it.x, w = it.w, l = Math.max(Math.min(x - 6, W - w), 0);
+      let k = 0;
+      while (k < 8 && pos.some((q) => (q.n === k && l < q.l + q.w + GAP && q.l < l + w + GAP) || (q.n > k && q.x >= l - 4 && q.x <= l + w + 4) || (q.n < k && x >= q.l - 4 && x <= q.l + q.w + 4))) k++;
+      pos.push({ ...it, l, w, n: k });
+    });
+    const ayY = (Math.max(...pos.map((q) => q.n)) + 1) * LH + 16;
+    let h = `<div class="ax" style="top:${ayY - 1}px"></div>`;
+    pos.forEach((p) => {
+      const top = ayY - 16 - (p.n + 1) * LH;
+      const w = g[p.d].every((t) => t[4]);
+      h += `<span class="ld" style="left:${p.x}px;top:${top + LH - 4}px;height:${ayY - (top + LH - 4)}px"></span><span class="lb" style="left:${p.l}px;top:${top}px">${e(lbl[p.d])}</span><span class="dot${w ? ' w' : ''}" style="left:${p.x}px;top:${ayY}px"></span>`;
+    });
+    let tr2 = -1e9;
+    TK.forEach((s, i) => {
+      const x = fx(s) * W, w = K[i].offsetWidth, l = Math.min(Math.max(x - w / 2, 0), W - w);
+      if (l < tr2 + 10) return;
+      tr2 = l + w;
+      h += `<span class="tk" style="left:${l}px;top:${ayY + 12}px">${K[i].textContent}</span>`;
+    });
+    tl.innerHTML = h;
+    tl.style.height = (ayY + 34) + 'px';
+  };
+  new ResizeObserver(lay).observe(tl);
+  lay();
+
+  let F = 'all', Q = '', CLUSTER = null, allOpen = false;
+
+  const setClusterFilter = (cl) => {
+    CLUSTER = cl;
+    draw();
+    document.getElementById('sinyaller').scrollIntoView({ behavior: 'smooth' });
+  };
+
+  const pick = ['a8249c260abbf3f8', '71cda340d196b8c4', '9a4f0ad23b2b2f1b', 'b94a3ae44d577f83', '10cce1e3ee91f3fa', 'b76cffaed7ad0a17', 'f49a7ae2d83b3252'];
+  const by = Object.fromEntries(D.map((r) => [r.id, r]));
+  const TRB = {
+    a8249c260abbf3f8: 'AB — Sanayi Hızlandırma Yasası üçlü müzakere aşamasına geçti',
+    '71cda340d196b8c4': 'Türkiye — E-ticarette 2027 idari para cezaları %27,83 arttı',
+    '9a4f0ad23b2b2f1b': 'AB — Küçük ambalaj üreticilerinin yetkili temsilci yükümlülüğü askıya alındı',
+    b94a3ae44d577f83: 'AB — Döngüsel Ekonomi Yasası teklif paketi kabul edildi',
+    '10cce1e3ee91f3fa': "AB — TikTok'a Dijital Hizmetler Yasası kapsamında 1,91 milyar avro ceza",
+    b76cffaed7ad0a17: 'AB — Ambalaj formatı kısıtlamaları kılavuzu görüşe açıldı',
+    f49a7ae2d83b3252: 'Türkiye — KVKK mobil operatörler için iyi uygulamalar rehberi yayımladı'
+  };
+
+  $('cards').innerHTML = pick.map((id) => {
+    const r = by[id];
+    if (!r) return '';
+    const c = kume[r.olay_kumesi];
+    return `<article class="card-item">
+      <div class="meta-row">
+        <span class="pill ${r.bolge === 'TR' ? '' : 'w'}">${e(r.bolge)}</span>
+        <span class="meter"><i style="width:${r.ilgililik * 100}%"></i></span>
+        <strong class="num-tab">${String(r.ilgililik).replace('.', ',')}</strong>
+        ${r.asama ? `<span class="pill g">${e(AS[r.asama] || r.asama)}</span>` : ''}
+      </div>
+      <h3>${e(TRB[id] || r.baslik)}</h3>
+      <p>${e(r.ozet)}</p>
+      <div class="meta-row">
+        <span><a href="${e(r.url)}" target="_blank" rel="noopener">${e(r.kaynak)}</a> · <span class="num-tab">${fd(r.yayin_tarihi)}</span></span>
+        ${c > 1 ? `<button type="button" class="cluster-link" data-cl="${e(r.olay_kumesi)}">${c} kayıt</button>` : ''}
+      </div>
+    </article>`;
+  }).join('');
+
+  $('cards').addEventListener('click', (ev) => {
+    const btn = ev.target.closest('[data-cl]');
+    if (btn) setClusterFilter(btn.dataset.cl);
+  });
+  $('filter-madeineu').addEventListener('click', () => setClusterFilter('ab-iaa-made-in-eu'));
+
+  const M = D.filter((r) => r.olay_kumesi === 'ab-iaa-made-in-eu').sort((a, b) => a.yayin_tarihi.localeCompare(b.yayin_tarihi));
+  const side = (r) => (r.bolge === 'AB' || r.kaynak.startsWith('European') ? 'AB' : 'TR');
+  let Lh = '<div class="h">Gün</div><div class="h">Avrupa Birliği tarafı</div><div class="h">Türkiye tarafı</div>';
+  [...new Set(M.map((r) => r.yayin_tarihi))].forEach((d) => {
+    const it = (s) => M.filter((r) => r.yayin_tarihi === d && side(r) === s).map((r) => `<div style="margin-block-end:8px"><a href="${e(r.url)}" target="_blank" rel="noopener">${e(r.baslik)}</a><small>${e(r.kaynak)} · ${r.kaynak_turu === 'resmi' ? 'Resmî' : 'Basın'}</small></div>`).join('');
+    Lh += `<div class="x"><b class="num-tab">${fd(d)}</b></div><div class="x">${it('AB') || '<span style="color:var(--mute)">—</span>'}</div><div class="x">${it('TR') || '<span style="color:var(--mute)">—</span>'}</div>`;
+  });
+  $('lanes').innerHTML = Lh;
+
+  const list = $('list');
+  const rows = () => D.filter((r) => {
+    if (CLUSTER && r.olay_kumesi !== CLUSTER) return false;
+    if (!(F === 'all' || r.bolge === F || r.kaynak_turu === F || r.dikey === F)) return false;
+    if (Q) {
+      const hay = `${r.baslik} ${r.ozet} ${r.kaynak} ${r.olay_kumesi} ${BT[r.belge_turu] || ''}`.toLocaleLowerCase('tr');
+      if (!hay.includes(Q)) return false;
+    }
+    return true;
+  }).sort((a, b) => b.yayin_tarihi.localeCompare(a.yayin_tarihi) || b.ilgililik - a.ilgililik);
+
+  const draw = () => {
+    const cur = rows();
+    $('result-meta').textContent = `${cur.length} / ${N} sinyal gösteriliyor · Özeti ve küme bağlantısını görmek için başlığa tıklayın`;
+    $('active-cluster-wrap').innerHTML = CLUSTER
+      ? `<button type="button" class="btn" id="clear-cl">Küme filtresi: <code>${e(CLUSTER)}</code> × Temizle</button>`
+      : '';
+    const clr = $('clear-cl');
+    if (clr) clr.addEventListener('click', () => { CLUSTER = null; draw(); });
+
+    list.innerHTML = cur.length ? cur.map((r) => {
+      const c = kume[r.olay_kumesi] || 1;
+      return `<tr class="sig-row">
+        <td class="d">${fd(r.yayin_tarihi)}</td>
+        <td>
+          <details class="sig-det"${allOpen ? ' open' : ''}>
+            <summary>${e(r.baslik)}</summary>
+            <div class="sig-body">
+              <p>${e(r.ozet)}</p>
+              <div class="sig-body-foot">
+                <span class="pill g">${e(BT[r.belge_turu] || r.belge_turu)}</span>
+                <span class="pill g">${r.dikey === 'A' ? 'Dijital & Rekabet' : 'AB Yeşil Uyum'}</span>
+                ${c > 1 ? `<button type="button" class="cluster-link" data-cl="${e(r.olay_kumesi)}">Aynı olay kümesindeki ${c} kayıt</button>` : ''}
+                <a href="${e(r.url)}" target="_blank" rel="noopener">Kaynağa git ↗</a>
+              </div>
+            </div>
+          </details>
+        </td>
+        <td>${e(r.kaynak)} <span class="pill ${r.kaynak_turu === 'basin' ? 'w' : 'ok'}">${r.kaynak_turu === 'resmi' ? 'resmî' : 'basın'}</span></td>
+        <td class="num-tab"><span class="meter"><i style="width:${r.ilgililik * 100}%"></i></span> ${String(r.ilgililik).replace('.', ',')}</td>
+        <td>${r.asama ? `<span class="pill">${e(AS[r.asama] || r.asama)}</span>` : '<span style="color:var(--mute)">—</span>'}</td>
+      </tr>`;
+    }).join('') : `<tr><td colspan="5" style="text-align:center;color:var(--mute);padding-block:28px">Arama veya filtre ölçütlerine uyan sinyal bulunamadı.</td></tr>`;
+  };
+
+  list.addEventListener('click', (ev) => {
+    const btn = ev.target.closest('[data-cl]');
+    if (btn) setClusterFilter(btn.dataset.cl);
+  });
+
+  document.querySelectorAll('.filt button').forEach((b) => b.addEventListener('click', () => {
+    F = b.dataset.f;
+    document.querySelectorAll('.filt button').forEach((o) => o.setAttribute('aria-pressed', String(o === b)));
+    draw();
+  }));
+
+  $('q').addEventListener('input', (ev) => {
+    Q = ev.target.value.trim().toLocaleLowerCase('tr');
+    draw();
+  });
+
+  $('expand-all').addEventListener('click', () => {
+    allOpen = !allOpen;
+    $('expand-all').textContent = allOpen ? 'Özetleri kapat' : 'Özetleri aç';
+    document.querySelectorAll('.sig-det').forEach((d) => { d.open = allOpen; });
+  });
+
+  const exportCurrentCSV = () => {
+    const headers = ['Tarih', 'Bölge', 'Kaynak', 'Tür', 'Aşama', 'Dikey', 'İlgililik', 'Başlık', 'Özet', 'Bağlantı'];
+    const dataRows = rows().map((r) => ({
+      Tarih: r.yayin_tarihi,
+      Bölge: r.bolge,
+      Kaynak: r.kaynak,
+      Tür: r.kaynak_turu,
+      Aşama: AS[r.asama] || '',
+      Dikey: r.dikey === 'A' ? 'Dijital ve rekabet' : 'Yeşil uyum',
+      İlgililik: r.ilgililik,
+      Başlık: r.baslik,
+      Özet: r.ozet,
+      Bağlantı: r.url
+    }));
+    window.PolimetricsCSV('polimetrics-radar-2026-W51.csv', headers, dataRows);
+  };
+
+  $('csv-btn').addEventListener('click', exportCurrentCSV);
+  $('csv-top').addEventListener('click', exportCurrentCSV);
+
+  draw();
+  addEventListener('claude:export', (ev) => ev.detail.setRows('#list', rows().map((r) => ({
+    Tarih: r.yayin_tarihi, Başlık: r.baslik, Özet: r.ozet, Bağlantı: r.url, Kaynak: r.kaynak, Tür: r.kaynak_turu, Aşama: AS[r.asama] || ''
+  }))));
+}
+</script>
+</body>
+</html>
