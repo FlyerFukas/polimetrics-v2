@@ -7,18 +7,18 @@
 <meta name="description" content="Polimetrics collection methodology, source health log, open JSON datasets and unauthenticated remote MCP server.">
 <meta name="claude:search" content="Polimetrics method and data access page. Explains how the weekly radar and the regulatory map are produced, source status, the MCP server address, open JSON data addresses, sample AI prompts and terms of use in one place.">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
-<link rel="alternate" hreflang="tr" href="https://polimetrics.tr/yontem/">
-<link rel="alternate" hreflang="en" href="https://polimetrics.tr/en/method/">
-<link rel="alternate" hreflang="x-default" href="https://polimetrics.tr/yontem/">
+<link rel="alternate" hreflang="tr" href="https://polimetrics.vercel.app/yontem/">
+<link rel="alternate" hreflang="en" href="https://polimetrics.vercel.app/en/method/">
+<link rel="alternate" hreflang="x-default" href="https://polimetrics.vercel.app/yontem/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/theme.js"></script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"DataCatalog","name":"Polimetrics open data","url":"https://polimetrics.tr/en/method/","inLanguage":"en","dataset":[
-{"@type":"Dataset","name":"Polimetrics weekly regulatory radar","description":"Türkiye and EU regulatory signals: source, date, link, approved summary, process stage.","distribution":{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://polimetrics.tr/veri/hafta/2026-W51.json"}},
-{"@type":"Dataset","name":"Polimetrics obligations catalogue","description":"Approved obligation templates, applicability conditions and sample company profiles.","distribution":{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://polimetrics.tr/veri/profil.en.json"}}]}
+{"@context":"https://schema.org","@type":"DataCatalog","name":"Polimetrics open data","url":"https://polimetrics.vercel.app/en/method/","inLanguage":"en","dataset":[
+{"@type":"Dataset","name":"Polimetrics weekly regulatory radar","description":"Türkiye and EU regulatory signals: source, date, link, approved summary, process stage.","distribution":{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://polimetrics.vercel.app/veri/hafta/2026-W51.json"}},
+{"@type":"Dataset","name":"Polimetrics obligations catalogue","description":"Approved obligation templates, applicability conditions and sample company profiles.","distribution":{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://polimetrics.vercel.app/veri/profil.en.json"}}]}
 </script>
 <style>
 .prose p { margin-block-end: 11px; max-inline-size: 72ch; color: var(--ink-soft); }
@@ -81,7 +81,7 @@
       <span>Open JSON data catalogue · CORS enabled · <strong>No sign-up or API key required</strong></span>
     </div>
     <div class="topbar-mcp">
-      <span class="pill">MCP: polimetrics.tr/mcp</span>
+      <span class="pill">MCP: polimetrics.vercel.app/mcp</span>
     </div>
   </header>
 
@@ -126,7 +126,7 @@
           <h3>Connect via Model Context Protocol (MCP)</h3>
           <p>Add Polimetrics directly to Claude, Cursor, Antigravity or any Streamable HTTP MCP client without authentication:</p>
           <div class="mcp-box">
-            <code id="mcp">https://polimetrics.tr/mcp</code>
+            <code id="mcp">https://polimetrics.vercel.app/mcp</code>
             <button class="btn" id="kopyala" type="button">Copy address</button>
             <button class="btn primary" id="test-mcp" type="button">Test live MCP tools</button>
             <span id="kopyalandi" aria-live="polite" style="font-size:0.8rem;color:var(--mute)"></span>

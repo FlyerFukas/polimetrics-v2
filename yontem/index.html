@@ -7,18 +7,18 @@
 <meta name="description" content="Polimetrics metodolojisi, kaynak erişim şeffaflık raporu, açık JSON veri uçları ve kimlik doğrulamasız uzak MCP sunucusu.">
 <meta name="claude:search" content="Polimetrics yöntem ve veri erişimi sayfası. Haftalık radarın ve regülasyon haritasının nasıl hazırlandığını, kaynak durumunu, MCP sunucu adresini, açık JSON veri adreslerini, örnek yapay zekâ istemlerini ve kullanım kurallarını tek yerde anlatır.">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
-<link rel="alternate" hreflang="tr" href="https://polimetrics.tr/yontem/">
-<link rel="alternate" hreflang="en" href="https://polimetrics.tr/en/method/">
-<link rel="alternate" hreflang="x-default" href="https://polimetrics.tr/yontem/">
+<link rel="alternate" hreflang="tr" href="https://polimetrics.vercel.app/yontem/">
+<link rel="alternate" hreflang="en" href="https://polimetrics.vercel.app/en/method/">
+<link rel="alternate" hreflang="x-default" href="https://polimetrics.vercel.app/yontem/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/theme.js"></script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"DataCatalog","name":"Polimetrics açık veri","url":"https://polimetrics.tr/yontem/","inLanguage":"tr","dataset":[
-{"@type":"Dataset","name":"Polimetrics haftalık regülasyon radarı","description":"Türkiye ve AB regülasyon sinyalleri: kaynak, tarih, bağlantı, onaylı özet, süreç aşaması.","distribution":{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://polimetrics.tr/veri/hafta/2026-W51.json"}},
-{"@type":"Dataset","name":"Polimetrics yükümlülük kataloğu","description":"Onaylı yükümlülük şablonları, uygulanabilirlik koşulları ve örnek şirket profilleri.","distribution":{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://polimetrics.tr/veri/profil.json"}}]}
+{"@context":"https://schema.org","@type":"DataCatalog","name":"Polimetrics açık veri","url":"https://polimetrics.vercel.app/yontem/","inLanguage":"tr","dataset":[
+{"@type":"Dataset","name":"Polimetrics haftalık regülasyon radarı","description":"Türkiye ve AB regülasyon sinyalleri: kaynak, tarih, bağlantı, onaylı özet, süreç aşaması.","distribution":{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://polimetrics.vercel.app/veri/hafta/2026-W51.json"}},
+{"@type":"Dataset","name":"Polimetrics yükümlülük kataloğu","description":"Onaylı yükümlülük şablonları, uygulanabilirlik koşulları ve örnek şirket profilleri.","distribution":{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://polimetrics.vercel.app/veri/profil.json"}}]}
 </script>
 <style>
 .prose p { margin-block-end: 11px; max-inline-size: 72ch; color: var(--ink-soft); }
@@ -117,7 +117,7 @@
       <span>Açık veri kataloğu · CORS açık · <strong>Kayıt veya anahtar gerekmez</strong></span>
     </div>
     <div class="topbar-mcp">
-      <span class="pill">MCP: polimetrics.tr/mcp</span>
+      <span class="pill">MCP: polimetrics.vercel.app/mcp</span>
     </div>
   </header>
 
@@ -162,7 +162,7 @@
           <h3>Uzak MCP sunucusuna bağlanın</h3>
           <p>Claude, Cursor, Antigravity veya MCP (Model Context Protocol) destekleyen herhangi bir istemciye kimlik doğrulaması olmadan bağlayabilirsiniz:</p>
           <div class="mcp-box">
-            <code id="mcp">https://polimetrics.tr/mcp</code>
+            <code id="mcp">https://polimetrics.vercel.app/mcp</code>
             <button class="btn" id="kopyala" type="button">Adresi kopyala</button>
             <button class="btn primary" id="test-mcp" type="button">Canlı MCP araçlarını test et</button>
             <span id="kopyalandi" aria-live="polite" style="font-size:0.8rem;color:var(--mute)"></span>
