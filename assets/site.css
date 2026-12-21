@@ -767,3 +767,10 @@ td.d {
   }
   .stack td:empty { display: none; }
 }
+
+/* Erişilebilirlik: başlık ayrımı, dokunma hedefi */
+p + h3, p + h4, ul + h3, ul + h4 { margin-block-start: 1.1em; }
+@media (max-width: 980px), (pointer: coarse) {
+  main a:not(.btn):not(.brand), .site-foot a, .pill[href] { padding-block: 5px; }
+  button.cluster-link, .chips button, .chip { min-block-size: 28px; }
+}

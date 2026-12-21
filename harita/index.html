@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="x-default" href="https://polimetrics.tr/harita/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/theme.js"></script>
 <style>
@@ -303,7 +303,8 @@
   <footer class="site-foot">
     <span>Polimetrics regülasyon haritası · Eşleştirme tarayıcıda çalışır, veri saklanmaz.</span>
     <div class="site-foot-links">
-      <a href="/veri/profil.json">profil.json</a>
+      <a href="https://github.com/FlyerFukas/polimetrics-v2/issues">Yardım ve geri bildirim</a>
+      <a href="/veri/profil.json">Profil verisi</a>
       <a href="/veri/index.json">Eşleştirme kuralı (index.json)</a>
     </div>
   </footer>
@@ -449,7 +450,7 @@
       try { history.replaceState(null, '', '#secim'); } catch (_) {}
       ciz();
     });
-    $('onaybilgi').textContent = `${V.sablonlar.length} onaylı şablon · ${V.onay.tarih || ''}`;
+    $('onaybilgi').textContent = `${V.sablonlar.length} onaylı şablon · ${V.onay.tarih ? new Date(V.onay.tarih).toLocaleDateString('tr-TR',{day:'numeric',month:'long',year:'numeric'}) : ''}`;
     const h = location.hash.slice(1);
     sec(V.profiller.some((p) => p.kod === h) ? h : 'telekom', false);
   };
