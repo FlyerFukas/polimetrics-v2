@@ -1,4 +1,4 @@
-/* Polimetrics v2 — Shared Theme Switcher, Responsive Table Helper & CSV Exporter */
+/* Polimetrics v2: Shared Theme Switcher, Responsive Table Helper & CSV Exporter */
 (function () {
   const STORAGE_KEY = 'polimetrics-theme';
   const root = document.documentElement;

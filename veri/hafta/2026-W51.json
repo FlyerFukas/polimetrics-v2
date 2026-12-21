@@ -17,7 +17,7 @@
   "ozet": "onaylı kısa özet",
   "asama": "süreç aşaması (niyet, teklif, istisare, komisyon, genel_kurul, uclu_muzakere, kabul, yayim)",
   "dikey": "A: dijital piyasalar, rekabet, kişisel veri; B: AB yeşil uyum",
-  "ilgililik": "0–1 arası ilgililik puanı (Polimetrics içi sıralama)",
+  "ilgililik": "0-1 arası ilgililik puanı (Polimetrics içi sıralama)",
   "olay_kumesi": "aynı gelişmeyi anlatan kayıtları gruplayan anahtar",
   "belge_turu": "belge türü"
  },
@@ -103,7 +103,7 @@
    "bolge": "TR",
    "kaynak_turu": "resmi",
    "kaynak": "KVKK",
-   "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – 16 Aralık 2026 tarihli bildirimler",
+   "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi)-16 Aralık 2026 tarihli bildirimler",
    "url": "https://www.kvkk.gov.tr/veri-ihlali-bildirimi",
    "ozet": "KVKK, 16 Aralık 2026 tarihli veri ihlali bildirimi sayfasında PIT İstanbul Otel İşletmeciliği, Nestle Türkiye, Nespresso Turkey, Erikli Su, Cereal Partners, Loop Ödeme Hizmetleri, Teknosa, Çukurova İmar, Özyer, Ölüdeniz Otelcilik, ON Otelcilik ve Miramer Turizm'e ilişkin 12 kamuoyu duyurusu listeledi.",
    "asama": null,

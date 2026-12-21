@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Polimetrics — Yöntem, Açık Veri ve MCP Bağlantısı</title>
+<title>Polimetrics: Yöntem, Açık Veri ve MCP Bağlantısı</title>
 <meta name="description" content="Polimetrics metodolojisi, kaynak erişim şeffaflık raporu, açık JSON veri uçları ve kimlik doğrulamasız uzak MCP sunucusu.">
 <meta name="claude:search" content="Polimetrics yöntem ve veri erişimi sayfası. Haftalık radarın ve regülasyon haritasının nasıl hazırlandığını, kaynak durumunu, MCP sunucu adresini, açık JSON veri adreslerini, örnek yapay zekâ istemlerini ve kullanım kurallarını tek yerde anlatır.">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
@@ -244,7 +244,7 @@ yükümlülükleri kuruma göre listele; her biri için dayanağı ve gerekçeyi
       });
       const json = await res.json();
       const tools = (json.result?.tools || []).map((t) => `• ${t.name}: ${t.description}`);
-      out.textContent = `MCP Sunucu Yanıtı (HTTP ${res.status} — ${tools.length} araç aktif):\n` + tools.join('\n');
+      out.textContent = `MCP Sunucu Yanıtı (HTTP ${res.status}: ${tools.length} araç aktif):\n` + tools.join('\n');
     } catch (err) {
       out.textContent = 'Yerel/uzak /mcp uç noktasına ulaşılamadı: ' + err.message;
     }

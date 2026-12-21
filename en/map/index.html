@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Polimetrics — Regulatory Compliance Map</title>
+<title>Polimetrics: Regulatory Compliance Map</title>
 <meta name="description" content="Rule-based compliance mapper matching company characteristics against 143 analyst-approved obligations under Turkish law.">
 <meta name="claude:search" content="Polimetrics regulatory map: choose a sample company profile or enter your own company characteristics to see a candidate list of obligations that may apply, grouped by authority with legal basis and reasoning.">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
@@ -107,7 +107,7 @@
     </div>
 
     <div class="note">
-      <b>Candidate list — not legal advice.</b> Matching uses deterministic analyst-approved rules in your browser with zero AI and zero server transmission. <a href="/en/method/#map">Read methodology</a>.
+      <b>Candidate list: not legal advice.</b> Matching uses deterministic analyst-approved rules in your browser with zero AI and zero server transmission. <a href="/en/method/#map">Read methodology</a>.
     </div>
 
     <div class="grid">
@@ -134,9 +134,9 @@
         </div>
       </section>
 
-      <section class="c s-4"><div class="b"><div class="kpi-label">Candidate obligations</div><div class="kpi-val" id="o-top" aria-live="polite">–</div><p style="margin-block-start:4px;font-size:0.8rem;color:var(--mute)" id="baslik"></p></div></section>
-      <section class="c s-4"><div class="b"><div class="kpi-label">Critical priority</div><div class="kpi-val" id="o-krit">–</div><p style="margin-block-start:4px;font-size:0.8rem;color:var(--mute)">Due at incorporation or ongoing core mandates</p></div></section>
-      <section class="c s-4"><div class="b"><div class="kpi-label">Regulatory authorities</div><div class="kpi-val" id="o-kurum">–</div><p style="margin-block-start:4px;font-size:0.8rem;color:var(--mute)">Competent agencies overseeing matched rules</p></div></section>
+      <section class="c s-4"><div class="b"><div class="kpi-label">Candidate obligations</div><div class="kpi-val" id="o-top" aria-live="polite">-</div><p style="margin-block-start:4px;font-size:0.8rem;color:var(--mute)" id="baslik"></p></div></section>
+      <section class="c s-4"><div class="b"><div class="kpi-label">Critical priority</div><div class="kpi-val" id="o-krit">-</div><p style="margin-block-start:4px;font-size:0.8rem;color:var(--mute)">Due at incorporation or ongoing core mandates</p></div></section>
+      <section class="c s-4"><div class="b"><div class="kpi-label">Regulatory authorities</div><div class="kpi-val" id="o-kurum">-</div><p style="margin-block-start:4px;font-size:0.8rem;color:var(--mute)">Competent agencies overseeing matched rules</p></div></section>
 
       <section class="c s-12">
         <header><h2>Breakdown by regulatory authority</h2><span class="sub">Click an authority row to jump to its obligations</span></header>
@@ -213,7 +213,7 @@
     if (k.herhangi_lisans) { if (!l.length) return null; g.push('Licensed activity'); }
     if (k.uretim) { if (!S.uretim_faaliyetleri.includes(p.faaliyet)) return null; g.push('Manufacturing / site activity'); }
     if (k.min_ciro) { const v = S.ciro_sirasi[p.ciro] ?? -1, r = S.ciro_sirasi[k.min_ciro] ?? 99; if (v < r) return null; g.push('Turnover band: ' + (S.ciro[p.ciro] || p.ciro)); }
-    if (!g.length) g.push('Horizontal obligation — almost every merchant');
+    if (!g.length) g.push('Horizontal obligation: almost every merchant');
     return g;
   };
 

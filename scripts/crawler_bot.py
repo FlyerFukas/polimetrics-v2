@@ -1,4 +1,4 @@
-"""Polimetrics v2 — %100 Ücretsiz RSS/Resmî Kaynak Tarayıcı, LLM Etiketleyici ve Statik Yayın Botu.
+"""Polimetrics v2: %100 Ücretsiz RSS/Resmî Kaynak Tarayıcı, LLM Etiketleyici ve Statik Yayın Botu.
 
 Kullanım modları:
 1. Mevcut haftalık JSON verisini TR/EN HTML sayfalarına gömmek:

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Polimetrics — Regülasyon Haritası</title>
+<title>Polimetrics: Regülasyon Haritası</title>
 <meta name="description" content="Şirket profilinize göre Türkiye mevzuatında tabi olabileceğiniz aday yükümlülükleri kuruma, önceliğe ve hukuki dayanağa göre kural bazlı eşleştirin.">
 <meta name="claude:search" content="Polimetrics regülasyon haritası: örnek bir şirket profili seçerek veya kendi şirket özelliklerinizi girerek tabi olunabilecek yükümlülüklerin aday listesini kuruma göre, dayanak ve gerekçesiyle gösteren panel.">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
@@ -243,7 +243,7 @@
     </div>
 
     <div class="note">
-      <b>Aday liste — hukuki görüş değildir.</b> Eşleştirme yapay zekâ kullanılmadan, analist onaylı kurallarla tarayıcınızda yapılır; girdiğiniz şirket bilgileri sunucuya gönderilmez ve kaydedilmez. <a href="/yontem/#harita">Metodolojiyi inceleyin</a>.
+      <b>Aday liste: hukuki görüş değildir.</b> Eşleştirme yapay zekâ kullanılmadan, analist onaylı kurallarla tarayıcınızda yapılır; girdiğiniz şirket bilgileri sunucuya gönderilmez ve kaydedilmez. <a href="/yontem/#harita">Metodolojiyi inceleyin</a>.
     </div>
 
     <div class="grid">
@@ -270,9 +270,9 @@
         </div>
       </section>
 
-      <section class="c s-4"><div class="b"><div class="kpi-label">Aday yükümlülük</div><div class="kpi-val" id="o-top" aria-live="polite">–</div><p style="margin-block-start:4px;font-size:0.8rem;color:var(--mute)" id="baslik"></p></div></section>
-      <section class="c s-4"><div class="b"><div class="kpi-label">Kritik öncelikli</div><div class="kpi-val" id="o-krit">–</div><p style="margin-block-start:4px;font-size:0.8rem;color:var(--mute)">Kuruluşta veya kesintisiz uyulması gerekenler</p></div></section>
-      <section class="c s-4"><div class="b"><div class="kpi-label">Düzenleyici otorite</div><div class="kpi-val" id="o-kurum">–</div><p style="margin-block-start:4px;font-size:0.8rem;color:var(--mute)">Yükümlülüklerin bağlı olduğu kamu kurumları</p></div></section>
+      <section class="c s-4"><div class="b"><div class="kpi-label">Aday yükümlülük</div><div class="kpi-val" id="o-top" aria-live="polite">-</div><p style="margin-block-start:4px;font-size:0.8rem;color:var(--mute)" id="baslik"></p></div></section>
+      <section class="c s-4"><div class="b"><div class="kpi-label">Kritik öncelikli</div><div class="kpi-val" id="o-krit">-</div><p style="margin-block-start:4px;font-size:0.8rem;color:var(--mute)">Kuruluşta veya kesintisiz uyulması gerekenler</p></div></section>
+      <section class="c s-4"><div class="b"><div class="kpi-label">Düzenleyici otorite</div><div class="kpi-val" id="o-kurum">-</div><p style="margin-block-start:4px;font-size:0.8rem;color:var(--mute)">Yükümlülüklerin bağlı olduğu kamu kurumları</p></div></section>
 
       <section class="c s-12">
         <header><h2>Kurumlara göre yükümlülük dağılımı</h2><span class="sub">İlgili kuruma atlamak için satıra tıklayın</span></header>
@@ -349,7 +349,7 @@
     if (k.herhangi_lisans) { if (!l.length) return null; g.push('Lisanslı faaliyet'); }
     if (k.uretim) { if (!S.uretim_faaliyetleri.includes(p.faaliyet)) return null; g.push('Üretim / saha faaliyeti'); }
     if (k.min_ciro) { const v = S.ciro_sirasi[p.ciro] ?? -1, r = S.ciro_sirasi[k.min_ciro] ?? 99; if (v < r) return null; g.push('Ciro bandı: ' + (S.ciro[p.ciro] || p.ciro)); }
-    if (!g.length) g.push('Yatay yükümlülük — hemen her tacir');
+    if (!g.length) g.push('Yatay yükümlülük: hemen her tacir');
     return g;
   };
 

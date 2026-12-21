@@ -4,7 +4,7 @@
   "onaylayan": "Çağlar (analist)",
   "tarih": "2026-12-21"
  },
- "uyari": "Aday liste — hukuki görüş değildir.",
+ "uyari": "Aday liste: hukuki görüş değildir.",
  "sozluk": {
   "sirket_turu": {
    "as": "Anonim şirket",
@@ -826,7 +826,7 @@
    "alan": "is",
    "kurum": "ÇSGB",
    "kurum_adi": "Çalışma ve Sosyal Güvenlik",
-   "dayanak": "4857 sayılı İş K. m.41–43",
+   "dayanak": "4857 sayılı İş K. m.41-43",
    "oncelik": "orta",
    "teslim_turu": "surekli",
    "kosullar": {
@@ -1038,7 +1038,7 @@
    "alan": "vergi",
    "kurum": "GİB",
    "kurum_adi": "Gelir İdaresi",
-   "dayanak": "3065 sayılı KDVK m.40–46",
+   "dayanak": "3065 sayılı KDVK m.40-46",
    "oncelik": "kritik",
    "teslim_turu": "periyodik",
    "kosullar": {}
@@ -1094,7 +1094,7 @@
    "alan": "vergi",
    "kurum": "GİB",
    "kurum_adi": "Gelir İdaresi",
-   "dayanak": "5520 sayılı KVK m.14–32",
+   "dayanak": "5520 sayılı KVK m.14-32",
    "oncelik": "kritik",
    "teslim_turu": "periyodik",
    "kosullar": {
@@ -1155,7 +1155,7 @@
    "alan": "kvkk",
    "kurum": "KVKK",
    "kurum_adi": "Kişisel Verileri Koruma Kurumu",
-   "dayanak": "6698 sayılı Kanun m.11–13",
+   "dayanak": "6698 sayılı Kanun m.11-13",
    "oncelik": "yuksek",
    "teslim_turu": "olaya_bagli",
    "kosullar": {
@@ -1225,7 +1225,7 @@
    "alan": "kvkk",
    "kurum": "KVKK",
    "kurum_adi": "Kişisel Verileri Koruma Kurumu",
-   "dayanak": "6698 sayılı Kanun m.5–6",
+   "dayanak": "6698 sayılı Kanun m.5-6",
    "oncelik": "kritik",
    "teslim_turu": "surekli",
    "kosullar": {
@@ -1459,7 +1459,7 @@
    "alan": "is",
    "kurum": "SGK",
    "kurum_adi": "Sosyal Güvenlik Kurumu",
-   "dayanak": "5510 sayılı Kanun m.80–88",
+   "dayanak": "5510 sayılı Kanun m.80-88",
    "oncelik": "kritik",
    "teslim_turu": "periyodik",
    "kosullar": {
@@ -1473,7 +1473,7 @@
    "alan": "lisans",
    "kurum": "SPK",
    "kurum_adi": "Sermaye Piyasası Kurulu",
-   "dayanak": "6362 sayılı SPKn m.37–40",
+   "dayanak": "6362 sayılı SPKn m.37-40",
    "oncelik": "kritik",
    "teslim_turu": "surekli",
    "kosullar": {
@@ -1609,7 +1609,7 @@
    "alan": "tuketici",
    "kurum": "GTB",
    "kurum_adi": "Ticaret Bakanlığı",
-   "dayanak": "6502 sayılı TKHK m.8–16",
+   "dayanak": "6502 sayılı TKHK m.8-16",
    "oncelik": "yuksek",
    "teslim_turu": "olaya_bagli",
    "kosullar": {
@@ -1638,7 +1638,7 @@
    "alan": "tuketici",
    "kurum": "GTB",
    "kurum_adi": "Ticaret Bakanlığı",
-   "dayanak": "6502 sayılı TKHK m.56–58",
+   "dayanak": "6502 sayılı TKHK m.56-58",
    "oncelik": "orta",
    "teslim_turu": "surekli",
    "kosullar": {
@@ -1667,7 +1667,7 @@
    "alan": "tuketici",
    "kurum": "GTB",
    "kurum_adi": "Ticaret Bakanlığı",
-   "dayanak": "6502 sayılı TKHK m.61–63; 4054 atıfları",
+   "dayanak": "6502 sayılı TKHK m.61-63; 4054 atıfları",
    "oncelik": "orta",
    "teslim_turu": "surekli",
    "kosullar": {
@@ -1697,7 +1697,7 @@
    "alan": "sirket",
    "kurum": "GTB",
    "kurum_adi": "Ticaret Bakanlığı",
-   "dayanak": "6102 sayılı TTK m.64–82; 213 sayılı VUK",
+   "dayanak": "6102 sayılı TTK m.64-82; 213 sayılı VUK",
    "oncelik": "kritik",
    "teslim_turu": "periyodik",
    "kosullar": {}
@@ -1726,7 +1726,7 @@
    "alan": "sirket",
    "kurum": "GTB",
    "kurum_adi": "Ticaret Bakanlığı",
-   "dayanak": "6102 sayılı TTK m.407–450",
+   "dayanak": "6102 sayılı TTK m.407-450",
    "oncelik": "yuksek",
    "teslim_turu": "periyodik",
    "kosullar": {
@@ -1770,7 +1770,7 @@
    "alan": "sirket",
    "kurum": "GTB",
    "kurum_adi": "Ticaret Bakanlığı",
-   "dayanak": "6102 sayılı TTK m.623–630",
+   "dayanak": "6102 sayılı TTK m.623-630",
    "oncelik": "yuksek",
    "teslim_turu": "olaya_bagli",
    "kosullar": {
@@ -1802,7 +1802,7 @@
    "alan": "sirket",
    "kurum": "GTB",
    "kurum_adi": "Ticaret Bakanlığı",
-   "dayanak": "6102 sayılı TTK m.26–32",
+   "dayanak": "6102 sayılı TTK m.26-32",
    "oncelik": "kritik",
    "teslim_turu": "kurulus",
    "kosullar": {}
@@ -1814,7 +1814,7 @@
    "alan": "sirket",
    "kurum": "GTB",
    "kurum_adi": "Ticaret Bakanlığı",
-   "dayanak": "6102 sayılı TTK m.39–46",
+   "dayanak": "6102 sayılı TTK m.39-46",
    "oncelik": "yuksek",
    "teslim_turu": "surekli",
    "kosullar": {}
@@ -2313,7 +2313,7 @@
   },
   {
    "kod": "uets",
-   "baslik": "UETS — kayıtlı elektronik tebligat",
+   "baslik": "UETS: kayıtlı elektronik tebligat",
    "hukum": "Anonim, limited şirket ve kooperatifler UETS adresi almak ve tebligatı bu adresten takip etmek zorundadır.",
    "alan": "sirket",
    "kurum": "GTB",
@@ -2384,7 +2384,7 @@
    "alan": "vergi",
    "kurum": "GİB",
    "kurum_adi": "Gelir İdaresi",
-   "dayanak": "213 sayılı VUK m.171–242",
+   "dayanak": "213 sayılı VUK m.171-242",
    "oncelik": "kritik",
    "teslim_turu": "surekli",
    "kosullar": {}
@@ -2392,11 +2392,11 @@
   {
    "kod": "yillik-izin",
    "baslik": "Yıllık ücretli izin",
-   "hukum": "Kıdeme göre 14–26 gün yıllık izin kullandırılır; izin defteri veya eşdeğeri tutulur.",
+   "hukum": "Kıdeme göre 14-26 gün yıllık izin kullandırılır; izin defteri veya eşdeğeri tutulur.",
    "alan": "is",
    "kurum": "ÇSGB",
    "kurum_adi": "Çalışma ve Sosyal Güvenlik",
-   "dayanak": "4857 sayılı İş K. m.53–59",
+   "dayanak": "4857 sayılı İş K. m.53-59",
    "oncelik": "yuksek",
    "teslim_turu": "periyodik",
    "kosullar": {

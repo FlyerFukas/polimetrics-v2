@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Polimetrics — Method, Open Data &amp; MCP Server</title>
+<title>Polimetrics: Method, Open Data &amp; MCP Server</title>
 <meta name="description" content="Polimetrics collection methodology, source health log, open JSON datasets and unauthenticated remote MCP server.">
 <meta name="claude:search" content="Polimetrics method and data access page. Explains how the weekly radar and the regulatory map are produced, source status, the MCP server address, open JSON data addresses, sample AI prompts and terms of use in one place.">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
@@ -208,7 +208,7 @@ list candidate obligations by authority with legal basis and reasoning.</pre>
       });
       const json = await res.json();
       const tools = (json.result?.tools || []).map((t) => `• ${t.name}: ${t.description}`);
-      out.textContent = `MCP Server Response (HTTP ${res.status} — ${tools.length} active tools):\n` + tools.join('\n');
+      out.textContent = `MCP Server Response (HTTP ${res.status}: ${tools.length} active tools):\n` + tools.join('\n');
     } catch (err) {
       out.textContent = 'Could not reach /mcp endpoint: ' + err.message;
     }

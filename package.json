@@ -3,7 +3,7 @@
   "version": "2.0.0",
   "private": true,
   "type": "module",
-  "description": "Polimetrics — Türkiye & EU Regulatory Intelligence Radar, Deterministic Compliance Map & Streamable HTTP MCP Server",
+  "description": "Polimetrics: Türkiye & EU Regulatory Intelligence Radar, Deterministic Compliance Map & Streamable HTTP MCP Server",
   "engines": {
     "node": ">=22"
   }
