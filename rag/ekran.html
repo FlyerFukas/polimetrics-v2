@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Polimetrics: Kurala sor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=optional" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/theme.js"></script>
+<style>
+.soru-form { display: grid; gap: 12px; }
+.soru-form label { font-size: 0.8125rem; font-weight: 600; color: var(--ink-soft); }
+.soru-form textarea, .soru-form select {
+  font: inherit; color: var(--ink); background: var(--well); border: 1px solid var(--line);
+  border-radius: var(--radius-sm); padding: 9px 12px; inline-size: 100%;
+}
+.soru-form textarea { resize: vertical; min-block-size: 76px; font-size: 1rem; }
+.soru-form select { min-block-size: 40px; font-size: 0.875rem; }
+.alan { display: grid; gap: 4px; }
+.secim { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr)); gap: 12px; }
+.alt { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; }
+.alt .btn { min-block-size: 42px; padding-inline: 20px; font-size: 0.92rem; }
+.alt p { font-size: 0.8125rem; color: var(--mute); margin: 0; flex: 1 1 260px; }
+.ornekler { display: flex; flex-wrap: wrap; gap: 8px; margin-block-start: 14px; }
+.ornekler .btn { min-block-size: 34px; text-align: start; }
+.cevap { margin: 0; padding: 0; list-style: none; display: grid; gap: 12px; }
+.cevap li { font-size: 1.06rem; line-height: 1.55; max-inline-size: 72ch; }
+.cevap a { white-space: nowrap; font-size: 0.8rem; margin-inline-start: 4px; }
+.mesaj { font-size: 1.06rem; margin: 0; max-inline-size: 72ch; }
+.kaynak { padding-block: 14px; border-block-end: 1px solid var(--line); scroll-margin-block-start: 90px; }
+.kaynak:first-child { padding-block-start: 0; }
+.kaynak:last-child { border: 0; padding-block-end: 0; }
+.kaynak:target { background: var(--acc-tint); box-shadow: 0 0 0 8px var(--acc-tint); border-radius: 2px; }
+.kaynak h3 { font-size: 0.95rem; margin: 0 0 4px; display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; }
+.kaynak p { margin: 0 0 6px; max-inline-size: 76ch; color: var(--ink-soft); }
+.kaynak dl { display: grid; grid-template-columns: max-content 1fr; gap: 2px 12px; margin: 0; font-size: 0.8125rem; }
+.kaynak dt { color: var(--mute); }
+.kaynak dd { margin: 0; }
+.uyari { margin-block: 16px 0; font-size: 0.8125rem; color: var(--mute); }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#ana-icerik">İçeriğe geç</a>
+<div class="app">
+<aside class="sb">
+  <a class="brand" href="/">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.5"/><path d="M12 3.5v3M12 17.5v3M3.5 12h3M17.5 12h3"/></svg>
+    </span>
+    <span class="brand-text"><strong>Polimetrics</strong><span>Regülasyon İstihbaratı</span></span>
+  </a>
+  <div class="nav-group-label">Çalışma Alanı</div>
+  <nav aria-label="Sayfalar">
+    <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 12l6-6"/></svg>Haftalık radar</a>
+    <a href="/harita/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg>Regülasyon haritası</a>
+    <a href="/sor" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>Kurala sor</a>
+    <a href="/yontem/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>Yöntem ve açık veri</a>
+  </nav>
+  <div class="sb-footer"><div class="sb-controls"><button class="theme-btn" type="button" data-theme-toggle>Tema: Sistem</button></div></div>
+</aside>
+<div class="main">
+  <main class="pg" id="ana-icerik">
+    <div class="page-head"><div>
+      <h1>Kurala sor</h1>
+      <p>Sorunu günlük dille yaz. Cevap yalnız katalogdaki kurallardan gelir ve her cümlenin kaynağı yanında durur.</p>
+    </div></div>
+    <div class="grid">
+      <section class="c s-12">
+        <div class="b">
+          <form class="soru-form" id="form">
+            <div class="alan"><label for="soru">Sorun</label>
+              <textarea id="soru" maxlength="500" required placeholder="Örneğin: Müşterilere kampanya SMS'i atmadan önce izin almam gerekir mi?"></textarea></div>
+            <div class="secim">
+              <div class="alan"><label for="mod">Cevabı kim yazsın</label><select id="mod"></select></div>
+              <div class="alan"><label for="kurum">Kurum</label><select id="kurum"><option value="">Hepsi</option></select></div>
+              <div class="alan"><label for="alan">Alan</label><select id="alan"><option value="">Hepsi</option></select></div>
+              <div class="alan"><label for="oncelik">Öncelik</label><select id="oncelik"><option value="">Hepsi</option><option value="kritik">Kritik</option><option value="yuksek">Yüksek</option><option value="orta">Orta</option><option value="izleme">İzleme</option></select></div>
+            </div>
+            <div class="alt"><button class="btn primary" type="submit" id="gonder">Sor</button><p id="gizlilik"></p></div>
+          </form>
+          <div class="ornekler" id="ornekler" role="group" aria-label="Örnek sorular"></div>
+        </div>
+      </section>
+      <section class="c s-12" id="sonuc" hidden aria-live="polite">
+        <header><h2 id="sonuc-baslik">Cevap</h2><span class="sub" id="olcum"></span></header>
+        <div class="b">
+          <div class="note" id="not" hidden></div>
+          <p class="mesaj" id="mesaj" hidden></p>
+          <ul class="cevap" id="cevap"></ul>
+          <p class="uyari" id="uyari"></p>
+        </div>
+      </section>
+      <section class="c s-12" id="kaynak-kutu" hidden>
+        <header><h2 id="kaynak-baslik">Kaynaklar</h2><span class="sub">Hüküm ve dayanak doğrudan katalogdan</span></header>
+        <div class="b" id="kaynaklar"></div>
+      </section>
+    </div>
+  </main>
+</div>
+</div>
+<script>
+const $ = (id) => document.getElementById(id);
+const el = (ad, metin, sinif) => { const e = document.createElement(ad); if (metin) e.textContent = metin; if (sinif) e.className = sinif; return e; };
+const ONCELIK = { kritik: ['Kritik', 'no'], yuksek: ['Yüksek', 'w'], orta: ['Orta', ''], izleme: ['İzleme', 'g'] };
+const ORNEK = ["Müşteri verilerimiz sızdı, kaç saat içinde kime bildirmeliyim?", "55 kişi çalıştırıyorum, engelli personel almam gerekir mi?", "Çalışanım doğum yaptı, kaç hafta izin vermeliyim?"];
+
+function gizlilik() {
+  $('gizlilik').textContent = $('mod').value === 'claude'
+    ? "Soru metnin Anthropic'in Claude API'sine gönderilir. Kişisel ya da gizli bilgi yazma."
+    : 'Soru bu bilgisayarda işlenir, dışarı gönderilmez.';
+}
+fetch('/sor/durum').then((y) => y.json()).then((d) => {
+  const ekle = (deger, ad, kapali) => { const o = el('option', ad); o.value = deger; o.disabled = !!kapali; $('mod').append(o); };
+  ekle('yerel', d.yerel ? `Yerel model (${d.yerel_model})` : 'Yerel model (kurulu değil)', !d.yerel);
+  ekle('claude', d.claude ? `Claude (${d.claude_model})` : 'Claude (anahtar yok)', !d.claude);
+  ekle('kaynak', 'Kimse, yalnız kuralları listele');
+  $('mod').value = d.yerel ? 'yerel' : 'kaynak';
+  for (const k of d.kurumlar) $('kurum').append(new Option(k, k));
+  for (const [k, ad] of Object.entries(d.alanlar)) $('alan').append(new Option(ad, k));
+  gizlilik();
+});
+$('mod').addEventListener('change', gizlilik);
+for (const o of ORNEK) {
+  const b = el('button', o, 'btn'); b.type = 'button';
+  b.onclick = () => { $('soru').value = o; $('form').requestSubmit(); };
+  $('ornekler').append(b);
+}
+function kaynakKarti(k) {
+  const a = el('article', '', 'kaynak'); a.id = 'k-' + k.kod;
+  const h = el('h3', k.baslik); const [ad, renk] = ONCELIK[k.oncelik] || [k.oncelik, 'g'];
+  h.append(el('span', ad, 'pill ' + renk)); a.append(h, el('p', k.hukum));
+  const dl = el('dl');
+  for (const [t, d] of [['Dayanak', k.dayanak], ['Kurum', `${k.kurum_adi} (${k.kurum})`], ['Kime uygulanır', k.kosul], ['Kod', k.kod]]) dl.append(el('dt', t), el('dd', d));
+  a.append(dl); return a;
+}
+function goster(s) {
+  $('sonuc-baslik').textContent = { cevap: 'Cevap', yok: 'Katalogda yok', kaynak: 'En yakın kurallar', dogrulanamadi: 'Cevap gösterilmiyor' }[s.durum];
+  $('not').hidden = !s.not; $('not').textContent = s.not || '';
+  const mesaj = s.mesaj || (s.durum === 'kaynak' ? 'Model kullanılmadı. Soruna en yakın kurallar aşağıda, en yakını başta.' : '');
+  $('mesaj').hidden = !mesaj; $('mesaj').textContent = mesaj;
+  $('cevap').replaceChildren(...s.cevap.map((c) => {
+    const li = el('li', c.metin);
+    for (const k of c.kodlar) { const a = el('a', k); a.href = '#k-' + k; li.append(' ', a); }
+    return li;
+  }));
+  $('uyari').textContent = s.uyari;
+  $('olcum').textContent = `${s.olcum.sure_sn.toLocaleString('tr-TR')} sn` + (s.olcum.usd ? ` · ${s.olcum.usd.toFixed(4)} USD` : '');
+  const kaynaklar = s.kaynaklar.length ? s.kaynaklar : s.yakin_kurallar;
+  $('kaynak-kutu').hidden = !kaynaklar.length;
+  $('kaynak-baslik').textContent = s.durum === 'cevap' ? 'Kaynaklar' : 'En yakın kurallar';
+  $('kaynaklar').replaceChildren(...kaynaklar.map(kaynakKarti));
+}
+$('form').addEventListener('submit', async (o) => {
+  o.preventDefault();
+  $('gonder').disabled = true; $('gonder').textContent = 'Aranıyor';
+  $('sonuc').hidden = false; $('kaynak-kutu').hidden = true;
+  goster({ durum: 'cevap', cevap: [], kaynaklar: [], yakin_kurallar: [], uyari: '', olcum: { sure_sn: 0 }, mesaj: 'Kurallar aranıyor ve cevap yazılıyor. Yerel modelde yarım dakikayı bulabilir.' });
+  $('olcum').textContent = '';
+  try {
+    const y = await fetch('/sor', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({
+      soru: $('soru').value, mod: $('mod').value, kurum: $('kurum').value || null, alan: $('alan').value || null, oncelik: $('oncelik').value || null }) });
+    if (!y.ok) throw new Error(y.status);
+    goster(await y.json());
+  } catch (h) {
+    $('sonuc-baslik').textContent = 'Bir sorun çıktı'; $('mesaj').hidden = false;
+    $('mesaj').textContent = 'Cevap alınamadı. Sunucunun çalıştığından emin olup yeniden dene.';
+  } finally { $('gonder').disabled = false; $('gonder').textContent = 'Sor'; }
+});
+</script>
+</body>
+</html>

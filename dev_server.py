@@ -127,3 +127,12 @@ def map_en() -> FileResponse:
 @app.get("/en/method")
 def method_en() -> FileResponse:
     return FileResponse(ROOT / "en" / "method" / "index.html", media_type="text/html; charset=utf-8")
+
+
+# Kaynaklı cevap (RAG) yalnız yerelde çalışır; paketleri kurulu değilse site önizlemesi onsuz açılır.
+try:
+    from rag.sunucu import yol as rag_yolu
+except ImportError:
+    pass
+else:
+    app.include_router(rag_yolu)

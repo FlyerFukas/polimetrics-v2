@@ -3,3 +3,7 @@ scripts/
 tests/
 __pycache__/
 .github/
+rag/
+.venv/
+pytest.ini
+HANDOFF.md

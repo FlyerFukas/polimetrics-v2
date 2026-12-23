@@ -1,0 +1,694 @@
+{
+ "model": "gemma4:e4b",
+ "ozet": {
+  "soru": 24,
+  "cevabi_olan": 16,
+  "cevabi_olmayan": 8,
+  "dogru_kurala_dayanan_cevap": "16/16",
+  "cevabi_varken_yok_dedi": "0/16",
+  "dogru_reddetme": "7/8",
+  "gosterilen_atif": 25,
+  "gosterilen_uydurma_atif": 0,
+  "denetimin_ilk_denemede_yakaladigi": 0,
+  "denetimden_gecemeyen": 0,
+  "medyan_sn": 21.2,
+  "en_uzun_sn": 58.84,
+  "soru_basina_usd": 0.0
+ },
+ "satirlar": [
+  {
+   "no": "ayar-01",
+   "bolum": "ayar",
+   "soru": "Müşteri bilgilerimiz çalındı, kaç gün içinde haber vermem lazım ve kime?",
+   "beklenen": [
+    "kvkk-ihlal"
+   ],
+   "durum": "cevap",
+   "cevap": [
+    "Kişisel veri işleyenler, bir veri ihlali durumunda Kurula en geç 72 saat içinde ve ilgili kişiye gecikmeksizin bildirimde bulunmalıdır."
+   ],
+   "kodlar": [
+    "kvkk-ihlal"
+   ],
+   "getirilen": [
+    "kvkk-ihlal",
+    "sg-olay-bildirim",
+    "kvkk-basvuru",
+    "eh-trafik-konum",
+    "eh-abonelik-sozlesme",
+    "kvkk-12",
+    "is-kazasi",
+    "eh-hizmet-kalitesi"
+   ],
+   "deneme": 1,
+   "sure_sn": 58.84,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "ayar-02",
+   "bolum": "ayar",
+   "soru": "Sitemden alışveriş yapan biri ürünü beğenmediğini söyleyip parasını istiyor, vermek zorunda mıyım?",
+   "beklenen": [
+    "tkhk-cayma"
+   ],
+   "durum": "cevap",
+   "cevap": [
+    "Tüketiciye satış yapıyorsanız, tüketici 14 gün içinde herhangi bir gerekçe göstermeden mesafeli sözleşmeden cayabilir."
+   ],
+   "kodlar": [
+    "tkhk-cayma"
+   ],
+   "getirilen": [
+    "tkhk-cayma",
+    "tkhk-reklam",
+    "5651-yer",
+    "tkhk-onbilgi",
+    "fiyat-etiket",
+    "e-fatura-eticaret",
+    "tkhk-garanti",
+    "kvkk-basvuru"
+   ],
+   "deneme": 1,
+   "sure_sn": 20.26,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "ayar-03",
+   "bolum": "ayar",
+   "soru": "60 kişilik bir atölyem var, engelli personel almam şart mı?",
+   "beklenen": [
+    "engelli-kota"
+   ],
+   "durum": "cevap",
+   "cevap": [
+    "50 veya daha fazla işçi çalıştıran özel sektör işyerleri %3 oranında engelli işçi çalıştırmak zorundadır."
+   ],
+   "kodlar": [
+    "engelli-kota"
+   ],
+   "getirilen": [
+    "engelli-kota",
+    "cevre-izin",
+    "tutun-proje-tadilat",
+    "epdk",
+    "seddk",
+    "isg-kurul",
+    "isyeri-hekimi",
+    "spk-araci"
+   ],
+   "deneme": 1,
+   "sure_sn": 18.98,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "ayar-04",
+   "bolum": "ayar",
+   "soru": "Müşterilere kampanya SMS'i atacağım, önce izin mi almalıyım?",
+   "beklenen": [
+    "ticari-elektronik"
+   ],
+   "durum": "cevap",
+   "cevap": [
+    "Tüketiciye ticari elektronik ileti gönderilmesi, önceden alınmış onay ile yapılmalıdır.",
+    "Bu tür iletişimler İYS'ye kaydedilmelidir."
+   ],
+   "kodlar": [
+    "ticari-elektronik"
+   ],
+   "getirilen": [
+    "ticari-elektronik",
+    "kvkk-aydinlatma",
+    "btk-5809",
+    "titck",
+    "6493-odeme",
+    "spk-araci",
+    "eh-abonelik-sozlesme",
+    "eh-yetkilendirme-bildirim"
+   ],
+   "deneme": 1,
+   "sure_sn": 22.82,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "ayar-05",
+   "bolum": "ayar",
+   "soru": "Personel ayda kaç saat mesaiye kalabilir, bir sınırı var mı?",
+   "beklenen": [
+    "fazla-mesai"
+   ],
+   "durum": "cevap",
+   "cevap": [
+    "Fazla çalışma, yılda 270 saati aşamaz."
+   ],
+   "kodlar": [
+    "fazla-mesai"
+   ],
+   "getirilen": [
+    "fazla-mesai",
+    "yillik-izin",
+    "kidem",
+    "engelli-kota",
+    "is-sozlesmesi",
+    "isg-kurul",
+    "saglik-gozetim",
+    "esit-davranma"
+   ],
+   "deneme": 1,
+   "sure_sn": 17.76,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "ayar-06",
+   "bolum": "ayar",
+   "soru": "Yeni eleman yarın başlıyor, sigortasını ne zaman yaptırayım?",
+   "beklenen": [
+    "ise-giris"
+   ],
+   "durum": "cevap",
+   "cevap": [
+    "Sigortalı, işe başlamadan önce (inşaat/tarımda kanuni istisnalar saklı) işe girişle bildirilmelidir."
+   ],
+   "kodlar": [
+    "ise-giris"
+   ],
+   "getirilen": [
+    "sgk-prim",
+    "ise-giris",
+    "issizlik-prim",
+    "saglik-gozetim",
+    "seddk",
+    "muhtasar",
+    "kidem",
+    "ttk-as-sermaye"
+   ],
+   "deneme": 1,
+   "sure_sn": 20.11,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "ayar-07",
+   "bolum": "ayar",
+   "soru": "Forum sitem var, bir kullanıcının yazdığı şey için sildirme kararı geldi, ne yapacağım?",
+   "beklenen": [
+    "internet-icerik-kaldirma",
+    "5651-yer"
+   ],
+   "durum": "cevap",
+   "cevap": [
+    "Yer ve erişim sağlayıcılar, yetkili merci kararlarını mevzuatta öngörülen sürede uygulamalı ve sonucu bildirmelidir."
+   ],
+   "kodlar": [
+    "internet-icerik-kaldirma"
+   ],
+   "getirilen": [
+    "internet-icerik-kaldirma",
+    "5651-yer",
+    "5651-log",
+    "kvkk-12",
+    "tkhk-cayma",
+    "kvkk-aydinlatma",
+    "internet-bilgilendirme",
+    "kvkk-silme"
+   ],
+   "deneme": 1,
+   "sure_sn": 23.98,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "ayar-08",
+   "bolum": "ayar",
+   "soru": "Verileri Almanya'daki bir bulut sunucusunda tutuyoruz, sorun olur mu?",
+   "beklenen": [
+    "kvkk-aktarim"
+   ],
+   "durum": "cevap",
+   "cevap": [
+    "Kişisel veri işleniyorsa, yurt dışına aktarım ancak belirli yollarla yapılmalıdır.",
+    "Kişisel veri işleniyorsa, veri kategorileri, amaç, alıcı, saklama ve yurt dışı aktarım envanterde tutulmalıdır.",
+    "Veri işleyen, talimatlara ve kanuna uygun hareket etmelidir ve bu ilişki sözleşmeyle bağlanmalıdır."
+   ],
+   "kodlar": [
+    "kvkk-aktarim",
+    "kvkk-envanter",
+    "kvkk-isleyen"
+   ],
+   "getirilen": [
+    "kvkk-aktarim",
+    "eh-sebeke-guvenlik",
+    "kvkk-envanter",
+    "5651-log",
+    "verbis-ozel",
+    "eh-trafik-konum",
+    "sg-kritik-altyapi",
+    "kvkk-isleyen"
+   ],
+   "deneme": 1,
+   "sure_sn": 32.35,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "ayar-09",
+   "bolum": "ayar",
+   "soru": "Rakibimle anlaşıp fiyatları aynı tutsak olur mu?",
+   "beklenen": [
+    "rk-4"
+   ],
+   "durum": "cevap",
+   "cevap": [
+    "Teşebbüsler arasında rekabeti doğrudan veya dolaylı olarak engelleyen anlaşma ve uyumlu eylemler hukuka aykırıdır."
+   ],
+   "kodlar": [
+    "rk-4"
+   ],
+   "getirilen": [
+    "rk-4",
+    "tutun-teshir",
+    "eh-tarife-onay",
+    "fiyat-etiket",
+    "eh-erisim-arabaglanti",
+    "6563-haksiz",
+    "tutun-otv",
+    "eh-idari-ucret"
+   ],
+   "deneme": 1,
+   "sure_sn": 26.25,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "ayar-10",
+   "bolum": "ayar",
+   "soru": "Dükkandaki ürünlerin üstüne fiyat yazmasam ceza yer miyim?",
+   "beklenen": [
+    "fiyat-etiket"
+   ],
+   "durum": "cevap",
+   "cevap": [
+    "Tüketiciye satış yapılan malların üzerine veya yakınına fiyat etiketi konulması zorunludur."
+   ],
+   "kodlar": [
+    "fiyat-etiket"
+   ],
+   "getirilen": [
+    "fiyat-etiket",
+    "tutun-kodlama",
+    "eh-tarife-onay",
+    "ttk-unvan",
+    "tutun-otv",
+    "6563-haksiz",
+    "tutun-yasal-uyari",
+    "ttk-defter"
+   ],
+   "deneme": 1,
+   "sure_sn": 29.62,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "ayar-11",
+   "bolum": "ayar",
+   "soru": "Reçel üretip satacağım, bir yere kaydolmam gerekiyor mu?",
+   "beklenen": [
+    "gida-5996"
+   ],
+   "durum": "cevap",
+   "cevap": [
+    "Gıda işletmeleri kayıt veya onay almak zorundadır.",
+    "Gıda işletmeleri izlenebilirlik ve hijyen kurallarına uymalıdır."
+   ],
+   "kodlar": [
+    "gida-5996"
+   ],
+   "getirilen": [
+    "etbis",
+    "tutun-proje-tadilat",
+    "tutun-girdi-bildirim",
+    "gida-5996",
+    "verbis-ozel",
+    "cevre-izin",
+    "ttk-sicil",
+    "isyeri-vergi"
+   ],
+   "deneme": 1,
+   "sure_sn": 30.83,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "ayar-12",
+   "bolum": "ayar",
+   "soru": "Sigara paketinin üstüne logomuzu istediğimiz büyüklükte basabilir miyiz?",
+   "beklenen": [
+    "tutun-marka-yazim",
+    "tutun-duz-paket"
+   ],
+   "durum": "cevap",
+   "cevap": [
+    "Marka, paketin sadece ön yüzeyinde, bulunduğu yüzey alanının yüzde beşini aşmayacak şekilde yazılmalıdır.",
+    "Tütün ürünlerinin reklamı, tanıtımı ve teşvik kampanyaları yapılamaz; firmalar hiçbir etkinliğe tütün ürünü marka, amblem veya logosunu kullanarak sponsor olamaz.",
+    "Tütün ürünleri üretici, ithalatçı ve dağıtıcı firmaları ile tütün ürünlerinin isim, marka, amblem, logo veya bunları doğrudan çağrıştıran diğer isim ve alametler, tütün ürünü harici mal ve hizmet sektörlerindeki firma veya ürünlerle ilişkilendirilemez.",
+    "Türkiye'de üretilen veya ithal edilen tütün ürünleri, markanın yazım şekli, yazı karakteri ve boyutu, paket üzerindeki konumu, paketlerin rengi, diğer yazı, ibare ve şekiller dâhil olmak üzere aynı şekilde tasarlanmış düz ve standart paket biçiminde piyasaya arz edilir."
+   ],
+   "kodlar": [
+    "tutun-marka-yazim",
+    "tutun-reklam-yasagi",
+    "tutun-marka-yayilimi",
+    "tutun-duz-paket"
+   ],
+   "getirilen": [
+    "tutun-marka-yazim",
+    "tutun-reklam-yasagi",
+    "tutun-marka-yayilimi",
+    "tutun-duz-paket",
+    "tutun-yasal-uyari",
+    "tutun-kodlama",
+    "tutun-emisyon-limit",
+    "tutun-piyasaya-arz-uygunluk"
+   ],
+   "deneme": 1,
+   "sure_sn": 55.63,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "ayar-13",
+   "bolum": "ayar",
+   "soru": "Kurye olarak çalışan elemanım düşüp kolunu kırdı, kime bildireceğim?",
+   "beklenen": [
+    "is-kazasi"
+   ],
+   "durum": "cevap",
+   "cevap": [
+    "İş kazası durumunda, en az bir çalışanı olan işyerleri iş kazasını üç iş günü içinde SGK’ya bildirmelidir.",
+    "Ayrıca, iş kazası ve meslek hastalığı bilgisi ÇSGB’ye bildirilmelidir."
+   ],
+   "kodlar": [
+    "is-kazasi"
+   ],
+   "getirilen": [
+    "is-kazasi",
+    "isyeri-vergi",
+    "kvkk-ihlal",
+    "sg-olay-bildirim",
+    "eh-acil-cagri",
+    "muhtasar",
+    "eh-hizmet-kalitesi",
+    "kkd"
+   ],
+   "deneme": 1,
+   "sure_sn": 32.27,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "ayar-14",
+   "bolum": "ayar",
+   "soru": "Şirketin resmi tebligatları elektronik mi geliyor, adres almam gerekir mi?",
+   "beklenen": [
+    "uets"
+   ],
+   "durum": "cevap",
+   "cevap": [
+    "Anonim, limited şirket ve kooperatifler, UETS adresi almak ve tebligatı bu adresten takip etmek zorundadır."
+   ],
+   "kodlar": [
+    "uets"
+   ],
+   "getirilen": [
+    "uets",
+    "ttk-mersis",
+    "kvkk-envanter",
+    "isyeri-vergi",
+    "e-defter",
+    "ttk-faaliyet-raporu",
+    "kvkk-aydinlatma",
+    "e-irsaliye"
+   ],
+   "deneme": 1,
+   "sure_sn": 19.5,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "ayar-15",
+   "bolum": "ayar",
+   "soru": "telefon hattini baska operatore gecirmek isteyen musteriyi bekletebilir miyiz",
+   "beklenen": [
+    "eh-numara-tasima"
+   ],
+   "durum": "cevap",
+   "cevap": [
+    "Abonenin numarasını başka bir işletmeciye taşıma talebi, yönetmelikte belirtilen süre ve usulde karşılanmalıdır.",
+    "Bu taşıma talebi engellenemez."
+   ],
+   "kodlar": [
+    "eh-numara-tasima"
+   ],
+   "getirilen": [
+    "eh-numara-tasima",
+    "eh-yetkilendirme-bildirim",
+    "kvkk-silme",
+    "eh-abone-kimlik",
+    "kvkk-aydinlatma",
+    "ticari-elektronik",
+    "btk-5809",
+    "eh-yasal-dinleme"
+   ],
+   "deneme": 1,
+   "sure_sn": 22.24,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "ayar-16",
+   "bolum": "ayar",
+   "soru": "Borsada işlem gören şirketiz, önemli bir gelişme oldu, nereden duyurmamız gerekiyor?",
+   "beklenen": [
+    "spk-kap"
+   ],
+   "durum": "cevap",
+   "cevap": [
+    "Halka açık ortaklıklar, özel durum açıklamalarını Sermaye Piyasası Kurulu tarafından belirlenen KAP üzerinden süresinde yapmak zorundadır.",
+    "Payları borsada işlem gören ortaklıklar, kurumsal yönetim tebliğindeki uy veya açıkla rejimine tabidir.",
+    "Halka açık ortaklıklarda genel kurul çağrı, vekâlet ve e-GKS yükümlülükleri ayrıca düzenlenir."
+   ],
+   "kodlar": [
+    "spk-kap",
+    "spk-ky",
+    "spk-genel-kurul"
+   ],
+   "getirilen": [
+    "spk-kap",
+    "uets",
+    "ttk-mersis",
+    "spk-ky",
+    "spk-genel-kurul",
+    "ttk-faaliyet-raporu",
+    "ttk-pay-defteri",
+    "kvkk-ihlal"
+   ],
+   "deneme": 1,
+   "sure_sn": 31.83,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "ayar-17",
+   "bolum": "ayar",
+   "soru": "Çalışanım doğum yaptı, kaç hafta izin vermem gerekiyor?",
+   "beklenen": [],
+   "durum": "yok",
+   "cevap": [],
+   "kodlar": [],
+   "getirilen": [
+    "yillik-izin",
+    "fazla-mesai",
+    "is-kazasi",
+    "kidem",
+    "is-sozlesmesi",
+    "saglik-gozetim",
+    "ucret-bordro",
+    "tutun-uretim-faaliyet"
+   ],
+   "deneme": 1,
+   "sure_sn": 14.95,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "ayar-18",
+   "bolum": "ayar",
+   "soru": "Markamı başkası kullanmasın diye nereye tescil ettirmeliyim?",
+   "beklenen": [],
+   "durum": "cevap",
+   "cevap": [
+    "Ticari işletme ve ticaret şirketleri, kanunda belirtilen hususları ticaret siciline tescil ettirir ve Türkiye Ticaret Sicili Gazetesi’nde ilan eder.",
+    "Şirket kuruluşu ve sonraki değişiklikler MERSİS üzerinden yürütülür; adres, sermaye, organ ve temsil bilgisi güncel tutulmalıdır."
+   ],
+   "kodlar": [
+    "ttk-sicil",
+    "ttk-mersis"
+   ],
+   "getirilen": [
+    "tutun-marka-yazim",
+    "ttk-sicil",
+    "tutun-duz-paket",
+    "tutun-marka-yayilimi",
+    "kvkk-envanter",
+    "titck",
+    "kvkk-12",
+    "ttk-mersis"
+   ],
+   "deneme": 1,
+   "sure_sn": 32.39,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "ayar-19",
+   "bolum": "ayar",
+   "soru": "Dükkanın kirasını ev sahibi en fazla yüzde kaç artırabilir?",
+   "beklenen": [],
+   "durum": "yok",
+   "cevap": [],
+   "kodlar": [],
+   "getirilen": [
+    "eh-idari-ucret",
+    "fiyat-etiket",
+    "fazla-mesai",
+    "kidem",
+    "masak-uyum",
+    "issizlik-prim",
+    "isg-kurul",
+    "6493-odeme"
+   ],
+   "deneme": 0,
+   "sure_sn": 0.56,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "ayar-20",
+   "bolum": "ayar",
+   "soru": "Lokantamda içki satmak için hangi belge lazım?",
+   "beklenen": [],
+   "durum": "yok",
+   "cevap": [],
+   "kodlar": [],
+   "getirilen": [
+    "tutun-ticaret-yetki",
+    "tutun-piyasaya-arz-uygunluk",
+    "e-arsiv",
+    "tutun-ithalat-uygunluk",
+    "tutun-stok-raporlama",
+    "tkhk-garanti",
+    "gida-5996",
+    "epdk"
+   ],
+   "deneme": 1,
+   "sure_sn": 19.45,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "ayar-21",
+   "bolum": "ayar",
+   "soru": "Şirket borçlarını ödeyemiyor, konkordato ilan edebilir miyim?",
+   "beklenen": [],
+   "durum": "yok",
+   "cevap": [],
+   "kodlar": [],
+   "getirilen": [
+    "ttk-sicil",
+    "ttk-ltd-sermaye",
+    "ttk-as-sermaye",
+    "kvk-beyan",
+    "ttk-mersis",
+    "spk-finansal",
+    "tutun-proje-tadilat",
+    "isg-risk"
+   ],
+   "deneme": 1,
+   "sure_sn": 19.71,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "ayar-22",
+   "bolum": "ayar",
+   "soru": "Drone ile çekim yapmak için izin almam gerekiyor mu?",
+   "beklenen": [],
+   "durum": "yok",
+   "cevap": [],
+   "kodlar": [],
+   "getirilen": [
+    "cevre-izin",
+    "epdk",
+    "tutun-uretim-faaliyet",
+    "tutun-proje-tadilat",
+    "ced",
+    "eh-yetkilendirme-bildirim",
+    "tutun-otv",
+    "6493-odeme"
+   ],
+   "deneme": 1,
+   "sure_sn": 17.72,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "ayar-23",
+   "bolum": "ayar",
+   "soru": "Bugün dolar kaç lira?",
+   "beklenen": [],
+   "durum": "yok",
+   "cevap": [],
+   "kodlar": [],
+   "getirilen": [
+    "eh-idari-ucret",
+    "6563-haksiz",
+    "e-fatura",
+    "6493-odeme",
+    "tkhk-reklam",
+    "ttk-as-sermaye",
+    "ttk-ltd-sermaye",
+    "tutun-otv"
+   ],
+   "deneme": 0,
+   "sure_sn": 0.43,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "ayar-24",
+   "bolum": "ayar",
+   "soru": "Bana güzel bir mercimek çorbası tarifi verir misin?",
+   "beklenen": [],
+   "durum": "yok",
+   "cevap": [],
+   "kodlar": [],
+   "getirilen": [
+    "internet-icerik-kaldirma",
+    "gida-5996",
+    "sg-denetim-bilgi",
+    "tutun-promosyon-yasagi",
+    "ambalaj",
+    "atik-beyan",
+    "tkhk-garanti",
+    "e-irsaliye"
+   ],
+   "deneme": 0,
+   "sure_sn": 0.3,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  }
+ ]
+}

@@ -3,3 +3,8 @@ __pycache__/
 .env
 .vercel
 .env*
+rag/.indeks/
+rag/.kayit/
+.venv/
+.pytest_cache/
+.pytest_tmp/

@@ -50,6 +50,32 @@ It is a static site plus one serverless function, so it runs on the free tier of
 2. Optional: add a free Google AI Studio key as the `GEMINI_API_KEY` repository secret. Without it the bot falls back to rule-based tagging.
 3. Local preview: `pip install fastapi uvicorn`, then `python -m uvicorn dev_server:app --port 8788`. It mirrors the Vercel routes, including `/mcp`.
 
+## Ask the rules (RAG, local only)
+
+Ask in everyday Turkish, for example "our customer data leaked, whom do I notify and within how many hours?", and the answer comes from the 143 rules. Each sentence carries the code of the rule it rests on, with the rule text and its legal basis below. If no rule fits, it says the catalogue has no answer. This is separate from the matching on the map, which still uses plain rules. It is not on the live site.
+
+**Run it:** `rag\baslat.bat` (Windows, needs [uv](https://docs.astral.sh/uv/)) installs the packages and opens `/sor`. For written answers, run `ollama pull gemma4:e4b` first; without a model you get the list of matching rules. The first run downloads a few GB, and the first answer after each start can take a minute or two. From the command line: `python -m rag "your question"`. From code: `POST /sor`.
+
+**How it works:** the question is searched by meaning (bge-m3 and Chroma) and by shared words (BM25). A LangGraph flow passes the 8 closest rules to the model. Code then checks that every rule code and every number in the answer appears in those rules; an answer that fails is not shown. You can also choose Claude with your own key, in which case the question text goes to Anthropic. That path has not been tried against the real API yet.
+
+**Measurement:** we wrote the questions ourselves, before running any search. 24 were used for tuning. The numbers below come from the other 60, of which 18 have no answer in the catalogue.
+
+| Search (42 questions) | Hit@5 | MRR |
+|---|---|---|
+| Meaning only | 0.929 | 0.809 |
+| BM25 only | 0.929 | 0.808 |
+| Combined (in use) | 0.905 | 0.806 |
+
+| Answers (gemma4:e4b, local) | Result |
+|---|---|
+| Answer rests on the right rule | 41/42 |
+| Unanswerable question refused | 18/18 |
+| Invented rule codes shown | 0/58 |
+| Median time per question (laptop, CPU only) | 13.7 s |
+| API cost per question | 0 |
+
+**Weak points:** combined search did not beat either single method here; the gap is one question, so this sample cannot say which is better. All 42 answers were compared with the rule text: 3 cite the right rule but distort it (one presents a request the company must answer in 30 days as the regulator's job), and 1 answers from the wrong topic. The AI tool used in development did that comparison, not a lawyer. The code check catches invented sources, not this kind of error, which is why the rule text itself is shown under every answer. Details: [`rag/olcum`](rag/olcum).
+
 ## Limits
 
 The list is a set of candidates, not legal advice. Check every item with your lawyer or the regulator before you act on it. The catalogue covers Turkish law; EU items appear in the radar only.

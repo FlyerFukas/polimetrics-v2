@@ -1,0 +1,1006 @@
+{
+ "model": "gemma4:e4b",
+ "sorular": {
+  "5411-banka": [
+   "Benim küçük dükkanım var, müşterilerden para alıp bir kenara koyuyorum. Bu, banka gibi bir şey sayılır mı, izin almam gerekir mi?",
+   "Komşumun küçük finans ofisi var, insanlar oraya para yatırıyor. Bu işi yapabilmesi için özel bir ruhsatı var mı?",
+   "Benim küçük bir yatırım grubum var, insanların paralarını topluyoruz. Bu, resmi bir banka işi sayılır mı, yoksa sadece bir kulüp mü?",
+   "Bir arkadaşım, küçük bir yer kurup insanlardan mevduat alıyor. Bu yasal mı, yoksa bir sorun çıkar mı?",
+   "Benim işim bankacılıkla ilgili değil ama insanlar bana para bırakıyor. Bu durum, benim de özel bir izin almamı gerektirir mi?"
+  ],
+  "5651-log": [
+   "Benim müşterilerim yüklediği fotoğrafları veya videoları ne kadar süreyle sizin sisteminizde tutuyorsunuz?",
+   "Birisi benim yüklediğim bir içeriği şikayet ettiğinde, siz o içeriğin ne zaman ve kim tarafından yüklendiğine dair bir kayıt tutuyor musunuz?",
+   "Birisi benim hesabıma girip bir şey yüklediğinde, bu bilginin gizliliği nasıl sağlanıyor? Başka biri görebiliyor mu?",
+   "Eğer bir sorun çıkarsa, sizin sisteminizde o içeriğin kimden geldiğine dair bir iz bırakılıyor mu?",
+   "Benim platformumda paylaşılan bir bilginin kaybolmaması için siz ne yapıyorsunuz?"
+  ],
+  "5651-yer": [
+   "Birine kendi web sitemde bir şey yüklemesini söylediğimde, o yüklediği şeyin doğru olup olmadığını ben kontrol etmek zorunda mıyım?",
+   "Biri benim sayfamda yasa dışı bir şey yayınlarsa, ben bunu fark etmezsem bir sorun olur mu?",
+   "Birisi benim platformumda kötü bir şey paylaştığında, ben bunu gördüğümde ne yapmalıyım?",
+   "Ben bir yere yer veriyorum, ama o yerdeki içeriğin ne olduğu konusunda ben sorumlu muyum?",
+   "Biri benim sayfamda bir kural ihlali yaptığında, ben bunu bildiğimde ne yapmam gerekiyor?"
+  ],
+  "6493-odeme": [
+   "Benim küçük dükkanım var, müşterilerimden online ödeme alacağım. Bunun için özel bir izin almam gerekiyor mu?",
+   "Para transferi yapacak bir sistem kuruyorum. Bu işi yapabilmek için banka gibi bir ruhsat almam şart mı?",
+   "Müşterilerimden aldığım parayı tutacağım bir hesap açacağım. Bu hesaba ne kadar para koymam gerekiyor, bir minimum şart var mı?",
+   "Benim yaptığım bu ödeme sistemi işi, devletin özel bir izni olmadan başlayabilir mi?",
+   "Bu ödeme işini yapabilmek için sadece bir izin almak yetiyor mu, yoksa başka bir güvence de sağlamam mı gerekiyor?"
+  ],
+  "6563-bilgi": [
+   "Ben internetten satış yapıyorum, müşterilerim bana kim olduğumu nerede görebilir?",
+   "Online mağazamda bir sorun olursa, müşterilerim bana nasıl ulaşabilir, bu bilgileri nerede göstermeliyim?",
+   "Satış yaptığım sitede, kimlik bilgilerimi ve vergi numaramı nerede açıkça belirtmeliyim?",
+   "Müşterilerimle yaptığım anlaşmanın şartlarını, sitede kolayca bulabilecekleri bir yerde mi yayınlamalıyım?",
+   "E-ticaret yaparken, kim olduğumu ve nasıl iletişim kurulacağını göstermek zorunluluğu var mı?"
+  ],
+  "6563-haksiz": [
+   "Bir ürünün fotoğrafına 'En iyi fiyat garantili!' yazıp, aslında daha ucuz bir yer olduğunu söylersem sorun olur mu?",
+   "Müşteriye 'Bu fırsat sadece bugün geçerli, yoksa kaçırırsın!' diye baskı yaparsam yasal bir sorun çıkar mı?",
+   "Ürün açıklamasına 'Sektörün en iyisi' gibi süslü ama kanıtlanmamış ifadeler kullanmak serbest mi?",
+   "Bir şeyi satarken, 'Bu ürünü almazsan çok şey kaybedersin' gibi bir söylem kullanırsam ne olur?",
+   "Web sitemde ürünleri sıralarken, sadece en pahalı olanları öne çıkarırsam bu bir kural ihlali midir?"
+  ],
+  "acil-durum": [
+   "Bir yangın çıkarsa, çalışanlar ne yapacaklarını önceden bilmeli miyiz?",
+   "İş yerimizde bir kaza olursa, kim ne yapacağını önceden planlamamız gerekiyor mu?",
+   "Küçük bir dükkanım var, bir sorun çıktığında (deprem, su baskını vb.) ne yapacağımızı kağıda dökmek zorunda mıyım?",
+   "Çalışanlarımın olduğu bir yerde, bir tehlike anında nasıl çıkacağımızı prova etmeli miyiz?",
+   "İş yerimde bir aksilik olduğunda, 'ne yapacağız?' diye paniklemek yerine bir yol haritamız olmalı mı?"
+  ],
+  "ambalaj": [
+   "Ben internetten ürün satıyorum, bu yüzden paketleme yapıyorum. Bu paketleri toplamakla veya bir yere teslim etmekle yükümlü müyüm?",
+   "Online mağazamda sattığım ürünlerin ambalajlarını nasıl halletmeliyim? Bir yere mi göndermeliyim, yoksa ben mi uğraşmalıyım?",
+   "E-ticaret yapıyorum ve ürünlerimi kutularla gönderiyorum. Bu kutuların geri dönüşümü konusunda benim bir sorumluluğum var mı?",
+   "İnternet üzerinden satış yaparken kullandığım ambalajlar için özel bir kural var mı? Yoksa her şey serbest mi?",
+   "Online satış yapıyorum. Sattığım ürünlerin ambalajlarını çöpe atmadan önce ne yapmam gerekiyor?"
+  ],
+  "atik-beyan": [
+   "Bizim fabrikamızdan çıkan çöpleri sisteme zamanında bildirmek zorunda mıyız?",
+   "Üretim yapan küçük bir dükkan olarak, bu çöp bildirim işini nasıl yapmalıyız?",
+   "Çıkan atık miktarını sisteme girme süresi var mı, yoksa ne zaman yapmalıyız?",
+   "Bizim işimiz üretim olduğu için, bu çöp beyanı zorunluluğu bize mi ait?",
+   "Bu çöp bildirimini hangi online platform üzerinden yapmam gerekiyor?"
+  ],
+  "bagimsiz-denetim": [
+   "Benim işim büyüyünce, muhasebe kayıtlarımı mutlaka bir dışarıdan uzman kontrol etmeli miyim?",
+   "Şirketim belirli bir büyüklüğe ulaştığında, mali durumumu bir bağımsız kişi incelemek zorunda mı kalacak?",
+   "Ne zaman 'çok büyüdüm' diyeceğimi nasıl anlayacağım ki, o zaman denetim şartı mı doğacak?",
+   "Eğer işim belli bir seviyeyi geçerse, sadece vergi dairesi değil, başka bir kurum da mali tablolarıma bakacak mı?",
+   "Benim gibi küçük bir işletme sahibiyim, ama işim biraz büyüdü. Bu durumda mali tablolarımı bir 'dış göz' inceleyecek mi?"
+  ],
+  "bddk-uyum": [
+   "Benim yaptığım para transferi işinde, sistemlerimin sağlam olduğundan nasıl emin olmalıyım?",
+   "Para gönderip alıyorum, bu işi yaparken hata yapmamak için ne gibi kontroller yapmam gerekiyor?",
+   "Benim bu ödeme işimdeki yazılımlar ve sistemler, kurallara uygun mu diye kim kontrol edecek?",
+   "Bu para işi yapan küçük işletme olarak, sistemlerimi sürekli denetlemem gereken bir zorunluluk var mı?",
+   "Para hareketlerini yöneten teknolojik altyapım, yasal gereklilikleri karşılıyor mu diye bir mekanizma kurmalı mıyım?"
+  ],
+  "bes-otomatik": [
+   "Benim iş yerimde beş kişi çalışıyor, çalışanlarımı otomatik olarak bir emeklilik sistemine mi dahil etmem gerekiyor?",
+   "Küçük bir işletme sahibiyim, çalışanlarımın emeklilik için otomatik olarak bir sisteme girip girmemesi gerekiyor mu?",
+   "Eğer iş yerimde en az beş kişi varsa, çalışanlarımı bir zorunlu emeklilik programına otomatik olarak kaydetmeli miyim?",
+   "Beş veya daha fazla çalışanım var, bu çalışanlar için bir tür otomatik emeklilik kaydı yapma zorunluluğum var mı?",
+   "İş yerimdeki çalışan sayısı beş kişiye ulaştı, bu durumda onların emeklilik durumunu otomatik olarak halletmem gerekir mi?"
+  ],
+  "btk-5809": [
+   "Benim küçük internet kafem var, sadece oyun oynatıyorum. Bu işi yaparken özel bir izin almam gerekiyor mu?",
+   "Telefonla konuşma veya mesajlaşma gibi bir hizmet sunuyorsam, bunu yapabilmek için kimden onay almalıyım?",
+   "Bir web sitesi üzerinden sadece bilgi veriyorum, ama bu bir tür iletişim sayılıyor mu? Eğer öyleyse, ne yapmalıyım?",
+   "Komşularıma özel bir Wi-Fi ağı kurup kullanmalarını sağlıyorum. Bu, resmi bir hizmet sayılır mı, yoksa sadece arkadaş ortamı mı?",
+   "Küçük bir e-ticaret sitem var ve müşterilerimle sürekli mesajlaşıyorum. Bu iletişim işini yasal olarak yapabilmek için bir ruhsat gerekiyor mu?"
+  ],
+  "ced": [
+   "Yeni bir fabrika kurmak istiyorum, önce ne yapmam gerekiyor? Bir izin almam lazım mı?",
+   "Büyük bir bina yapacağım, bu işe başlamadan önce bir araştırma yapmam şart mı?",
+   "Küçük bir üretim tesisi açıyorum, bu işi yapmaya başlamadan önce bir onay almam gerekiyor mu?",
+   "Enerji santrali kurma planım var, bu projeyi hayata geçirmeden önce bir inceleme süreci geçirmeli miyim?",
+   "Bir sanayi tesisi kuracağım, bu işe başlamadan önce 'tamam' deme belgesi almadan başlayabilir miyim?"
+  ],
+  "cevre-izin": [
+   "Benim küçük atölyem var, bir şeyler üretiyorum. Bu işi yaparken özel bir izin almam gerekiyor mu?",
+   "Bizim fabrikamız küçük, sadece birkaç kişi çalışıyor. Bu tür küçük yerler de o 'izin alma' işine girmek zorunda mı?",
+   "Üretim yapıyorum ama çok az miktarda. Bu durum, o resmi izin alma zorunluluğunu etkiler mi?",
+   "Bizim işimiz üretimle ilgili. Bu yüzden mi, yoksa başka bir sebepten dolayı o izinleri almamız gerekiyor?",
+   "Eğer işimiz üretimle ilgiliyse, o 'izin' dediğiniz şey her zaman zorunlu mu, yoksa bazı istisnalar var mı?"
+  ],
+  "damga": [
+   "Şirketimiz bir sözleşme imzaladığında, o kağıt üzerine ekstra bir vergi ödememiz gerekir mi?",
+   "E-posta ile gönderdiğimiz resmi bir belgeyi onaylatırken, o da vergiye tabi oluyor mu?",
+   "Bizim yaptığımız bir anlaşma kağıdı mı, yoksa bilgisayarda hazırladığımız bir belge mi daha çok dikkat etmemiz gerekiyor?",
+   "Bir faturayı kağıda basıp imzaladığımızda, bu durum ekstra bir masraf getirir mi?",
+   "Dijital ortamda yaptığımız bir işin resmiyet kazanması için bir vergi ödemesi gerekiyor mu?"
+  ],
+  "e-arsiv": [
+   "Benim gibi küçük bir dükkanım var, ben bir müşteriye fatura keserken ne yapmalıyım? Normal kağıt mı, yoksa elektronik mi?",
+   "Büyük firmalar elektronik fatura kullanıyor, ben de onlara mal satıyorum. Ben de elektronik fatura kesmek zorunda mıyım, yoksa başka bir yol mu var?",
+   "Benim işim çok küçük, ayda az satış yapıyorum. Bu elektronik fatura işleri benim için de geçerli mi, yoksa sadece büyükler mi uğraşsın?",
+   "Bir müşterim, elektronik fatura sistemine kayıtlı değil. Ben ona satış yaptığımda, hangi tür elektronik belgeyi kesmeliyim?",
+   "Benim gibi küçük bir işletme sahibi olarak, elektronik fatura sistemine dahil olmayan birine satış yaptığımda, hangi belgeyi düzenlemem gerekiyor?"
+  ],
+  "e-defter": [
+   "Benim gibi küçük bir dükkan sahibiyim, defterlerimi bilgisayara mı girmem gerekiyor, yoksa kağıt üzerinde devam edebilir miyim?",
+   "Fatura kestiğimde veya aldığımda, o kağıt belgeleri bir yere dijital olarak yüklemek zorunda mıyım?",
+   "İşlerim biraz büyüdü, bu yeni sistem (elektronik kayıt tutma) benim için ne zaman zorunlu hale geliyor?",
+   "Belgeleri sisteme yüklemeyi unutsam, bunun bir cezası olur mu?",
+   "Benim gibi az iş yapan biri, bu elektronik kayıt tutma zorunluluğuna girer mi?"
+  ],
+  "e-fatura": [
+   "Benim işim çok küçük, fatura keserken her zaman kağıt kullanabilir miyim?",
+   "Ne zaman 'resmi' fatura kesmek zorunda kalacağım, ne zaman hala normal kağıtla halledebilirim?",
+   "Benim gibi az iş yapan bir dükkan için bu yeni sistem zorunlu mu, yoksa sadece büyükler için mi?",
+   "Eğer ben küçük bir işletme isem ama müşterim büyük bir firma ise, ben de bu yeni sisteme geçmek zorunda mıyım?",
+   "Ne kadar kazanırsam bu yeni dijital fatura sistemine geçmek zorunda kalırım?"
+  ],
+  "e-fatura-eticaret": [
+   "Ben internetten küçük bir şeyler satıyorum, bu yüzden mi fatura kesmem gerekiyor?",
+   "Online mağazam var, bu durumda normal kağıt fatura yerine dijital fatura kullanmak zorunda mıyım?",
+   "İnternet üzerinden satış yapıyorum ama çok az satıyorum, yine de bu özel fatura sistemine girmem gerekir mi?",
+   "E-ticaret yapıyorum, bu durum benim fatura kesme şeklimi değiştirir mi?",
+   "Sadece internet üzerinden ürün satıyorum, bu durum benim için özel bir fatura zorunluluğu getiriyor mu?"
+  ],
+  "e-irsaliye": [
+   "Ben bir şeyler üretiyorum, kargoya verdiğim malların kağıt faturasını artık elektronik olarak mı göndermem gerekiyor?",
+   "Üretim yaptığım için, gönderdiğim ürünlerin listesini bilgisayardan mı hazırlayıp sisteme yüklemeliyim?",
+   "Malımı bir yere gönderirken, o kağıt evrak yerine dijital bir belge kullanmak zorunda mıyım?",
+   "Üretim yapan küçük bir dükkan olarak, gönderim belgelerini elektronik ortamda düzenlemek zorunluluğu var mı?",
+   "Ürettiğim malları sevkiyata verdiğimde, o sevkiyat belgesini nasıl hazırlamalıyım?"
+  ],
+  "eh-abone-kimlik": [
+   "Yeni bir internet hattı alacağım, kimliğimi nasıl kanıtlamam gerekiyor?",
+   "Bu hizmeti kullanmaya başlamadan önce kim olduğumu nasıl göstereceğim?",
+   "Bir telefon hattı açarken, kimlik kontrolü yapılıyor mu? Yapılıyorsa nasıl?",
+   "Hizmet sözleşmesi yaparken, kimlik bilgimi onaylatmam şart mı?",
+   "Kimlik doğrulaması olmadan bu iletişim hizmetini kullanmaya başlayabilir miyim?"
+  ],
+  "eh-abonelik-sozlesme": [
+   "Benim müşterilerimle yaptığım aylık hizmet anlaşmalarında mutlaka hangi bilgileri belirtmeliyim?",
+   "Müşterilerim hizmeti iptal etmek isterse, bunu ne zaman ve hangi şartlarda yapabileceğini önceden açıkça söylemek zorunda mıyım?",
+   "Bir hizmete abone olan biri, sözleşmeyi imzalamadan önce hangi detayları (fiyat, ne kadar süreceği gibi) tam olarak öğrenmeli?",
+   "Eğer bir müşteri hizmetiyle ilgili bir anlaşma yapıyorsa, bu anlaşmanın hangi temel maddeleri mutlaka içermesi gerekiyor?",
+   "Müşterilerime sunduğum paketlerin bitiş tarihi ve iptal koşulları hakkında onları nasıl bilgilendirmeliyim?"
+  ],
+  "eh-acil-cagri": [
+   "Bir müşteri beni aradığında, o an çok kötü bir durumda ve yardım istiyor. Bu aramayı ben nasıl karşılamalıyım?",
+   "Telefonum çalıyor, biri acil bir durumdan yardım istiyor. Bu aramayı karşıladığımda, o kişinin nerede olduğunu ve kim olduğunu nasıl bildirebilirim?",
+   "Eğer bir müşteri panikle beni ararsa, bu aramayı karşılamak için ekstra bir ücret alabilir miyim?",
+   "Birisi bana acil bir durumdan yardım için ulaştığında, bu bilgileri ilgili yerlere göndermek benim sorumluluğumda mı?",
+   "Benim iş yerimden gelen bir acil çağrıyı karşıladığımda, bu hizmet için bana bir ücret yansıtılır mı?"
+  ],
+  "eh-erisim-arabaglanti": [
+   "Benim küçük dükkanım için telefon hattı alırken, büyük şirketler bana farklı fiyatlar mı uygulayabiliyor?",
+   "Yeni bir iletişim hizmeti sağlayıcısı bulmak istediğimde, bana zorluk çıkarabilirler mi?",
+   "Büyük telekomünikasyon firmaları, küçük işletmelerin hizmet almasını engellemek için bir şey yapabilir mi?",
+   "Benim küçük işletmemin ihtiyacı olan bir iletişim bağlantısı için, bana 'hayır' demeleri için geçerli bir sebep var mı?",
+   "Piyasada çok güçlü olan büyük iletişim şirketleri, küçüklerin daha kolay hizmet almasını zorlaştırabilir mi?"
+  ],
+  "eh-faturalama-itiraz": [
+   "Ayın sonunda gelen faturada neyin ne kadar olduğu tam olarak anlaşılıyor mu?",
+   "Faturada bir hata olduğunu fark edersem, bunu ne kadar sürede düzeltmelerini isteyebilirim?",
+   "Faturamdaki bir kalem hakkında itirazım olursa, bu süreci nasıl başlatıyorum?",
+   "Faturanın detayları çok karmaşık ve okuyamıyorum; bu durumu nasıl netleştirebilirim?",
+   "Ödediğim faturada bir yanlışlık varsa, bu durumu bildirip çözüm beklemek için ne kadar zamanım var?"
+  ],
+  "eh-hizmet-kalitesi": [
+   "Bizim sunduğumuz hizmetin ne kadar iyi olduğunu nasıl kontrol etmeliyiz?",
+   "Müşterilerimize verdiğimiz hizmetin kalitesini düzenli olarak nasıl raporlamamız gerekiyor?",
+   "Bu işi yapan küçük bir dükkan olarak, hizmet kalitesini ölçmek için hangi standartları kullanmalıyız?",
+   "Hizmet verdiğimizde, bu durumu ilgili kuruma ne sıklıkla bildirmemiz gerekiyor?",
+   "Bizim yaptığımız işin kalitesini ölçmek için hangi kriterlere bakmalıyız?"
+  ],
+  "eh-idari-ucret": [
+   "Şirketim internet üzerinden hizmet satıyor, bu yüzden mi her sene bir ödeme yapmam gerekiyor?",
+   "Satışlarımın ne kadarı üzerinden bu yıllık ücreti hesaplayacağım?",
+   "Eğer başka bir şirketin teknolojisini kullanıyorsam, o ek ücreti de aynı yere mi ödemeliyim?",
+   "Bu ödemeyi ne zaman yapmalıyım, son tarihi kaç?",
+   "Benim işim sadece telefonla ilgili, bu ödeme benim için geçerli mi?"
+  ],
+  "eh-numara-tasima": [
+   "Telefon numaramı başka bir şirkete taşımak istediğimde ne kadar beklemem gerekir?",
+   "Bir operatörden diğerine geçerken numaramın alınmaması gibi bir durum olabilir mi?",
+   "Numaramı değiştirmek istediğimde, eski şirketin 'hayır' deme hakkı var mı?",
+   "Başka bir şirkete geçerken, numaramın kaybolması gibi bir risk var mı?",
+   "Numaramı taşımak için hangi adımları atmam gerekiyor, bu süreçte beni durdurabilirler mi?"
+  ],
+  "eh-sebeke-guvenlik": [
+   "Bizim internet bağlantımızda bir sorun olduğunda, bunu kiminle konuşmalıyız?",
+   "Şirketimizin bilgisayarları veya verileri tehlikeye girerse, ne yapmamız gerekiyor?",
+   "İnternet güvenliği için ne gibi önlemler almalıyız, yoksa ceza mı yiyeceğiz?",
+   "Birisi bizim sistemlerimize izinsiz girerse, bunu hemen kime söylemeliyiz?",
+   "İş yerimizdeki tüm dijital bilgileri korumak için ne gibi kurallar koymalıyız?"
+  ],
+  "eh-tarife-onay": [
+   "Benim telefon paketlerimdeki fiyatları kendim mi belirleyeceğim, yoksa birine onaylatmam mı gerekiyor?",
+   "Yeni bir hizmet fiyatı koyduğumda, bunu kimin bilgisine sunmam lazım ve nerede yayınlamalıyım?",
+   "Eğer sunduğum hizmetin fiyatı özel bir kurala tabi ise, bu süreci nasıl başlatmalıyım?",
+   "Müşterilerime sunduğum fiyat listesini nasıl resmi olarak duyurmalıyım ki herkes görsün?",
+   "Fiyatlandırma konusunda bir zorunluluk var mı? Yani her şeyi serbestçe mi belirleyebilirim?"
+  ],
+  "eh-trafik-konum": [
+   "Benim müşterilerimin nerede olduğunu takip edip bu bilgileri ne kadar süreyle saklayabilirim?",
+   "Uygulamamda kullanıcıların konumunu alıyorum, bu veriyi ne zaman silmek zorundayım?",
+   "Bu uygulamayı kullanırken, aldığım konum bilgilerini sadece belirli bir amaç için mi kullanabilirim, yoksa başka işler için de kullanabilir miyim?",
+   "Kullanıcıların hareketlerini kaydettiğim bu bilgileri, belli bir süre geçince tamamen yok etmek zorunda mıyım?",
+   "Bu tür bir uygulama yapıyorsam, kullanıcıların nerede olduğunu gösteren verileri ne kadar süreyle tutabilirim?"
+  ],
+  "eh-yasal-dinleme": [
+   "Şu an kullandığım telefon sistemi, devletin bir denetimci geldiğinde istediği teknik bilgileri verebilecek durumda mı olmalı?",
+   "Eğer bir kurum, benim kullandığım iletişim sisteminde bir sorun olduğunu söylerse, ben hemen o sorunu çözmek için gerekli donanımı hazır tutmak zorunda mıyım?",
+   "Bana bir denetçi geldiğinde, 'Bize bu sistemin nasıl çalıştığını gösterin' derse, ben bunu yapabilecek bir altyapıya sahip mi olmalıyım?",
+   "İletişim cihazlarım hakkında resmi bir talep geldiğinde, ben bunu karşılayacak teknik hazırlığı önceden yapmalı mıyım?",
+   "Lisanslı bir iletişim işi yapıyorum; bir devlet kurumu bana teknik bir şey sorduğunda, ben bunu cevaplayacak bir sistem kurmak zorunda mıyım?"
+  ],
+  "eh-yetkilendirme-bildirim": [
+   "Ben sadece bir telefon hattı satacağım, bu iş için özel bir izin almam gerekiyor mu?",
+   "İnternet üzerinden bir hizmet sunmak istiyorum, bunu yaparken devletten önceden bir onay almam şart mı?",
+   "Küçük bir e-posta servisi kuracağım, bu işi yapabilmek için özel bir ruhsat almam gerekir mi?",
+   "Bir mobil uygulama üzerinden mesajlaşma hizmeti vereceğim, bu hizmeti sunmak için ne yapmalıyım?",
+   "Benim işim sadece bir web sitesi barındırmak, bu tür bir hizmet için de özel bir izin almam gerekiyor mu?"
+  ],
+  "engelli-kota": [
+   "Bizim iş yerimizde 50'den fazla kişi çalışıyor, bu yüzden mi bir kural var?",
+   "Eğer iş yerimizde 50'den fazla çalışan varsa, ne yapmamız gerekiyor?",
+   "Bizim gibi orta büyüklükteki bir işletme, engelli birini işe almak zorunda mı?",
+   "Çalışan sayımız belli bir seviyeyi geçtiğinde, bu konuda bir zorunluluk doğuyor mu?",
+   "İş yerimiz büyüyünce, engelli birini işe alma konusunda bir şart mı geliyor?"
+  ],
+  "epdk": [
+   "Benim küçük bir elektrik santralim var, bu işi yapabilmek için özel bir izin almam gerekiyor mu?",
+   "Elektrik satıyorum, bu işi yaparken devletten bir onay almam şart mı?",
+   "Elektrik dağıtımı yapıyorum, bu işi yasal olarak sürdürmek için ne yapmalıyım?",
+   "Büyük elektrik firmaları gibi ben de elektrik toptan satabilir miyim, bunun için bir ruhsat gerekiyor mu?",
+   "Elektrik üretip satıyorum, bu işi yaparken hangi kurallara uymam lazım?"
+  ],
+  "esit-davranma": [
+   "Benim bir tam zamanlı çalışanım var, yanına yarı zamanlı birini alacağım. İkisine aynı işi yapmalarına rağmen maaş veya yan haklarda fark koyabilir miyim?",
+   "Bir işe alım yaparken, 'Bu pozisyon kesinleşti' diye mi yoksa 'Şimdilik deneme süresi' diye mi ilan vereceğim? Bu ayrım işçiler arasında sorun yaratır mı?",
+   "Bir çalışanımızla sözleşme yaparken, 'Belirli bir süre' mi yoksa 'süresiz' mi yapmalıyım? Bu seçim, ona farklı muamele yapmamı gerektirir mi?",
+   "Şirketimde hem sürekli çalışanlar hem de proje bazlı çalışanlar var. Proje bazlı olanlara, sürekli çalışanlara göre daha az izin hakkı verebilir miyim?",
+   "Bir işe alım yaparken, 'Bu işin ne kadar süreceği belli değil' diyerek mi ilan vereyim, yoksa 'Bu iş hep var olacak' diyerek mi? Bu durum, işçiler arasında farklılık yaratır mı?"
+  ],
+  "etbis": [
+   "Ben internetten satış yapıyorum, bu sisteme kaydolmam gerekiyor mu?",
+   "Online alışveriş yaptığım platformlar, bu tür bir kaydı tutmak zorunda mı?",
+   "Eğer işimde bir değişiklik olursa (örneğin yeni bir ürün eklersem), bunu bu sisteme bildirmem gerekir mi?",
+   "Küçük bir e-ticaret sitesi olarak, bu kayıt işini kim hallediyor?",
+   "Bu kayıt sistemi, benim yaptığım satışları takip etmek için mi kullanılıyor?"
+  ],
+  "fazla-mesai": [
+   "Bir çalışanım var, bazen mesai saatlerinden fazla çalışması gerekiyor. Bu ne kadar sürebilir?",
+   "Çalışanım çok fazla mesai yaparsa, ona normalden daha fazla para mı ödemeliyim, yoksa izin mi vermeliyim?",
+   "Yılda toplamda bir çalışanım için ne kadar fazla mesai yapılması yasal olarak sorun olmaz?",
+   "Çalışanım sürekli fazla mesai yapacaksa, bunu önceden bir şekilde onaylatmam gerekiyor mu?",
+   "Küçük bir ekibim var, bu fazla mesai kuralları benim için de geçerli mi?"
+  ],
+  "fiyat-etiket": [
+   "Bir dükkanda sattığınız bir şeyin fiyatını nasıl belli etmeliyim?",
+   "Müşteri bir ürüne baktığında, o ürünün ne kadara satıldığını nerede görebilir?",
+   "Satışa sunduğum bir eşyanın fiyatını göstermek zorunda mıyım?",
+   "Mağazamda sattığım bir şeyin fiyatını nereye yazmalıyım ki müşterim görsün?",
+   "İnsanlara sattığım bir malın fiyatını belirtmek için ne yapmalıyım?"
+  ],
+  "gida-5996": [
+   "Benim küçük pastane açacağım, önce ne yapmam gerekiyor? Bir izin almam lazım mı?",
+   "Yemek yaparken kullandığım malzemelerin nereden geldiğini takip etmek zorunda mıyım? Bir kayıt tutmam gerekiyor mu?",
+   "Mutfak temizliği ve hijyen konusunda özel bir kural var mı? Nasıl bir temizlik yapmalıyım?",
+   "Yeni bir gıda satışı yapmaya başlıyorum, bu işi resmi olarak kaydettirmem şart mı?",
+   "Müşteriye verdiğim yemeğin güvenli olduğundan nasıl emin olmalıyım? Bir kontrol mekanizması var mı?"
+  ],
+  "gvk-beyan": [
+   "Benim küçük dükkanım var, kazandığım parayı devlete nasıl bildireceğim?",
+   "Tek başıma iş yapıyorum, bu kazancımı vergi dairesine hangi kağıtla göstermeliyim?",
+   "Benim işletmem tek kişilik, bu durumda ne tür bir beyanname doldurmam gerekiyor?",
+   "Küçük bir esnafım, kazancımı beyan ederken hangi formu kullanmalıyım?",
+   "Şahıs olarak ticari yaptığım işin gelirini nasıl resmi olarak beyan edeceğim?"
+  ],
+  "internet-bilgilendirme": [
+   "Ben bir web sitesi sahibiyim, insanların benim sayfamı bulması için ne yapmalıyım?",
+   "İnsanlar benim sunduğum hizmeti nasıl talep edecekler? Bunu nerede göstermeliyim?",
+   "Benim işimle ilgili temel bilgileri (kim olduğumu, ne yaptığımı) nerede yayınlamam gerekiyor?",
+   "Birisi benim içeriğimi kullanmak istiyorsa, ona ulaşması için hangi yolu göstermeliyim?",
+   "Benim bu platformda olduğumu ve ne sunduğumu nasıl açıkça belirtmeliyim?"
+  ],
+  "internet-icerik-kaldirma": [
+   "Birisi benim web sitemde kötü bir şey yayınladı, siz bunu ne kadar sürede kaldıracaksınız?",
+   "Birisi benim sitesime kötü bir şey koydu, siz bu içeriği ne zaman düzelteceksiniz?",
+   "Birisi benim sitemde yasa dışı bir şey yayınladı, siz bunu ne zaman yayından indireceksiniz?",
+   "Birisi benim siteme kötü bir şey koydu, siz bunu kaldırdıktan sonra bana haber verecek misiniz?",
+   "Birisi benim sitemde bir sorunlu içerik yayınladı, siz bu durumu ne kadar sürede çözüp bana bilgi vereceksiniz?"
+  ],
+  "is-kazasi": [
+   "Bir çalışanım iş yerinde düşüp yaralandı, bunu ne kadar sürede resmi olarak bildirmeliyim?",
+   "Çalışanım iş yaparken hastalandı, bu durumu hangi kuruma ve ne zaman söylemeliyim?",
+   "Küçük bir dükkanım var, bir çalışanım kaza geçirdiğinde kimlere haber vermem gerekiyor?",
+   "Eğer bir çalışanım iş yerinde bir sağlık sorunu yaşarsa, bu durumu sadece sigorta kurumuna mı bildireceğim, yoksa başka bir yere de mi?",
+   "Benim iş yerimde bir çalışan varsa, bir kaza olduğunda bu durumu bildirme zorunluluğum var mı?"
+  ],
+  "is-sozlesmesi": [
+   "Birini işe alırsam, sözleşmeyi kağıda dökmek zorunda mıyım? Yoksa sadece sözlü konuşsak yeterli mi?",
+   "Eğer iş sözleşmesi bir yıldan uzun sürecekse, bunu mutlaka yazılı yapmam gerekiyor mu?",
+   "Acaba bir işçiyi işe alıp sözleşmeyi hemen yapamazsam, ne kadar sürem var bana çalışma şartlarını yazılı olarak vermesi için?",
+   "Küçük bir dükkanım var ve sadece bir kişi çalışıyor. Bu kural beni de kapsıyor mu?",
+   "Sözleşme yapmayı unuttum, ama işçiyle anlaşmamız var. Bu durumu düzeltmek için ne yapmalıyım?"
+  ],
+  "ise-giris": [
+   "Yeni birini işe alacağım, onu sigorta sistemine ne zaman kaydettirmeliyim?",
+   "Bir işçi gelmeden önce ona dair bir evrak doldurmam gerekiyor mu?",
+   "Küçük bir ekibim var, yeni birini işe aldığımda hemen bir şey bildirmem şart mı?",
+   "İşyerime yeni birini dahil ettiğimde, bu durumu resmi olarak ne zaman bildiririm?",
+   "Eğer bir işçi geliyorsa, işe başlamadan önce ona dair bir kayıt yapmam gerekir mi?"
+  ],
+  "isg-egitim": [
+   "Yeni işe alacağım birine işe başlamadan önce mutlaka bir eğitim vermem gerekiyor mu?",
+   "İş yerimde bir kişi bile çalışsa, bu eğitim zorunluluğu var mı?",
+   "Çalışanlar düzenli olarak iş güvenliği hakkında bilgi almalı mı, yoksa sadece ilk işe başlarken mi yeterli?",
+   "Bu eğitimleri verdiğimde, bunu bir yere kaydetmem (belgelemem) şart mı?",
+   "İş yerimde çalışanlar için bu tür bir eğitim verme zorunluluğu var mı?"
+  ],
+  "isg-kurul": [
+   "Bizim iş yerimizde 50 kişi geçti, şimdi ne yapmalıyız? Bir toplantı mı yapmalıyız?",
+   "Çalışan sayımız 50'yi geçti ama yeni açıldık, bu kural bize de mi uyuyor?",
+   "Bizim iş yerinde 50'den fazla kişi çalışıyor, ama bu işi daha altı aydır yapıyoruz. Bu durumda bir şey yapmamız gerekiyor mu?",
+   "Eğer iş yerimizde 50'den fazla kişi varsa, bu bir zorunluluk mu, yoksa isteğe bağlı bir şey mi?",
+   "Bizim iş yerimiz 50 kişiyi geçti, ama bu işi sadece birkaç aydır yapıyoruz. Bu kural bizi kapsıyor mu?"
+  ],
+  "isg-risk": [
+   "Benim küçük dükkanımda çalışanlar var, ama bir tehlike olup olmadığını nasıl kontrol etmeliyim?",
+   "İş yerimde bir şeylerin kötüye gitme ihtimali var mı? Bunu nasıl anlayabilirim?",
+   "Yeni bir makine aldım, bu benim için bir risk oluşturur mu? Bunu kim kontrol etmeli?",
+   "İş yerimde bir kaza riski var mı? Bunu düzenli olarak kontrol etmeli miyim?",
+   "Çalışanlarımın güvende olduğundan emin olmak için ne yapmalıyım?"
+  ],
+  "issizlik-prim": [
+   "Benim küçük dükkanımda bir kişi çalışıyor, bu sigorta ödemeleri nasıl bölünüyor? Kim ne kadar ödüyor?",
+   "Eğer sadece ben çalışıyorsam (yani bir çalışanım yoksa), bu ödeme zorunluluğu benim için geçerli mi?",
+   "Bu işçi sigortası dediğimiz şeyin parası, patron olarak ben mi, çalışan mı, yoksa devlet mi karşılıyor? Paylaşım nasıl oluyor?",
+   "Bir tane bile çalışanım olduğunda, bu sigorta işiyle ilgili ödemeleri kimler yapacak?",
+   "Bu sigorta sistemi, benim iş yerimde bir kişi bile çalışmaya başladığında devreye giriyor mu?"
+  ],
+  "isyeri-hekimi": [
+   "Bizim küçük dükkanımız var, kaç kişi çalışıyoruz. Bu yüzden bir sağlık görevlisi ve iş güvenliği uzmanı tutmak zorunda mıyız?",
+   "İş yerimizde tehlikeli bir şey var mı, yoksa sadece ofis mi? Bu durum, bize ne tür bir destek almamız gerektiğini belirler mi?",
+   "Çalışan sayımız az, ama işimiz biraz riskli. Bu durumda, kendi uzmanımızı mı bulmalıyız yoksa dışarıdan birine mi yaptırırız?",
+   "Yeni bir işe başlıyoruz, sadece birkaç kişi çalışacağız. Bu küçük ekibimiz için sağlık ve güvenlik konusunda kimden yardım almalıyız?",
+   "Bizim işimiz ne kadar tehlikeli olursa olsun, çalışan sayımız az olduğu için bu zorunluluklar geçerli mi?"
+  ],
+  "isyeri-vergi": [
+   "Yeni bir dükkan açtım, bunu hemen ilgili yere mi bildirmem gerekiyor?",
+   "İş yerimin yeri değişti, bu değişikliği kimseye söylemek zorunda mıyım?",
+   "Şirketimin ne iş yaptığını değiştirdim, bu bilgiyi güncelletmeli miyim?",
+   "İşe yeni başladım, bu durumu resmi olarak kaydettirmem gereken bir şey var mı?",
+   "İş yerimle ilgili bir değişiklik olduğunda, bunu hangi kuruma haber vermeliyim?"
+  ],
+  "kdv-beyan": [
+   "Ay sonunda o vergi kağıdını ne zaman vermem gerekiyor?",
+   "Satış yaptığım için ödediğim o vergiyi devlet ne zaman öğreniyor?",
+   "Bu vergi bildirimini kaçırmazsam ne olur?",
+   "Her ay mı, yoksa üç ayda bir mi bu hesabı yapıp göndermeliyim?",
+   "Benim gibi küçük bir dükkan sahibi olarak bu raporu hazırlamak zorunda mıyım?"
+  ],
+  "kidem": [
+   "Bir çalışanı işten çıkarırsam, ona ne kadar ödeme yapmam gerekiyor? Ne kadar süredir çalışmışsa o kadar mı artıyor?",
+   "Eğer birini işten çıkarırsam, ne kadar önceden haber vermem lazım? Bu süre neye göre değişiyor?",
+   "Yeni bir işe alacağım biri varsa, bu ödeme kuralları hemen mi başlar, yoksa bir yıl beklemesi mi gerekiyor?",
+   "Çalışanım bir yıldır bende çalışıyor, onu çıkarırsam ne kadar tazminat ödemeliyim? Bir üst sınır var mı bu ödemede?",
+   "Küçük bir dükkanım var, sadece bir çalışanım var. Bu ödeme kuralları benim için de geçerli mi?"
+  ],
+  "kkd": [
+   "Fabrikada tehlikeli bir şey çıkıyorsa, çalışanlara ne tür koruyucu eşyalar vermek zorundayım?",
+   "Makine başında çalışanlara, o tehlikeyi tamamen ortadan kaldıramadığımda ne tür koruyucu ekipman sağlamalıyım?",
+   "İş yerinde riskli bir durum varsa, çalışanların o koruyucu eşyaları kullanıp kullanmadığını nasıl kontrol etmeliyim?",
+   "Üretim yapan bir yerde, tehlikeyi tamamen yok edemediğim durumlarda, çalışanları neyle korumak zorundayım?",
+   "Çalışanlar tehlikeli bir iş yaparken, onlara uygun koruyucu malzemeyi sağlamak benim görevim mi?"
+  ],
+  "koop-1163": [
+   "Bizim gibi küçük bir ortaklık kurduğumuzda, mutlaka bir 'yönetim kurulu' gibi bir yapı kurmak zorunda mıyız?",
+   "Ortaklık yapımızı resmi olarak kaydettirmek için hangi kuruma gitmeliyiz ve ne yapmalıyız?",
+   "Bizim iş yerimiz bir kooperatifse, olmazsa olmaz bazı resmi birimler kurmak zorundayız, değil mi?",
+   "Yeni bir ortaklık kurduğumuzda, bunu devletin bir yerinde kaydettirmek şart mı?",
+   "Bizim gibi küçük bir grup iş kurduğumuzda, yasal olarak hangi temel birimlere sahip olmalıyız?"
+  ],
+  "kvk-beyan": [
+   "Bizim küçük dükkanımız da bu vergi işleriyle uğraşmak zorunda mı?",
+   "Şirket olarak kazandığımız paranın vergisini ne zaman beyan edip ödemeliyiz?",
+   "Anonim veya limited şirket olsak, bu vergi bildirimini zamanında yapmamız şart mı?",
+   "Yurt dışından gelen bir şubemiz varsa, bu vergi kuralı bize de uyuyor mu?",
+   "Şirket olarak kazancımızı ne zaman resmi olarak devlete bildirmemiz gerekiyor?"
+  ],
+  "kvkk-12": [
+   "Müşterilerimin telefon numaralarını ve adreslerini bilgisayarda tutuyorum. Bu bilgileri çalınmasın diye ne yapmalıyım?",
+   "Bir müşteri bana özel bir fotoğraf gönderdi. Bu fotoğrafı saklarken, başkalarının görmesini nasıl engelleyebilirim?",
+   "Çalışanlarımın müşteri bilgilerine erişimi var. Bu bilgileri yanlışlıkla veya kötü niyetle kullanmalarını nasıl önlerim?",
+   "Web sitemde kullanıcıların isim ve e-posta adreslerini topluyorum. Bu bilgileri güvende tutmak için ne tür önlemler almalıyım?",
+   "Bir tedarikçiye müşteri listesi veriyorum. Bu listeyi kullanan kişinin bilgileri koruduğundan nasıl emin olabilirim?"
+  ],
+  "kvkk-aktarim": [
+   "Benim müşterilerimin bilgilerini yurt dışındaki bir şirkete gönderebilir miyim? Nasıl yapmalıyım?",
+   "Bir yabancı servisi kullanırken, onların benim müşteri verilerimi alması sorun olur mu? Ne yapmam gerekiyor?",
+   "Eğer yurt dışındaki bir muhasebeciye müşteri listemi gönderirsem, bu yasal mı? Bir şartı var mı?",
+   "Yurt dışındaki bir pazarlama ajansına müşteri bilgilerini vereceğim. Bu veri transferi için özel bir izin veya yol mu izlemeliyim?",
+   "Müşterilerimin bilgilerini yurt dışındaki bir bulut depolama sistemine yüklemek istiyorum. Bu işlemi yaparken dikkat etmem gereken özel bir kural var mı?"
+  ],
+  "kvkk-aydinlatma": [
+   "Müşterimin telefon numarasını alıp ona SMS atacağım, bu bilgiyi ona nasıl açıklayacağım?",
+   "Web sitemde kullanıcıların e-posta adreslerini topluyorum, bu bilgiyi neden topladığımı ve ne yapacağımı açıkça söylemek zorunda mıyım?",
+   "Bir müşterinin adresini kullanarak ona bir kampanya göndereceğim, bu bilgiyi kullanmadan önce ona ne gibi bilgiler vermem gerekiyor?",
+   "İnsanların bana bıraktığı yorumları kaydediyorum, bu yorumları ne amaçla kullandığımı onlara nasıl anlatmalıyım?",
+   "Bir form doldururken isim ve soyisim istiyorsunuz, bu bilgiyi alıp ne yapacağınızı önceden söylemek zorunlu mu?"
+  ],
+  "kvkk-basvuru": [
+   "Benim hakkımda bir veri işleniyorsa, bu durumu ne kadar sürede öğrenirim?",
+   "Birine 'ilgili kişi' olarak başvurduğumda, cevabı ne zaman alabilirim?",
+   "Eğer istediğim şey reddedilirse, neden reddedildiğini bana açıkça söylemek zorunda mısınız?",
+   "Birisi benim bilgilerimi kullanıyorsa, bu talebimi ne kadar sürede yanıtlamanız gerekir?",
+   "Verilerimle ilgili bir talepte bulunursam, bu süreci ne kadar beklemeliyim?"
+  ],
+  "kvkk-envanter": [
+   "Müşterilerimin telefon numaralarını alıp pazarlama için kullanıyorum. Bu bilgileri nerede tutmam gerekiyor?",
+   "Web sitemden gelen e-posta adreslerini bir yere kaydediyorum. Bu bilgileri ne kadar süreyle saklamalıyım?",
+   "Bir tedarikçiye müşterilerimin adreslerini gönderiyorum. Bu bilgiyi onlara nasıl ve ne amaçla veriyorum, bunu bir yere not etmeli miyim?",
+   "Yurt dışındaki bir yazılımdan müşteri bilgilerini çekiyorum. Bu bilgiyi dışarıya gönderirken dikkat etmem gereken özel bir şey var mı?",
+   "Hangi tür bilgileri (isim, yaş, adres vb.) topluyorum ve bu bilgileri neden topluyorum? Bunu bir liste halinde tutmam şart mı?"
+  ],
+  "kvkk-ihlal": [
+   "Şirketimizde bir veri sızıntısı oldu, bu durumu ne kadar sürede ilgili kişilere söylemeliyiz?",
+   "Müşterilerimizin bilgilerine birisi eriştiyse, bu durumu hemen mi yoksa biraz sonra mı bildirmeliyiz?",
+   "Bir hata yüzünden müşteri bilgilerini yanlışlıkla dışarı sızdı, bu durumu hangi kuruma bildirmemiz gerekiyor ve ne kadar süremiz var?",
+   "Bizim işimizde müşteri isimleri ve telefonları geçiyor, böyle bir veri kaçışı olursa ne yapmalıyız?",
+   "Bir veri kaçağı olduğunda, hem resmi mercilere hem de etkilenen kişilere ne zaman haber vermeliyiz?"
+  ],
+  "kvkk-isleyen": [
+   "Benim müşterilerimin bilgilerini bir yazılımcıya veriyorum, bu yazılımcı benim dediğim gibi mi yapacak, yoksa kendi istediği gibi mi?",
+   "Bir muhasebeciye fatura bilgilerini gönderiyorum, bu muhasebeci benim kurallarıma uyarak mı çalışacak, yoksa kendi yöntemlerini mi kullanacak?",
+   "Bir reklam ajansına müşteri listemi veriyorum, bu ajans benim verdiğim talimatlara tam olarak uyacak mı, yoksa kendi kafasına göre mi hareket edecek?",
+   "Bir dışarıdan hizmet alıyorum (örneğin bir CRM sistemi), bu hizmet sağlayıcı benim kişisel bilgileri koruma kurallarıma uymak zorunda mı?",
+   "Bir tedarikçiye müşteri iletişim bilgilerini veriyorum, bu tedarikçi bu bilgileri sadece benim istediğim amaç için mi kullanacak, yoksa başka işler için de mi kullanabilir?"
+  ],
+  "kvkk-ozel": [
+   "Bir müşterimin sağlık bilgisiyle ilgili bir şey yapmam gerekiyor, bunu yaparken neye dikkat etmeliyim?",
+   "Çalışanımın parmak izi gibi özel bir bilgisi var, bunu sisteme alabilir miyim, yoksa özel bir izin mi almalıyım?",
+   "Bir müşterimin geçmişte bir suç kaydı var, bu bilgiyi işlerken ne gibi kurallara uymam lazım?",
+   "Bir üye grubunun (örneğin bir sendika) üyeliğiyle ilgili bir veri tutuyorsam, bunu nasıl güvenli bir şekilde saklamalıyım?",
+   "Biyometrik veri (yüz tanıma gibi) kullanmak istiyorum, bu tür hassas bilgileri işlerken ekstra ne yapmam gerekiyor?"
+  ],
+  "kvkk-riza": [
+   "Müşterimin telefon numarasını alıp ona indirim mesajı gönderebilir miyim? Sadece 'evet' demesi yeterli mi?",
+   "Web sitemde ziyaretçilerin hangi sayfaları gezdiğini takip ediyorum. Bunu yaparken onlara önceden tam olarak ne yapacağımı anlatmam gerekiyor mu?",
+   "Bir yarışma düzenliyorum ve katılımcıların isim ve e-posta adreslerini alıyorum. Bu bilgileri başka bir amaçla kullanmak istersem, tekrar izin istemem gerekir mi?",
+   "Yeni bir yazılım kullanıyorum ve kullanıcıların verilerini topluyor. Bu verileri toplarken, 'bunu yapabiliriz' demek yerine, tam olarak ne için kullanacağımı açıkça belirtmeli miyim?",
+   "Bir müşteri bana 'Evet, kullanabilirsiniz' dedi ama bu, sadece o anki alışverişi için. Bu bilgiyi gelecekteki pazarlama e-postalarında kullanabilir miyim?"
+  ],
+  "kvkk-silme": [
+   "Bir müşterinin bana verdiği telefon numarasını, o müşteriyle işim bittiğinde ne yapmalıyım? Saklamaya devam mı etmeliyim?",
+   "Eskiden bir müşterimle yaptığım bir anlaşma bitti. O müşterinin bilgilerini bilgisayarımda ne kadar süre tutabilirim, sonra ne yapmalıyım?",
+   "Bir müşteri bana özel bir talepte bulundu ama ben o bilgiyi artık kullanmıyorum. O bilgiyi ne yapmalıyım, silmeli miyim yoksa başka bir şekilde mi saklamalıyım?",
+   "Bir müşteriyle ilgili bir dosya artık gereksizleşti. O dosyadaki kişisel bilgileri tamamen yok etmek zorunda mıyım, yoksa sadece isimlerini gizleyebilir miyim?",
+   "Bir müşteri bana özel bir bilgi verdi, ama ben o bilgiyi artık hiçbir işim için kullanmıyorum. Bu bilgiyi ne yapmalıyım, tamamen mi silmeliyim?"
+  ],
+  "masak-kyk": [
+   "Bir müşterimle uzun süredir çalışıyorum, ama kim olduğunu tam olarak bilmiyorum. Ne yapmalıyım?",
+   "Büyük bir para transferi yapacak bir müşteri geldi, kimliği hakkında ne kadar bilgi almalıyım?",
+   "Yeni bir iş ortağımla anlaşacağım, bu kişinin arkasında kim var, bunu nasıl öğrenebilirim?",
+   "Sürekli aynı müşterimle çalışıyorum, ama bu işin arkasındaki asıl kişi kim? Bunu kontrol etmeli miyim?",
+   "Bana çok büyük bir ödeme yapacak biri geldi, sadece kağıt üzerindeki ismi yeterli mi, yoksa daha fazlasını mı bilmeliyim?"
+  ],
+  "masak-supheli": [
+   "Bir müşterimden gelen para, sanki bir şeyleri gizlemek için kullanılıyormuş gibi duruyor. Bu durumda ne yapmalıyım?",
+   "Bir ödeme yaparken, bu paranın nereden geldiği veya nereye gideceği hakkında garip bir hisim oluyor. Bu durumu kiminle konuşmalıyım?",
+   "Bir müşteri çok büyük bir para transferi istiyor ama bu paranın kaynağı hakkında net bir bilgi vermiyor. Bu durumda işleme devam etmeli miyim?",
+   "Bir işlemde, sanki yasa dışı bir şeyin parasıymış gibi bir şüphe oluştu. Bu durumu gizli tutmalı mıyım yoksa birine söylemeli miyim?",
+   "Bir müşterim sürekli olarak farklı yerlere küçük küçük paralar gönderiyor. Bu durum beni endişelendiriyor, bu ne anlama geliyor?"
+  ],
+  "masak-uyum": [
+   "Benim gibi küçük bir dükkan sahibi olarak, bu kurallara uymak zorunda mıyım?",
+   "Bu işi yaparken, kimin bu kurallara uyup uymadığını kontrol edecek bir kişi belirlemem gerekiyor mu?",
+   "Bu işi yaparken, 'risk politikası' dediğiniz şey tam olarak ne demek? Bir kağıt mı hazırlayacağım?",
+   "Çalışanlarıma bu kurallar hakkında bir eğitim vermek zorunda mıyım? Nasıl bir eğitim olmalı?",
+   "Bu kurallara uymak için özel bir 'sorumlu kişi' atamak zorunluluğu var mı?"
+  ],
+  "muhtasar": [
+   "Bir tane bile çalışanı olan küçük bir dükkanım var, maaş ödediğim o paraları devlet ne zaman ve nasıl görecek?",
+   "Çalışanlarıma ödediğim maaşlardan kestiğim vergileri ve sigorta paylarını, o işi yapan kuruma ne zaman bildirmem gerekiyor?",
+   "Yeni bir eleman işe aldım, onun maaşından kestiğim o kesintileri (vergi/sigorta) hangi kağıtla/sistemle beyan etmeliyim?",
+   "Eğer bir çalışana maaş veriyorsam, o maaşla ilgili tüm o kesintileri tek bir yerde mi göstermeliyim?",
+   "Çalışanlarım için ödediğim maaşlar ve onların sigorta durumları hakkında resmi bir bildirim yapmam gerekiyor mu?"
+  ],
+  "rk-4": [
+   "Komşumla fiyat konusunda gizli anlaşma yapsak, bu sorun olur mu?",
+   "Bizim sektördeki birkaç firma, birbirine 'birlikte hareket edelim' diye bir toplantı yapsa, bu yasal mı?",
+   "Büyük bir tedarikçiyle 'bizim fiyatlar hep aynı olsun' diye anlaşsak, bu bizi başımıza bir şey getirir mi?",
+   "Bizim gibi küçük işletmeler, rakiplerimizin ne yapacağını önceden konuşup aynı anda aynı şeyi yapsak, bu yasak mı?",
+   "Piyasadaki birkaç oyuncu, birbirlerinin işlerini zorlaştırmak için gizlice bir anlaşma yapsa, bu durum neye girer?"
+  ],
+  "rk-6": [
+   "Benim mahalledeki küçük fırınım var, ama o bölgedeki tek fırınım. Bu durum beni bir sorun haline getirir mi?",
+   "Büyük marketler her zaman sorunlu mu? Benim gibi küçük bir dükkanın da 'çok güçlü' sayılması mümkün mü?",
+   "Bir şeyi çok iyi yapıp, rakiplerimin hiçbiri olmaması, beni yasal olarak bir tehlikeye atar mı?",
+   "Benim işim çok niş bir alanda, yani sadece belirli bir kitleye hitap ediyor. Bu durum, beni 'çok baskın' biri yapar mı?",
+   "Piyasada çok büyük olmasam bile, kendi küçük alanımda çok baskınsam, bu bir kural ihlali sayılır mı?"
+  ],
+  "rk-birlesme": [
+   "Bizim iki küçük firmamız birleşse, bunu önceden birine söylememiz gerekir mi?",
+   "Büyük bir rakibimizi satın alırsak, bu işi yapmadan önce bir kuruma haber vermemiz şart mı?",
+   "İş hacmimiz çok büyürse ve başka bir şirketle birleşirsek, bu durumu kimden onaylatmalıyız?",
+   "Bizim yaptığımız birleşme veya devralma, belli bir büyüklükten fazlaysa, bunu resmi olarak bildirmemiz gerekiyor mu?",
+   "İki şirket birleştiğinde, bu durumun yasal olarak geçerli olması için bir izin almamız şart mı?"
+  ],
+  "saglik-gozetim": [
+   "Yeni işe alacağım birine işe başlamadan önce sağlık kontrolü yaptırmak zorunda mıyım?",
+   "Mevcut çalışanlarımın düzenli olarak sağlık kontrolünden geçmesi gerekiyor mu?",
+   "Küçük bir ekibim var, bu sağlık kontrolleri benim için de geçerli mi?",
+   "İşe yeni başlayan birinin sağlık durumunu kontrol ettirmek zorunlu mu?",
+   "Çalışanlarımın belirli aralıklarla sağlık kontrolü yaptırması gerekiyor mu?"
+  ],
+  "seddk": [
+   "Ben küçük bir sigorta acentesiyim, bu işi yapabilmek için özel bir izin almam gerekiyor mu?",
+   "İnsanlara emeklilik planları satıyorum, bu işi yaparken devletten bir onay almam şart mı?",
+   "Benim yaptığım sigorta işleri için özel bir ruhsat gerekiyor mu, yoksa sadece vergi ödemek yeterli mi?",
+   "Küçük bir ofisim var ve sigorta satıyorum; bu işi yasal olarak yapabilmek için hangi kuruma başvurmalıyım?",
+   "Bireysel emeklilik ürünleri satıyorum, bu faaliyet için özel bir izin almam gerekiyor mu, yoksa sadece ticari kayıt yeterli mi?"
+  ],
+  "sg-denetim-bilgi": [
+   "Bana bir denetimci geldiğinde, ne kadar sürede cevap vermem gerekiyor?",
+   "Bana bir şey sorduklarında, tam olarak ne kadar detayı vermem lazım?",
+   "Eğer denetimden sonra bir eksiklik bulurlarsa, bunu ne zaman düzeltmeliyim?",
+   "Benim işim (örneğin, ödeme sistemi) için böyle bir kontrol yapılması gerekiyor mu?",
+   "Bana bir rapor istediklerinde, bu isteğe nasıl ve ne zaman karşılık vermeliyim?"
+  ],
+  "sg-kritik-altyapi": [
+   "Benim küçük e-ticaret sitem var, bu tür bir zorunluluk beni de kapsıyor mu?",
+   "Bizim işimiz bankacılıkla ilgili değil, ama müşteri ödeme alıyoruz; bu durumda ne yapmamız gerekiyor?",
+   "Bizim sektörümüz elektrik dağıtımıyla ilgili değil, ama kritik bir hizmet sunuyoruz; bu güvenlik kuralları bize de zorunlu mu?",
+   "Bir sigorta acentesi olarak çalışıyoruz, bu dijital güvenlik kuralları bizim için ne anlama geliyor?",
+   "Bizim işimiz elektronik haberleşme ile ilgili değil, ama veri işliyoruz; bu tür bir zorunluluk bizi de etkiler mi?"
+  ],
+  "sg-olay-bildirim": [
+   "Şirketimiz bir hacklenme yaşarsa, bunu hemen kime söylemeliyiz?",
+   "Bir sistemimiz çökerse veya veri çalınırsa, bunu ne kadar sürede bildirmek zorundayız?",
+   "Bizim gibi küçük bir işletme de bu bildirim yapma zorunluluğu altında mı kalıyoruz?",
+   "Bir güvenlik sorunu olduğunda, bunu nasıl bir şekilde (e-posta mı, telefonla mı) bildirmemiz gerekiyor?",
+   "Bir olay olduğunda, bu durumu ne kadar süreyle kaydetmek zorunda kalacağız?"
+  ],
+  "sg-tedarik-guvenlik": [
+   "Benim işim bankacılıkla ilgili bir şey yapıyor, kullandığım yazılımlar güvenli mi diye bir kontrol yapmam gerekiyor mu?",
+   "Bir elektrik şirketi gibi çalışan küçük bir işletme olarak, dışarıdan aldığım güvenlik programlarını kullanmadan önce bir onay almam şart mı?",
+   "Ödeme sistemiyle uğraşan bir yerim var; kullandığım güvenlik araçları için özel bir izin veya onay gerekiyor mu?",
+   "Sigorta işi yapıyorum, tedarik ettiğim güvenlik hizmetlerinin belirli standartlara uygun olduğundan emin olmak için ne yapmalıyım?",
+   "Elektronik iletişimle ilgili bir iş yapıyorum; aldığım güvenlik çözümlerinin 'tamam' damgası alması gerekiyor mu?"
+  ],
+  "sgk-prim": [
+   "Bir çalışanım var, maaşını öderken devletin o kesintilerini ne zaman ve nasıl yatırmalıyım?",
+   "Yeni bir işe alım yaptım, o kişinin sigorta ödemelerini ne zaman yapmaya başlamalıyım?",
+   "Ay sonunda bordroyu hazırlıyorum, o devlet kesintilerini doğru hesaplayıp zamanında yatırmam gerekiyor mu?",
+   "Küçük bir dükkanım var ve bir personel çalışıyor; bu sigorta ödemeleriyle ilgili bir takvim var mı?",
+   "Çalışanım için ödemeleri yaparken, o devlet payını ne zaman sisteme girmem gerekiyor?"
+  ],
+  "spk-araci": [
+   "Ben küçük bir yatırım danışmanlığı yapıyorum, ama resmi bir şirket değilim. Bu işi yapabilmek için bir izin almam gerekiyor mu?",
+   "Bir arkadaşıma hisse senedi alıp satma konusunda tavsiye veriyorum. Bu tavsiyeyi vermem yasal mı, yoksa bir ruhsat mı almalıyım?",
+   "Benim küçük bir ofisim var ve insanlara borsa hakkında bilgi veriyorum. Bu işi yaparken devletten özel bir onay almam şart mı?",
+   "Birkaç müşterime yatırım yapmaları için önerilerde bulunuyorum. Bu 'tavsiye verme' işi için özel bir izin gerekiyor mu?",
+   "Benim işim, insanların paralarını yönetmesine yardımcı olmak. Bu hizmeti sunabilmek için özel bir 'lisans' almam şart mı?"
+  ],
+  "spk-finansal": [
+   "Benim küçük dükkanım var, bu tür büyük şirketlerin muhasebe kayıtlarını nasıl tutması gerekiyor?",
+   "Şirketim borsada işlem görse, mali tablolarını hazırlarken hangi kurallara uymak zorunda?",
+   "Büyük firmalar, paralarını nasıl gösteriyorlar? Bu gösterimler standart bir şeye mi benziyor?",
+   "Eğer şirketim halka açıksa, mali durumunu kontrol ettiren dışarıdan bir denetçi şart mı?",
+   "Şirketimin finansal raporları, herkesin anlayabileceği ve kabul ettiği bir formata uygun mu olmalı?"
+  ],
+  "spk-genel-kurul": [
+   "Şirketimiz halka açık olduğu için, yönetim kurulu toplantısı yapmadan önce hissedarlara nasıl haber vermemiz gerekiyor?",
+   "Büyük bir toplantı yaparken, bazı hissedarların yerine başkalarının oy kullanabilmesi için ne gibi kurallar var?",
+   "Şirketimizin hissedarları uzakta yaşıyor, toplantıya katılamayacaklar. Onların oyunu dijital ortamda nasıl kullanabiliriz?",
+   "Bizim gibi borsada işlem gören bir şirket için, hissedarlara toplantı davetlerini gönderme şeklimiz özel bir prosedüre mi tabi?",
+   "Halka açık bir şirket olarak, hissedarların toplantıya katılımını kolaylaştırmak için hangi özel yöntemleri kullanmak zorundayız?"
+  ],
+  "spk-kap": [
+   "Şirketimiz halka açık olduğu için, bazı özel durumları (örneğin büyük bir anlaşma veya önemli bir sorun) herkese açık bir yerde, zamanında bildirmek zorunda mıyız?",
+   "Bizim gibi borsada işlem gören bir firma, önemli bir gelişme olduğunda bunu nerede ve ne zaman duyurmalı?",
+   "Eğer şirketimizle ilgili özel bir durum çıkarsa, bunu sadece yönetim kuruluna mı söyleyeceğiz, yoksa herkesin görebileceği bir yere de mi koymalıyız?",
+   "Borsada işlem gören bir firma olarak, 'özel durum' dediğimiz şeyleri ne kadar gecikmeyle duyurmak zorundayız?",
+   "Şirketimiz halka açık olduğu için, önemli bir karar aldığımızda bunu halka açık bir platformda yayınlama zorunluluğumuz var mı?"
+  ],
+  "spk-ky": [
+   "Şirketimiz halka açık olduğu için, yönetimde bazı özel kurallara uymak zorunda mıyız?",
+   "Borsada hissesi olan bir şirket olarak, yönetim şeklimiz konusunda ekstra dikkat etmemiz gereken bir şey var mı?",
+   "Bizim gibi halka açık bir firma için, yönetimsel süreçlerimizde takip etmemiz gereken özel bir 'iyi yönetim' standardı var mı?",
+   "Şirketimiz borsada işlem gördüğü için, yönetim kurulu kararlarımızda standartların ötesinde bir şeffaflık göstermek zorunda mıyız?",
+   "Halka açık bir şirket olarak, yönetim yapımızda 'kurumsal yönetim' denen o özel kurallara tabi miyiz?"
+  ],
+  "sube-tescil": [
+   "Benim yurt dışındaki şirketim, Türkiye'de bir ofis açmak istiyor. Bu ofisi resmi olarak nasıl kaydettireceğiz?",
+   "Yabancı bir firma Türkiye'de çalışmaya başladığında, kimin bu işi yürüteceğini belirlememiz gerekiyor, değil mi? Bu kişi nasıl atanır?",
+   "Dışarıdan gelen bir şirket, Türkiye'de bir şube açtığında, bunu hangi resmi kayıtlara bildirmek zorunda?",
+   "Yurt dışından gelen bir şirket, Türkiye'de faaliyet göstermeye başladığında, 'resmi temsilci' dediğimiz kişi kim olmalı ve bu kimlik nasıl belirlenir?",
+   "Yabancı bir şirket, Türkiye'de bir şube kurduğunda, bu durumu devletin ilgili kurumuna nasıl bildirip onaylatacağız?"
+  ],
+  "telsiz-uygunluk": [
+   "Benim sattığım telsizler, piyasaya sürülmeden önce bir kontrolden geçiyor mu?",
+   "Bu telsizleri şarj ederken, hep aynı tip kablo (mesela USB-C) kullanmak zorunda mıyım?",
+   "Küçük bir atölye sahibiyim, ürettiğim telsizler bu yeni kurallara uyuyor mu?",
+   "Online mağazamda sattığım telsizler için bu şarj zorunluluğu geçerli mi?",
+   "Elektronik cihaz üretiyorum; bu telsizlerimin şarj girişinin belirli bir standarda uyması gerekiyor mu?"
+  ],
+  "ticari-elektronik": [
+   "Bir müşterime SMS ile indirim kodu gönderebilir miyim? Daha önce bana böyle bir şey göndermesini istemiş miydi?",
+   "Web sitemden birine e-posta göndererek yeni ürünlerimi tanıtmak istiyorum. Bunu yapmadan önce ne yapmalıyım?",
+   "Bir müşterimle alışveriş yaptım. Ona sonra başka kampanyalarımı bildirmek için telefon numarası alabilir miyim? Nasıl izin almalıyım?",
+   "Sosyal medyada takipçilerime sürekli yeni ürünlerimi hatırlatmak için mesaj atabilir miyim? Bu bir sorun yaratır mı?",
+   "Bir müşterinin telefon numarasını alıyorum. Bu numarayı sadece siparişle ilgili konuşmak için mi kullanmalıyım, yoksa reklam için de kullanabilir miyim?"
+  ],
+  "titck": [
+   "Benim sattığım o yeni tansiyon ölçer cihazını satmaya başlamadan önce bir yere kaydettirmem gerekiyor mu?",
+   "Kozmetik ürünlerimi mağazaya koymadan önce bir onay almam şart mı?",
+   "Sağlık malzemesi satıyorum, bu ürünleri piyasaya sürmeden önce ne yapmalıyım?",
+   "Bu cihazı/ürünü satmaya başlamadan önce bir sisteme bildirim yapmam gerekiyor mu?",
+   "Sağlık sektöründe çalışıyorum, yeni bir ürün getireceğim; önce bir kaydı yaptırmalı mıyım?"
+  ],
+  "tkhk-ayip": [
+   "Aldığım telefon bozuldu, satıcı bunu nasıl karşılayacak?",
+   "Bir hizmet aldım ama beklediğim gibi çıkmadı, şimdi ne yapabilirim?",
+   "Satın aldığım kıyafetin dikişi hatalı, bu durumda ne talep edebilirim?",
+   "Bir şeyi aldım, kullanmaya başlayınca bir sorunu çıktı, bu durumda bana hangi seçenekler sunulacak?",
+   "Bir esnaftan aldığım ürün kusurlu çıktı, bu durumu düzeltmek için ne yapmam gerekiyor?"
+  ],
+  "tkhk-cayma": [
+   "İnternetten bir şey aldım, beğenmedim. Ne kadar sürem var iade etmek için?",
+   "Bir web sitesinden sipariş verdim, ama fikrimi değiştirdim. Bu alışverişi iptal edebilir miyim?",
+   "Uzaktan bir satış yaptım, ürünü kullanmadan geri göndermek istiyorum. Ne kadar süre içinde bunu yapabilirim?",
+   "Online bir mağazadan bir şey aldım, bana uymadı. Hiçbir sebep söylemeden geri gönderme hakkım var mı?",
+   "Telefonla veya internetten bir anlaşma yaptım. Bu anlaşmadan vazgeçmek için ne kadar zamanım var?"
+  ],
+  "tkhk-garanti": [
+   "Ben bir elektronik eşya sattım, müşteriye bu konuda bir güvence kağıdı vermem gerekiyor mu?",
+   "Satılan bir ürün bozulursa, müşterim bana 'tamir et' dediğinde ben ne yapmalıyım?",
+   "Müşterim bir parçayı değiştirmek istediğinde, ben ona o parçayı sağlamaktan sorumlu muyum?",
+   "Bir müşteri ürünü aldıktan sonra bir sorun çıkarsa, ben ona nasıl destek olmalıyım?",
+   "Satış yaptığım bu tür eşyalarda, müşteriye 'biz arkasındayız' demenin resmi bir yolu var mı?"
+  ],
+  "tkhk-onbilgi": [
+   "İnternetten bir şey alacağım, satıcı bana ne zaman ve hangi bilgileri vermeli?",
+   "Bir web sitesinden alışveriş yaparken, 'satın al' butonuna basmadan önce bilmem gereken önemli şeyler neler?",
+   "Online bir hizmete abone olacağım, bu sözleşmeyi imzalamadan önce bana ne anlatmaları gerekiyor?",
+   "Bir e-ticaret sitesinde ürün bakarken, fiyatın yanı sıra başka hangi detayları mutlaka görmeliyim?",
+   "Uzaktan satış yaparken, müşteriye ne tür bilgileri önceden açıklamak zorundayım?"
+  ],
+  "tkhk-reklam": [
+   "Bu reklamda gösterilen ürün, aslında vaat edilen gibi mi çalışıyor?",
+   "Satıcı, bana bir şey satarken beni kandırmaya mı çalışıyor?",
+   "Bu indirim gerçekten gerçek mi, yoksa sadece dikkat çekmek için mi yapılmış?",
+   "Bu ürünün faydalarını abartarak mı satıyorlar, yoksa doğru söylüyorlar mı?",
+   "Bana bu ürünü almam gerektiğini söyleyen kişi, beni zorluyor mu?"
+  ],
+  "ttk-as-sermaye": [
+   "Yeni bir şirket kuracağım, en az ne kadar para koymam gerekiyor?",
+   "Şirketimi kurarken başlangıçta çok az para koyarsam sorun olur mu?",
+   "Şirketimin sermayesi düşük kalırsa, ileride ne gibi sıkıntılar yaşarım?",
+   "Şirket kurarken taahhüt ettiğim parayı ne zaman ödemem gerekiyor, bir takvim var mı?",
+   "Şirketimin başlangıçtaki para miktarı yeterli değilse, bunu nasıl düzeltirim?"
+  ],
+  "ttk-defter": [
+   "Benim küçük dükkanım var, her gün yaptığım alım satımları bir yere not etmek zorunda mıyım?",
+   "Mal alıp satarken, bu bilgileri hangi şekilde düzenli tutmalıyım? Bir kağıt yeterli mi?",
+   "Yıl sonunda elimdeki malların (stokların) tam bir listesini çıkarmam gerekiyor mu ve bunu nasıl yapmalıyım?",
+   "İşimin başlangıcında ve sonunda, bu kayıtları resmi olarak onaylatmam gerekiyor mu?",
+   "Benim gibi küçük bir işletme sahibi olarak, bu kayıt tutma işi için özel bir kural var mı, yoksa herkes aynı şeyi mi yapıyor?"
+  ],
+  "ttk-faaliyet-raporu": [
+   "Şirketimiz geçen sene ne yaptıysa, bunu bir yere yazıp göstermek zorunda mıyız?",
+   "Bizim gibi küçük bir işletme de bu 'yıllık özet' çıkarma zorunluluğu var mı?",
+   "Şirketimizin geçen seneki işleyişini resmi bir belgeyle anlatmamız gerekiyor mu?",
+   "Anonim veya Limited şirket olmamız, bu tür bir rapor hazırlama yükümlülüğünü getiriyor mu?",
+   "Bu raporu hazırlarken hangi kurallara uymamız gerekiyor, nereden bakmalıyız?"
+  ],
+  "ttk-genel-kurul": [
+   "Şirketimizin büyük toplantısını ne zaman yapmalıyız, bir son tarihi var mı?",
+   "Bu toplantıyı yapmadan önce kimlere haber vermemiz gerekiyor ve bu haber verme şartları neler?",
+   "Toplantıda karar alabilmek için kaç tane hissedarın gelmesi gerekiyor?",
+   "Toplantıdan sonra alınan kararları nasıl resmiyete dökmeliyiz ve bunu nereye kaydettirmeliyiz?",
+   "Eğer bu kurallara uymazsak, şirketimiz ne gibi sorunlarla karşılaşır?"
+  ],
+  "ttk-ltd-sermaye": [
+   "Küçük bir şirket kuruyorum, başlangıçta ne kadar para koymam gerekiyor?",
+   "Şirketimin ana parası çok az olursa, bir sorun olur mu?",
+   "Şirketimin sermayesi düşerse, yasal olarak ne yapmam lazım?",
+   "Benim gibi küçük bir işletme için başlangıçta minimum ne kadar sermaye şart mı?",
+   "Şirketimin sahip olduğu ana para miktarı, belirlenen en düşük seviyenin altına inebilir mi?"
+  ],
+  "ttk-mersis": [
+   "Şirketimin adresi değişti, bunu nerede ve nasıl güncelleteceğim?",
+   "Şirketimin sermayesi arttı, bu bilgiyi resmi olarak nereye bildirmeliyim?",
+   "Şirketimde yeni bir ortak geldi, bu değişikliği hangi kuruma söylemeliyim?",
+   "Şirketimin yönetiminde bir değişiklik oldu (örneğin, yeni bir yönetici atandı), bunu nasıl kaydettirebilirim?",
+   "Şirketimin temel bilgileri (kim olduğu, nerede olduğu vb.) güncel mi, yoksa eski bilgilerle mi görünüyor?"
+  ],
+  "ttk-mudur": [
+   "Bizim şirkette iki tane yönetici var, ikisi de resmi olarak şirketi temsil ediyor. Bu yetkileri ne kadar geniş? Birine 'bunu yap' dediğimizde, dışarıdaki biri bunu kabul eder mi?",
+   "Şirketimizde bir yönetici karar alıyor ama bu karar, diğer yöneticinin yetki sınırlarını aşıyor. Bu durumda, dışarıdaki bir müşteri veya tedarikçi bu kararı geçerli sayar mı?",
+   "Bizim şirketimiz küçük bir limited şirket. Yönetici olarak kaydımızda görünüyoruz. Bu, bizim ne tür işler yapabileceğimizi belirler mi? Yani, hangi işleri yapma iznimiz var?",
+   "Bir yönetici, şirketin adına büyük bir anlaşma yapıyor. Bu anlaşmanın sınırları, şirket kuruluşunda belirtilen yetkiyle sınırlı mı? Eğer sınırları aşarsa, bu durum bizi nasıl etkiler?",
+   "Şirketimizde birden fazla yönetici var. Bir yönetici tek başına bir şey yapabilir mi, yoksa her zaman diğerinin de onayı mı gerekiyor? Bu durum dışarıya nasıl yansır?"
+  ],
+  "ttk-pay-defteri": [
+   "Şirketimizde ortaklık yapısı değiştiğinde, bunu nereye kaydetmeliyiz?",
+   "Yeni bir ortak geldiğinde veya biri ayrıldığında, bu bilgiyi hangi resmi belgeye yazmalıyız?",
+   "Anonim şirket olarak, kimin ne kadar hissesi var bilgisini nerede tutmalıyız?",
+   "Ortaklık payları el değiştirdiğinde, bu durumu resmi olarak nerede kaydetmek zorundayız?",
+   "Şirketimizin sahiplik yapısındaki her türlü değişikliği nereye not etmeliyiz?"
+  ],
+  "ttk-sicil": [
+   "Benim küçük dükkanım var, bu işi resmi olarak kaydettirmem gerekiyor mu?",
+   "Yeni bir şirket kurdum, bunu herkese duyurmak için ne yapmalıyım?",
+   "İşimi yapmaya başlıyorum, bu durumu devletin bir yerinde kaydettirmem şart mı?",
+   "Bir arkadaşımla ortaklık kurduk, bu ortaklığı resmi olarak nasıl duyuracağız?",
+   "Benim işletmemin varlığını resmi olarak nasıl ilan ettirebilirim?"
+  ],
+  "ttk-unvan": [
+   "Benim dükkanımın tabelasında ne yazmalı? Sadece isim mi, yoksa başka bir şey daha mı eklemeliyim?",
+   "Yeni bir iş kuruyorum, kağıtlarda ve faturalarda hangi ismi kullanmalıyım? Benim kişisel adım mı, yoksa işin adı mı?",
+   "İşimi yaparken sürekli farklı isimler kullanırsam sorun olur mu? Tek bir resmi isim belirlemem gerekiyor mu?",
+   "Müşterilerime verdiğim her faturada, işimin adını net bir şekilde göstermek zorunda mıyım?",
+   "Benim küçük esnaf dükkanım için özel bir kural var mı? Herkes gibi mi, yoksa farklı bir şey mi yapmalıyım?"
+  ],
+  "ttk-website": [
+   "Benim gibi küçük bir işletme sahibinin mutlaka bir web sitesi olması gerekiyor mu?",
+   "Şirketim denetimden geçiyorsa, internette bir yerimiz olması şart mı?",
+   "Borsada hissesi olan bir şirket olmasam bile, bu site zorunluluğu beni de kapsıyor mu?",
+   "Eğer şirketim denetimden geçiyorsa, bu site ne tür bilgileri içermeli?",
+   "Küçük bir işletme olarak, bu siteyi kurmak ve yönetmek ne kadar zor olacak?"
+  ],
+  "tutun-akredite-olcum": [
+   "Bizim fabrikadan çıkan dumanın ne kadar kirli olduğunu ölçtürecek bir yer var mı? Kimin yaptığına dikkat etmemiz gerekiyor mu?",
+   "Bu duman ölçümlerini yaptırırken, sadece bir yerin raporuna güvenebilir miyiz? Başka bir kontrol mekanizması var mı?",
+   "Bu ölçüm ve analizler için ödeyeceğimiz tüm masrafları (laboratuvar, test vb.) biz mi karşılayacağız?",
+   "Bizim ürettiğimiz ürünün dumanı hakkında bir rapor alacağız; bu raporun güvenilir olduğundan nasıl emin olacağız?",
+   "Bu testleri yaptıracak laboratuvarın 'resmi' bir onayı var mı? Rastgele bir yer gönderebilir miyiz?"
+  ],
+  "tutun-asgari-kapasite": [
+   "Küçük bir dükkanım var, sigara üretmek istiyorum ama elimdeki makine çok küçük. Bu kurala göre ne kadar üretmem gerekiyor ki sorun yaşamayayım?",
+   "Bizim küçük atölyemiz var, tütün ürünleri yapıyoruz. Bu kurala göre tesisimizde hangi tür makineler olmalı? Eski makineler de olur mu?",
+   "Eğer sadece birkaç vardiya çalışırsak, bu kuraldaki o büyük üretim şartını nasıl karşılayabiliriz?",
+   "Bizim tesisimiz yeni değil, biraz eski ama işimizi görüyor. Bu kural, tesisin tamamen sıfır olması mı demek?",
+   "Bizim ürettiğimiz ürün sigara değil, farklı bir tütün mamulü. Bu durumda, ne kadar az üretsek bile, tesisimizde belirli bir teknoloji şartı var mı?"
+  ],
+  "tutun-bandrol": [
+   "Benim ürettiğim sigaralara bastığım tarih ile, o sigaralara verdiğim izin tarihi aynı olmak zorunda mı?",
+   "Bir ürünü piyasaya sürmek için izin aldığım tarih ile, o ürünün üzerinde yazan üretim tarihi birbiriyle çelişirse ne olur?",
+   "Üretim bandrolünü ne zaman aktive edersem, o tarihte üretilmiş ürünler sorun çıkarır mı?",
+   "Eğer bir parti ürünü daha sonra piyasaya süreceksem, üretim tarihi ile izin tarihi arasında bir fark olabilir mi?",
+   "Üretim tarihi ile o ürünün resmi olarak satılmaya başlama tarihi aynı olmalı mı?"
+  ],
+  "tutun-birlesik-uyari": [
+   "Biz sigara üretiyoruz. Ürünlerimizin üzerinde sağlıkla ilgili uyarılar nasıl yer almalı? Hepsi aynı mı olmalı?",
+   "Yeni bir ürün çeşidi çıkardığımızda, o yeni üründe de sağlık uyarısı olması şart mı? Ve bu uyarılar ne sıklıkla gelmeli?",
+   "Birkaç farklı sigara türümüz var. Bu uyarıları hepsine eşit şekilde dağıtmak zorunda mıyız? Mesela, birine daha çok, diğerine daha az mı koyabiliriz?",
+   "Bu uyarıları ne zaman ve hangi ürünlere koyacağımızı önceden planlamamız gerekiyor mu? Yoksa anlık karar verebilir miyiz?",
+   "Eğer bir yıl içinde çok fazla uyarıyı bir ürün grubuna yığarsak, diğer ürünlerimizde eksik kalır mı? Bu bir sorun teşkil eder mi?"
+  ],
+  "tutun-denetim-erisim": [
+   "Ben tütün ürünleri yapıyorum. Devlet görevlileri gelip benim fabrikamı kontrol edebilir mi?",
+   "Eğer bir denetim olursa, benim ürünlerimi alıp test edebilirler mi?",
+   "Kontrol edenler, benim kayıt defterlerime ve kullandığım makinelere bakabilir mi?",
+   "Bir denetim sırasında, benim üretim alanıma kimler girebilir?",
+   "Ürünlerimin güvenli olup olmadığını kontrol etmek için örnek alabilirler mi?"
+  ],
+  "tutun-duz-paket": [
+   "Benim sigaramın kutusu hep farklı görünüyor, bu neden oluyor? Hep aynı mı olması gerekiyor?",
+   "Yurt dışından gelen bir paket sigara, bizimkilerden farklı bir tasarıma sahip olabilir mi?",
+   "Marka adını yazarken fontu veya rengi biraz değiştirebilir miyim, yoksa hep aynı mı olmalı?",
+   "Paketin üzerindeki resimler veya ek yazılar, kutunun genel görünümünü bozacak kadar farklı olabilir mi?",
+   "Üretim sürecinde bir hata olursa, kutunun tasarımı değişebilir mi, yoksa her zaman aynı standartta mı kalmalı?"
+  ],
+  "tutun-emisyon-limit": [
+   "Yeni ürettiğim sigaralarda çıkan dumanın zararlı maddeleri çok mu yüksek? Satabilir miyim?",
+   "Sigara yapımında kullandığım malzemelerdeki kimyasal miktarlar, yasal sınırları aşıyor mu? Yoksa ürünümü geri çekmek zorunda mıyım?",
+   "Üretim bandımda çıkan dumanın içindeki zehirli maddeler için bir üst limit var mı? Bu limiti geçersen ne olur?",
+   "Piyasaya süreceğim yeni sigara türündeki nikotin ve karbon monoksit seviyeleri güvenli mi? Kontrol ettirmem gereken bir şey var mı?",
+   "Sigara fabrikası olarak, ürettiğimiz ürünlerin içindeki tehlikeli madde oranları için bir 'maksimum sınır' var mı? Bu sınırı aşarsam satış yapabilir miyim?"
+  ],
+  "tutun-esigara-ithalat": [
+   "Benim küçük dükkanımda satmak için yurt dışından aldığım bu yeni elektronik sigara benzeri ürünler ne olacak?",
+   "Bir arkadaşım bana yurt dışından bu tür cihazlar getirdi, ben bunları satabilir miyim?",
+   "Bizim küçük işletmemiz, bu tür tütünle ilgili yeni çıkan cihazları dışarıdan alıp satmaya çalışırsa ne olur?",
+   "Bu elektronik sigara tarzı ürünleri yurt dışından getirme yasağı var mı, yoksa sadece büyük firmalara mı uygulanıyor?",
+   "Bizim işimiz tütünle ilgili olduğu için, bu yeni çıkan elektronik cihazları ithal etme konusunda bir kısıtlama var mı?"
+  ],
+  "tutun-filtre-kagit-iade": [
+   "Ben sigara yapıyorum. Kullandığım kağıtları veya filtreleri, satıcısına geri verebilir miyim?",
+   "Üretim için aldığım kağıtları veya filtreleri, başka bir yere satabilir miyim (ithalat/ihracat dışında)?",
+   "Eğer bir parti kağıt veya filtre alırsam, kullanmadıklarımı satıcıya geri gönderme hakkım var mı?",
+   "Üretim için aldığım bu malzemeleri, başka bir yere satmak istiyorum, bu serbest mi?",
+   "Sigara yapımında kullandığım bu malzemeleri, bir daha satıcıya iade edebilir miyim?"
+  ],
+  "tutun-girdi-bildirim": [
+   "Ben sigara üretiyorum. Kullandığım her bir malzemeyi (filtre, kağıt vb.) bir yere mi yazıp göstermem gerekiyor?",
+   "Her sene sonunda, kullandığım tüm bu malzemelerle ilgili bir rapor hazırlayıp hangi kuruma vermem lazım?",
+   "Yeni bir malzeme kullanmaya başladığımda, neden onu kullandığımı açıklayan bir kağıt hazırlamam şart mı?",
+   "Bu malzeme listesini ve raporu ne zamana kadar teslim etmeliyim? Ocak ayından önce mi, sonra mı?",
+   "Eğer üretimimde farklı türde malzemeler kullanıyorsam, hepsini tek bir yerde mi toplayıp sunmalıyım?"
+  ],
+  "tutun-ithalat-uygunluk": [
+   "Benim bir tütün ürünleri üretim iznim var. Dışarıya satmak için tütün alacaksam, önce ne yapmam gerekiyor?",
+   "Biraz tütün alıp sonra başka bir işe yaramazsa, o tütünü tekrar dışarı gönderebilir miyim? Bunun için özel bir izin lazım mı?",
+   "Eğer aldığım tütünler biraz ezilmiş veya dağılmışsa, bunları da yurt dışına gönderebilir miyim? Bunun için de izin almam gerekiyor mu?",
+   "Bizim üretim iznimiz var, ama aldığımız tütünleri sadece yurt dışına satmak için kullanacağız. Bu tütünleri başka bir amaçla kullanırsak sorun olur mu?",
+   "Tütün alıp yurt dışına gönderme işi yapıyorsak, bu süreci başlatmadan önce hangi resmi evrakı almalıyız?"
+  ],
+  "tutun-kodlama": [
+   "Sigara paketlerinin altına, ne zaman ve nerede yapıldığını gösteren bir işaret koymak zorunda mıyım? Bu işaretin özel bir mührü olması gerekiyor mu?",
+   "Sadece satılacak ürünlerde mi bu tarih ve üretim bilgisi zorunlu, yoksa deneme amaçlı yaptığım sigaralarda bile yazmalı mıyım?",
+   "Üretim hattında bir sorun olduğunda veya yeni bir makine denediğimde, bu bilgiyi nereye basmalıyım? Paketin neresi uygun olur?",
+   "Eğer üretim saati yerine vardiya numarası kullanırsam, bu bilgi yeterli olur mu? Bu bilgiyi paketin alt kısmında mı, yoksa yan tarafında mı göstermeliyim?",
+   "Bu kural sadece ticari satış için mi geçerli, yoksa laboratuvarda yaptığım küçük test partileri için de aynı kurallar geçerli mi?"
+  ],
+  "tutun-marka-yayilimi": [
+   "Bizim sigara markamız var, bu markayı başka bir çikolata paketinde kullanabilir miyiz?",
+   "Şirketimiz tütün ürünleri yapıyor. Bu markayı, yan ürün olarak sattığımız bir kahve fincanında kullanmak sorun olur mu?",
+   "Sigara markamızın logosunu, bir spor takımının forması gibi başka bir yerde kullanırsak, yasal bir engel var mı?",
+   "Bizim tütün ürünlerimizin adını, başka bir kozmetik ürününün reklamında kullanabilir miyiz?",
+   "Tütün ürünleri satan bir dükkanın tabelasında, yan ürün olarak sattığı bir içeceği, sigara markasıyla aynı fontta yazabilir miyiz?"
+  ],
+  "tutun-marka-yazim": [
+   "Sigara paketinin ön yüzünde markamı nasıl yazmalıyım? Çok büyük olmasın, değil mi?",
+   "Paketimin üzerinde marka yazısı hangi renkte olmalı? Mat gri mi, yoksa başka bir renk mi kullanabilirim?",
+   "Marka ismimde özel bir işaret (örneğin, bir yıldız veya tire) kullanabilir miyim, yoksa sadece harf mi olmalı?",
+   "Marka yazımını paketin neresine yapıştırmalıyım? Sadece ön tarafa mı, yoksa yanlara da yazabilir miyim?",
+   "Marka yazımını kabartma veya parlak folyo ile yapabilir miyim, yoksa düz mü olmalı?"
+  ],
+  "tutun-oncelikli-katki": [
+   "Biz sigara yapıyoruz, yeni bir madde ekledik. Bu maddeyi listeye koyduktan sonra ne kadar süremiz var, raporu kiminle paylaşmalıyız?",
+   "Yeni bir katkı maddesi kullanmaya başladık. Bu maddeyi resmi olarak bildirdiğimiz andan itibaren ne kadar zamanımız var, o zaman raporu nereye göndermeliyiz?",
+   "Sigara üretiminde kullandığımız bir şeyi öncelikli madde olarak belirledik. Bu maddeyle ilgili bilgileri ne zaman hazırlayıp ilgili kuruma teslim etmeliyiz?",
+   "Bir katkı maddesini 'önemli' diye işaretledik. Bu işaretleme yapıldıktan sonra, o madde hakkında detaylı bir belgeyi ne zamana kadar hazırlayıp ilgili makama vermemiz gerekiyor?",
+   "Bizim üretimimizde yeni bir katkı maddesi var. Bunu listeye aldık. Bu maddeyle ilgili tüm bilgileri ne kadar gecikmeyle ilgili kuruma sunabiliriz?"
+  ],
+  "tutun-otv": [
+   "Ben sigara satıyorum, bu ürünlere ekstra bir vergi mi ödemem gerekiyor?",
+   "Bu tütün ürünleri için devletin istediği o özel vergi ne zaman ve nasıl hesaplanıyor?",
+   "Satış yaptığım ürünlerin üzerindeki o damgalarla (bandrol) beyan ettiğim miktar uyuşmazsa ne olur?",
+   "Bu tür ürünleri üretmek için özel bir izin almam gerekiyor mu?",
+   "Bu vergiyle ilgili kurallar sürekli değişiyor mu, ben neye dikkat etmeliyim?"
+  ],
+  "tutun-piyasaya-arz-uygunluk": [
+   "Yeni bir sigara çeşidi yapıp satmak istiyoruz, bunun için ne yapmamız gerekiyor?",
+   "Paket tasarımımızı veya üzerindeki yazıları değiştirdiğimizde, bu yeni haliyle satış yapabilir miyiz, yoksa tekrar bir şey mi yapmalıyız?",
+   "Ürünün yeni bir versiyonunu hazırlayıp analiz yaptırdık, bu belgeyi ne zaman almış sayılacağız?",
+   "Biz tütün üretiyoruz, ama bu belgeyi almadan ürünlerimizi raflara koyabilir miyiz?",
+   "Ürünümüzün ambalajında küçük bir değişiklik yaptığımızda, bu belgeyi baştan mı almalıyız?"
+  ],
+  "tutun-proje-tadilat": [
+   "Benim küçük atölyemde bir makineyi başka bir yere taşımak istiyorum, bunun için bir izin almam gerekiyor mu?",
+   "Fabrikamdaki bir bölümü yenileyeceğim, bu tadilatı yapmadan önce kimden onay almalıyım?",
+   "Üretim yaptığım makineyi başka bir şirkete satacağım, bu işlemi yaparken özel bir bildirim yapmam şart mı?",
+   "İş yerimi kapatıp faaliyetimi sonlandıracağım, bu durumu resmi olarak kimlere bildirmeliyim?",
+   "Benim üretim tesisimde bir değişiklik yapacağım (örneğin bir makineyi değiştireceğim), bu değişikliği yapmadan önce yetkili bir kuruma haber vermem gerekir mi?"
+  ],
+  "tutun-promosyon-yasagi": [
+   "Yeni bir ürün çıkardım, müşterilere küçük bir hediye ile vermem serbest mi?",
+   "Bayilerime yeni bir ürünün tanıtımı için ücretsiz örnekler gönderebilir miyim?",
+   "Bir etkinlikte ürünlerimizi bedava dağıtmak, yani 'hediye' vermek yasal mı?",
+   "Ürünlerimizi daha küçük paketlere bölüp satmaya çalışırsam ne olur?",
+   "Müşterilerime indirimli veya ücretsiz ürünler sunmak, bu iş kolunda yasak mı?"
+  ],
+  "tutun-reklam-yasagi": [
+   "Bizim dükkanımızda sigara markasının logosuyla bir etkinlik yapabilir miyiz?",
+   "Yeni bir ürünümüzü tanıtmak için sigara markasının adını kullanabilir miyiz?",
+   "Bir spor takımına sponsor olurken, sigara markasının ismini veya amblemini kullanmamız yasak mı?",
+   "Basında bir haber yaparken, sigara markasının adını geçirebilir miyiz?",
+   "Sigara ürünlerini öne çıkaran bir reklam kampanyası düzenleyebilir miyiz?"
+  ],
+  "tutun-stok-raporlama": [
+   "Biz tütün ürünleri üretiyoruz. Ürettiğimiz her şeyi, depoladığımız her şeyi ve sattığımız her şeyi devletin birine bildirmek zorunda mıyız?",
+   "Yeni bir hammadde aldığımızda, onu ne kadar kullandığımızı ve ne kadar ürettiğimizi düzenli olarak bir yere raporlamamız gerekiyor mu?",
+   "Ürettiğimiz malları kendi depolarımızdan başka bir yere gönderdiğimizde (örneğin başka bir şehirdeki şubeye), bu hareketleri de kaydetmeli miyiz?",
+   "Yurt dışından tütün ürünü aldığımızda veya yurt dışına gönderdiğimizde, bunu resmi bir belgeyle bildirmek şart mı?",
+   "Satış yaptığımız veya iade aldığımız ürünler için de bu detaylı raporlama zorunluluğu var mı?"
+  ],
+  "tutun-teminat": [
+   "Yeni bir sigara fabrikası kurmak istiyorum, devlet bana ne kadar bir güvence (para) isteyecek?",
+   "Dışarıdan tütün alıp satacağım, bu işe başlamadan önce ne kadar bir depozito vermem gerekiyor?",
+   "Fabrikamı kurarken verdiğim o ilk para, işim yasal hale gelince değişecek mi, yoksa aynı mı kalacak?",
+   "Ben tütün mamulü üretiyorum, bu işi yapmaya devam etmek için sürekli bir güvence ödemesi yapmam gerekiyor mu?",
+   "Eğer tütün ithalatı yapıyorsam, bu işi yapabilmek için ne kadar bir teminat yatırmam şart?"
+  ],
+  "tutun-teshir": [
+   "Dükkanımın vitrinine sigara kutularını nasıl koymalıyım? Yan yana mı, yoksa bir köşeye mi yığmalıyım?",
+   "Yeni bir ürün geldi, bunu rafta diğerlerinden daha çok öne çıkarmak için özel bir stand mı kullanabilirim?",
+   "Bir rakibim yeni bir kampanya yapıyor, ben de kendi ürünlerimi onun yanına daha dikkat çekici bir şekilde koyabilir miyim?",
+   "Mağazamda sigara reyonunu düzenlerken, hangi ürünün daha görünür olması gerektiği konusunda bir kural var mı?",
+   "Bu ürünleri sergilerken, sanki bir reklam yapıyormuş gibi özel bir düzenleme yapmamda bir engel var mı?"
+  ],
+  "tutun-tesis-kurma": [
+   "Yeni bir sigara fabrikası açmak istiyorum, önce ne yapmam gerekiyor?",
+   "Bu üretim izni belgesi ne kadar süreyle geçerli oluyor?",
+   "Eğer belgeyi aldıktan sonra 18 ay içinde işe başlamazsam ne olur?",
+   "Bizim gibi küçük bir işletme olarak bu izin alımı zorunlu mu?",
+   "Bu belgeyi almadan üretim yapmaya başlarsam ne gibi sorunlar yaşarım?"
+  ],
+  "tutun-ticaret-yetki": [
+   "Ben küçük bir dükkan sahibiyim, sigara alırken kimden alabilirim? Herkes satabilir mi?",
+   "Bizim gibi küçük işletmeler, tütün alırken özel bir izin almamız gerekiyor mu?",
+   "Eğer yurt dışından tütün getireceksek, bunun için ne tür bir kağıt gerekiyor?",
+   "Tütün üreticileriyle anlaşma yaparsak, bu işi nasıl yasal hale getiriyoruz?",
+   "Normal bir toptancıdan tütün alırken, benim de özel bir belgem olması şart mı?"
+  ],
+  "tutun-uis": [
+   "Benim fabrikamda ürettiğim her bir ürünü takip edebilmek için bir sistem kurmam gerekiyor, bu sistemi kim kuracak ve nasıl çalışacak?",
+   "Üretim hattımda takılan o takip cihazları ve sistemler bozulursa, tamir masrafı kimin cebinden çıkacak?",
+   "Ürünlerimi takip etme sistemi kurarken, benim üretim alanıma ve makinelerime dışarıdan gelen bir firma girip bakabilir mi?",
+   "Eğer seri olarak çok fazla ürün üretiyorsam, o takip sistemini kurmak için özel bir izin veya izin verme süreci var mı?",
+   "Bu takip sistemiyle ilgili kuralları ve nasıl yapacağımı anlatan bir rehber var mı, yoksa her şeyi kendimiz mi öğrenmek zorundayız?"
+  ],
+  "tutun-uretim-faaliyet": [
+   "Yeni bir dükkan açıp mal üretmeye başlayacağım, önce ne yapmam gerekiyor?",
+   "Fabrikamı kurdum, şimdi hemen üretime geçebilir miyim yoksa bir izin mi almalıyım?",
+   "Bu izinle belirtilen iş dışında başka bir şey üretirsem sorun olur mu?",
+   "Üretim yapmaya başlamadan önce devletten bir onay almam şart mı?",
+   "Benim işim bu izin kapsamına giriyor mu, yoksa başka bir prosedür mü var?"
+  ],
+  "tutun-yasal-uyari": [
+   "Dükkanımda sigara satıyorum, bu uyarıları nereye asmalıyım, nasıl görünmeli?",
+   "18 yaşından küçük birine sigara satmamak için ne gibi bir uyarı göstermem gerekiyor?",
+   "Satış yaptığım yerde, sigara paketlerinin yanında mutlaka bir uyarı yazısı asmak zorunda mıyım?",
+   "Bu uyarı yazıları ne kadar büyük olmalı ve hangi renkte olması gerekiyor?",
+   "Eğer dükkanımda sigara satıyorsam, bu tür bir uyarıyı bulundurmak zorunlu mu?"
+  ],
+  "tutun-yerli-oran": [
+   "Ben sigara yapıyorum, kullandığım tütünün ne kadarının Türkiye'den gelmesi gerekiyor?",
+   "İthal ettiğim tütünler de var, o zaman yerli tütün kullanma zorunluluğu nasıl hesaplanacak?",
+   "Eğer sadece nargilelik tütün yapıyorsam, bu kural benim için de geçerli mi?",
+   "Bir yıl içinde ürettiğim ürünlerde, yerli tütün oranı %30'un altına düşerse ne olur?",
+   "Benim küçük dükkanım var, tütün mamulü yapmıyorum, bu kural beni etkiler mi?"
+  ],
+  "ucret-bordro": [
+   "Benim bir çalışanım var, maaşını verdiğimde ona bir kağıt vermem gerekiyor mu?",
+   "Çalışanımın maaşını banka yoluyla yapsam bile, ona bir tür belge vermem şart mı?",
+   "Her ay maaş ödediğimde, bu ödemeyi kanıtlayan bir şeyin elinde olması gerekiyor mu?",
+   "Küçük bir işletme olarak, çalışanıma ödeme yaptığımı gösteren bir evrak hazırlamak zorunda mıyım?",
+   "Çalışanıma maaşını verdiğimde, bu ödemenin yapıldığını gösteren bir imza veya dijital onay almam gerekiyor mu?"
+  ],
+  "uets": [
+   "Benim küçük dükkanım var, resmi olarak bir şirketim. Devlet bana bir yazı gönderecek mi, yoksa postayla mı gelecek?",
+   "Şirket olarak kayıtlıyım. Bana gönderilecek önemli bir bildirim varsa, bunu hangi adresten takip etmeliyim?",
+   "Benim işim bir ortaklık (limited/anonim) şeklinde ilerliyor. Resmi evraklar bana hangi adrese ulaşacak?",
+   "Şirketim için özel bir 'resmi iletişim adresi' almam gerekiyor mu? Yoksa normal iş adresim yeterli mi?",
+   "Biz bir kooperatifiz. Vergi veya resmi bir kurumdan bize bir bildirim gelirse, bunu nerede göreceğiz?"
+  ],
+  "urun-guvenligi": [
+   "Benim yaptığım bu el yapımı sabunlar, satılmadan önce herhangi bir tehlike taşıyor mu?",
+   "Online mağazamda sattığım elektronik eşyaların, 'güvenli' olduğunu nasıl kanıtlayabilirim?",
+   "Bir gıda ürünü üretiyorum; bu ürünün piyasaya sürülmeden önce 'tamam' olduğundan nasıl emin olacağım?",
+   "Ürettiğim bir parça, bir sorun çıkarsa, kimin ne yaptığını takip edebilmem için ne yapmalıyım?",
+   "Benim küçük atölyemde ürettiğim ürünler için, 'bu ürün güvenlidir' demenin resmi bir yolu var mı?"
+  ],
+  "verbis": [
+   "Bizim iş yerimizde 50'den fazla kişi çalışıyor, ama sadece müşteri isimleri alıyoruz. Bu yüzden mi bir yere kayıt olmamız gerekiyor?",
+   "Müşterilerimizin nerede olduğunu takip ediyoruz (konum bilgisi). Bu durum, bizim de o resmi listeye yazılmamız gerektiği anlamına mı geliyor?",
+   "Çok az çalışanın olduğu küçük bir dükkanımız var, ama sürekli müşteri bilgilerini tutuyoruz. Bu durumda da o kaydı yaptırmamız şart mı?",
+   "Bizim işimiz, insanların özel bilgilerini (sağlık, finans vb.) içeriyorsa, çalışan sayımız az olsa bile o listeye girmek zorunda mıyız?",
+   "Eğer sadece isim ve telefon numarası alıyorsak, bu 'özel nitelikli' veri sayılmaz, değil mi? O zaman kayıt zorunluluğumuz olmaz mı?"
+  ],
+  "verbis-ozel": [
+   "Benim işimde insanların sağlık bilgileri geçiyor, bu yüzden bir yere kayıt olmam gerekiyor mu?",
+   "Müşterilerimin hassas bilgileriyle uğraşıyorum, bu durum beni de o sisteme kaydolmaya zorlar mı?",
+   "Çok küçük bir dükkanım var, ama bazen özel durumları (örneğin, birinin özel bir hastalığı gibi) işliyorum; bu beni de o kayda almak zorunda bırakır mı?",
+   "Çalışanlarımın özel durumlarını (örneğin, dini inançları gibi) tutuyorum, bu durum benim için bir zorunluluk yaratır mı?",
+   "İşletmem küçük olsa bile, eğer çok özel bilgilerle çalışıyorsam, o resmi kaydı yaptırmam şart mı?"
+  ],
+  "vuk-defter": [
+   "Benim küçük dükkanımda, tüm satış ve alım kayıtlarını nasıl tutmalıyım? Bir defter mi tutmalıyım, yoksa başka bir yol mu var?",
+   "Müşterilerimden aldığım faturaları ve yaptığım ödemelerin makbuzlarını ne kadar süreyle saklamam gerekiyor? Yoksa hemen çöpe atabilir miyim?",
+   "Bir mal aldığımda veya sattığımda, bunu kağıda nasıl düzgün bir şekilde kaydetmeliyim? Her şeyin bir düzeni var mı?",
+   "Benim gibi küçük bir işletme sahibi olarak, bu kayıt tutma işiyle ilgili özel bir kural var mı, yoksa herkes aynı şeyi mi yapıyor?",
+   "Vergi dairesi geldiğinde, elimdeki tüm bu kağıtları ve kayıtları nasıl sunmalıyım ki sorun çıkmasın?"
+  ],
+  "yillik-izin": [
+   "Bir çalışanı işe aldım, ona kaç gün izin vermem gerekiyor? Bu, ne kadar süredir çalışmasına bağlı mı?",
+   "İzin günlerini takip etmek için özel bir defter tutmam şart mı? Yoksa başka bir yol var mı?",
+   "Eğer sadece bir tane çalışanım varsa, bu izin kuralları beni de kapsıyor mu?",
+   "Çalışanım ne kadar süredir bende çalışıyorsa, ona vereceğim izin günü sayısı nasıl değişiyor?",
+   "İzin günlerini doğru bir şekilde kaydetmem gerekiyor, bunu nasıl yapmalıyım?"
+  ]
+ }
+}

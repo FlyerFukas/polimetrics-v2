@@ -50,6 +50,32 @@ Statik bir site ve tek bir sunucusuz fonksiyon; Vercel'in ücretsiz planında ç
 2. İsteğe bağlı: ücretsiz bir Google AI Studio anahtarını `GEMINI_API_KEY` adıyla depo sırrı olarak ekle. Eklemezsen bot kural tabanlı etiketlemeyle devam eder.
 3. Yerelde önizleme: `pip install fastapi uvicorn`, ardından `python -m uvicorn dev_server:app --port 8788`. `/mcp` dahil Vercel yönlendirmelerini aynen taklit ediyor.
 
+## Kurala sor (RAG, yalnız yerelde)
+
+"Müşteri verilerimiz sızdı, kaç saat içinde kime bildirmeliyim?" gibi bir soruyu günlük dille soruyorsun, cevap 143 kuraldan geliyor. Her cümlenin yanında dayandığı kuralın kodu, altında hükmü ve dayanağı duruyor. Uygun kural yoksa "bu katalogda yok" diyor. Haritadaki eşleştirmeden ayrı bir parça: orası eskisi gibi düz kurallarla çalışıyor. Canlı sitede yok.
+
+**Çalıştır:** `rag\baslat.bat` (Windows, [uv](https://docs.astral.sh/uv/) gerekir) paketleri kurar ve `/sor` sayfasını açar. Cevabı yazacak yerel model için önce `ollama pull gemma4:e4b`; model yoksa yalnız ilgili kuralların listesi çıkar. İlk açılış birkaç GB indirir, her açılışta ilk cevap bir iki dakika sürebilir. Komut satırından `python -m rag "sorun"`, programdan `POST /sor`.
+
+**Nasıl çalışıyor:** Soru, anlam benzerliğiyle (bge-m3 ve Chroma) ve ortak kelimelerle (BM25) aranıyor. LangGraph akışı en yakın 8 kuralı modele veriyor. Kod, cevaptaki her kural kodunun ve her sayının o kurallarda geçtiğini denetliyor; geçmeyen cevap gösterilmiyor. İstersen kendi anahtarınla Claude da seçilebiliyor; o zaman soru metni Anthropic'e gider. Bu yol gerçek API ile henüz denenmedi.
+
+**Ölçüm:** Soruları biz yazdık, aramayı hiç çalıştırmadan önce. 24 soruyla ayar yapıldı, aşağıdaki sayılar ayrı tutulan 60 sorudan; 18'inin katalogda cevabı yok.
+
+| Arama (42 soru) | İsabet@5 | MRR |
+|---|---|---|
+| Yalnız anlam | 0,929 | 0,809 |
+| Yalnız BM25 | 0,929 | 0,808 |
+| Birleşik (kullanılan) | 0,905 | 0,806 |
+
+| Cevap (gemma4:e4b, yerel) | Sonuç |
+|---|---|
+| Doğru kurala dayanan cevap | 41/42 |
+| Cevabı olmayan soruyu reddetme | 18/18 |
+| Gösterilen uydurma kural kodu | 0/58 |
+| Soru başına süre (ortanca, dizüstü, yalnız işlemci) | 13,7 sn |
+| Soru başına API maliyeti | 0 |
+
+**Zayıf yanları:** Birleşik arama bu sorularda tek başına aramayı geçmedi; fark bir soru, yani bu örnekle hangisinin iyi olduğu söylenemez. 42 cevap kural metniyle tek tek karşılaştırıldı: 3'ü doğru kuralı gösterip cümlede anlamı bozuyor (örneğin şirketin 30 günde cevaplaması gereken başvuruyu Kurum'un işi gibi yazıyor), 1'i yanlış konudan cevap veriyor. Karşılaştırmayı bir hukukçu değil, geliştirmede kullanılan yapay zeka aracı yaptı. Kod denetimi uydurma kaynağı yakalıyor, bu tür anlam hatasını yakalamıyor. Bu yüzden hükmün kendisi her cevabın altında gösteriliyor. Ayrıntı: [`rag/olcum`](rag/olcum).
+
 ## Sınırlar
 
 Liste adaydır, hukuki görüş değildir. Bir şey yapmadan önce her maddeyi avukatınla ya da ilgili kurumla doğrula. Katalog Türk hukukunu kapsıyor; AB maddeleri yalnız radarda yer alıyor.
