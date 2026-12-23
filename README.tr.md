@@ -12,7 +12,7 @@
   <a href="https://polimetrics.vercel.app/veri/index.json"><img src="https://img.shields.io/badge/open_data-JSON-D9A441?style=for-the-badge" alt="Open JSON data"></a>
 </p>
 
-<p align="center"><a href="#bir-dakikada-dene">Dene</a> · <a href="#içinde-ne-var">İçinde ne var</a> · <a href="#yapay-zekândan-kullan">Yapay zekândan kullan</a> · <a href="#kendi-kopyanı-çalıştır">Kendi kopyanı çalıştır</a> · <a href="README.md">English</a></p>
+<p align="center"><a href="#bir-dakikada-dene">Dene</a> · <a href="#kurala-sor-her-cümlesinin-kaynağı-olan-cevap">Kurala sor</a> · <a href="#içinde-ne-var">İçinde ne var</a> · <a href="#yapay-zekândan-kullan">Yapay zekândan kullan</a> · <a href="#kendi-kopyanı-çalıştır">Kendi kopyanı çalıştır</a> · <a href="README.md">English</a></p>
 
 Uyum sorusu genelde aynı başlar: biri bir düzine resmi siteyi açıp okumaya oturur. Polimetrics o ilk turu yapıyor. Şirketini tarif ediyorsun, muhtemelen tabi olduğun yükümlülükleri, her birinin arkasındaki kurumu ve dayanağını listeliyor.
 
@@ -23,6 +23,64 @@ Orta ölçekli bir e-ticaret şirketi için sonuç **8 kurumdan 67 aday yüküml
 [Regülasyon haritasını](https://polimetrics.vercel.app/harita/) aç, dokuz örnek şirketten birini seç ya da kendi şirketini gir, listeyi CSV olarak indir. Eşleştirme tarayıcında, düz kurallarla yapılıyor: yapay zekâ yok, şirket bilgilerin hiçbir yere gönderilmiyor.
 
 <img src=".github/harita.png" alt="E-ticaret örneği seçili regülasyon haritası" width="100%">
+
+## Kurala sor: her cümlesinin kaynağı olan cevap
+
+**58 kural atfı, sıfır uydurma kaynak. Katalogda cevabı olmayan 18 sorunun 18'ine "yok" dedi. Üstelik bir dizüstünde, API'ye tek kuruş ödemeden.**
+
+Dil modelleri hukuk sorusuna kendinden emin cevap verir, dayandığı maddeyi de bazen uydurur. Burada model ezberden değil, önüne konan kurallardan yazıyor. Önce 143 kuralın içinden ilgili olanlar bulunuyor, model yalnız onları görüyor, yazdığı her kural kodunu ve her sayıyı ayrı bir program kontrol ediyor. Kontrolden geçmeyen cevap ekrana çıkmıyor.
+
+<img src=".github/sor.png" alt="Kurala sor ekranı: veri sızıntısı sorusuna 72 saat cevabı, altında kuralın hükmü ve 6698 sayılı Kanun dayanağı" width="100%">
+
+> **Soru:** Müşteri verilerimiz sızdı, kaç saat içinde kime bildirmeliyim?
+> **Cevap:** Kişisel veri ihlali durumunda, Kurula en geç 72 saat içinde bildirim yapılmalıdır. `kvkk-ihlal`
+> **Dayanak:** 6698 sayılı Kanun m.12/5
+
+### Perde arkası
+
+```mermaid
+flowchart LR
+  S["Günlük dille soru"] --> A["Anlam araması<br/>bge-m3 + Chroma"]
+  S --> K["Kelime araması<br/>BM25"]
+  A --> B["En yakın 8 kural"]
+  K --> B
+  B -->|"yeterince yakın değil"| Y["Bu katalogda yok"]
+  B --> M["Yerel model yazar<br/>gemma4:e4b"]
+  M -->|"uygun kural yok"| Y
+  M --> D{"Kod denetler:<br/>kaynak ve sayılar<br/>kurallarda var mı?"}
+  D -->|"geçti"| C["Kaynaklı cevap"]
+  D -->|"kaldı, bir kez daha"| M
+```
+
+- **Kurallar halkın dilini öğrendi.** Kanun "mevduat toplama" der, insan "para alıp kenara koyuyorum". Yerel bir model her kurala günlük dilde 5 örnek soru yazdı. 16 ayar sorusunda anlam aramasının isabeti 0,81'den 1,00'a çıktı.
+- **Dayanak modelden gelmiyor.** Cevabın altındaki kanun ve madde doğrudan katalogdan yazılıyor.
+- **Soru bilgisayarından çıkmıyor.** Varsayılan yolda arama da model de yerelde çalışıyor. Kendi anahtarınla Claude'u seçersen soru metni Anthropic'e gider ve ekran bunu söyler. Bu yol gerçek API ile henüz denenmedi.
+
+### Karne
+
+Soruları aramayı hiç çalıştırmadan önce biz yazdık. 24 soruyla ayar yaptık, sonra ayrı tuttuğumuz 60 soruyu bir kez çalıştırdık.
+
+| 60 sınama sorusu | Sonuç |
+|---|---|
+| Doğru kurala dayanan cevap | **41/42** |
+| Cevabı olmayan soruyu reddetme | **18/18** |
+| Gösterilen uydurma kural kodu | **0/58** |
+| Doğru kural ilk 5 sonuçta (anlam / BM25 / birleşik) | 0,929 / 0,929 / 0,905 |
+| MRR (anlam / BM25 / birleşik) | 0,809 / 0,808 / 0,806 |
+| Soru başına süre (ortanca, dizüstü, yalnız işlemci) | 13,7 sn |
+| Soru başına API maliyeti | 0 |
+
+**Karnenin zayıf notları da burada.** 42 cevabı kural metniyle tek tek karşılaştırdık: 3'ü doğru kuralı gösterip anlamını bozuyor (biri, şirketin 30 günde cevaplaması gereken başvuruyu Kurum'un işi gibi yazıyor), 1'i yanlış konudan cevap veriyor. Karşılaştırmayı hukukçu değil, geliştirmede kullanılan yapay zeka aracı yaptı. Denetim uydurma kaynağı yakalıyor, bu tür anlam hatasını yakalamıyor; bu yüzden kuralın kendi metni her cevabın altında duruyor. Birleşik arama da tek başına aramayı geçmedi, fark bir soru. Bütün sorular ve cevaplar açık: [`rag/olcum`](rag/olcum).
+
+### Kendin dene
+
+Canlı sitede yok, kendi bilgisayarında çalışıyor. Haritadaki eşleştirmeden ayrı bir parça: orası eskisi gibi düz kurallarla çalışıyor.
+
+1. [Ollama](https://ollama.com) kur ve `ollama pull gemma4:e4b` çalıştır. Model olmadan yalnız ilgili kuralların listesi çıkar.
+2. [uv](https://docs.astral.sh/uv/) kur ve `rag\baslat.bat` dosyasını aç (Windows). Paketler kurulur, `/sor` sayfası açılır. İlk açılış birkaç GB indirir, her açılışta ilk cevap bir iki dakika sürebilir.
+3. Komut satırından `python -m rag "sorun"`, programdan `POST /sor`.
+
+Kaynak kodu: [`rag/`](rag). Aramayı [`arama.py`](rag/arama.py), akışı [`cevap.py`](rag/cevap.py), denetimi [`dogrula.py`](rag/dogrula.py) yapıyor.
 
 ## İçinde ne var
 

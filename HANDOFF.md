@@ -1,0 +1,24 @@
+# HANDOFF
+
+## 23 Aralık 2026: kaynaklı cevap (RAG) tamam, yalnız yerelde
+
+Dal: `rag/kaynakli-cevap`. Proje sahibinin isteğiyle GitHub'a gönderildi. RAG yalnız yerelde çalışır; canlı sitede yalnız ana sayfadaki tanıtım bölümü ("Kurala sor", TR ve EN) var.
+
+**Ne yapıldı:** `rag/` klasörü 143 kuralı arayıp kaynaklı cevap veriyor: CLI, `POST /sor` ve `/sor` deneme sayfası. Haritadaki eşleştirme değişmedi. README'lerde tanıtım, akış çizimi, ölçüm tablosu ve sınırlar var. `rag/baslat.bat` ile açılıyor.
+
+- `rag/arama.py`: BAAI/bge-m3 + Chroma + BM25, sıra birleştirme. `RAG_BM25_AGIRLIK` 0,1; 16 ayar sorusuyla seçildi.
+- `rag/ornek_sorular.json`: her kurala 5 günlük dil sorusu (gemma4:e4b yazdı, ölçüm sorularını görmedi). Ayar sorularında yalnız anlam aramasını 0,812'den 1,000'e çıkardı.
+- `rag/cevap.py`: LangGraph akışı ara, yaz, denetle. `RAG_ESIK` 0,65.
+- `rag/dogrula.py`: kod ve sayı denetimi.
+- `rag/maliyet.py`: Claude çağrısı için 2 USD sınırı. Harcama 0.
+
+**Doğrulanan (60 sınama sorusu, bir kez çalıştırıldı):** isabet@5 anlam 0,929, BM25 0,929, birleşik 0,905. Doğru kurala dayanan cevap 41/42, doğru reddetme 18/18, gösterilen uydurma kod 0/58, ortanca 13,7 sn. Satır satır sonuç: `rag/olcum/sonuc-yerel-sinama.json`. Sayfa masaüstü ve telefon genişliğinde açılıp bakıldı.
+
+**42 cevabın kural metniyle karşılaştırması (YZ aracı yaptı, hukukçu değil):** anlamı bozan 3 (sinama-10, 16, 23), yanlış konu 1 (sinama-19). Ayar bölümünde ayar-18 de yanlış konudan cevap veriyor.
+
+**Açık kalan:**
+1. Anlam bozan cevaplar modele giden `kurum` ve `kime_uygulanir` alanlarından geliyor (`rag/cevap.py`, `istem`). Düzeltilirse sınama soruları artık görülmüş sayılır, yeni sorularla ölçülmeli.
+2. Claude yolu gerçek API ile denenmedi.
+3. İlk soru yavaş (ölçümde 56 sn, sayfada 94 sn), sonrakiler 12-14 sn.
+
+**Çalıştırma:** `rag\baslat.bat` ya da `.venv\Scripts\python -m uvicorn dev_server:app --port 8788`, sonra `/sor`. Yazılı cevap için Ollama açık ve `gemma4:e4b` kurulu olmalı.

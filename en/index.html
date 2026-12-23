@@ -204,6 +204,41 @@
         <div class="b"><div class="cards" id="cards"></div></div>
       </section>
 
+      <section class="c s-12" id="kurala-sor">
+        <header>
+          <h2>Ask the rules: answers with a source on every sentence</h2>
+          <span class="sub">Open source · Runs on your own computer</span>
+        </header>
+        <div class="b">
+          <div class="ks">
+            <div>
+              <p class="ks-giris">Language models answer legal questions with confidence, and sometimes make up the article they cite. Here the model reads the rules that were found first, and a separate program checks every source it writes.</p>
+              <div class="ks-ornek">
+                <p>Our customer data leaked. Whom do I notify, and within how many hours?</p>
+                <p><b>In a personal data breach, the Board must be notified within 72 hours at the latest.</b> <code>kvkk-ihlal</code></p>
+                <p>Legal basis: Law no. 6698, art. 12/5</p>
+              </div>
+            </div>
+            <ol class="ks-adim">
+              <li><b>Ask.</b> You write the question in everyday Turkish.</li>
+              <li><b>Find.</b> The 143 rules are searched by meaning and by words, and the 8 closest are kept.</li>
+              <li><b>Write.</b> A model on your computer writes the answer from those 8 rules only.</li>
+              <li><b>Check.</b> Code confirms that every source and number appears in those rules. If not, the answer is not shown.</li>
+            </ol>
+          </div>
+          <dl class="ks-sayi">
+            <div><dt>Invented rule codes</dt><dd>0/58</dd></div>
+            <div><dt>Answer rests on the right rule</dt><dd>41/42</dd></div>
+            <div><dt>Unanswerable question turned down</dt><dd>18/18</dd></div>
+          </dl>
+          <div class="ks-alt">
+            <a class="btn primary" href="https://github.com/FlyerFukas/polimetrics-v2/tree/main/rag">Open the source code</a>
+            <a class="btn" href="https://github.com/FlyerFukas/polimetrics-v2#ask-the-rules-answers-with-a-source-on-every-sentence">How to install, and its limits</a>
+            <p>Measured on 60 questions we wrote ourselves. 3 of the 42 answers cited the right rule but distorted it, so the rule text itself is shown under every answer. Questions and page are in Turkish.</p>
+          </div>
+        </div>
+      </section>
+
       <section class="c s-12" id="takvim">
         <header>
           <h2>Critical dates (20 December-20 January)</h2>
