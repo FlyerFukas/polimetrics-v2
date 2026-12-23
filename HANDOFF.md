@@ -2,9 +2,9 @@
 
 ## 23 Aralık 2026: kaynaklı cevap (RAG) tamam, yalnız yerelde
 
-Dal: `rag/kaynakli-cevap`. Yerel commit var, push yok. Push, yayın ve Vercel kararı proje sahibinin.
+Dal: `rag/kaynakli-cevap`. Proje sahibinin isteğiyle GitHub'a gönderildi. RAG yalnız yerelde çalışır; canlı sitede yalnız ana sayfadaki tanıtım bölümü ("Kurala sor", TR ve EN) var.
 
-**Ne yapıldı:** `rag/` klasörü 143 kuralı arayıp kaynaklı cevap veriyor: CLI, `POST /sor` ve `/sor` deneme sayfası. Haritadaki eşleştirme değişmedi. README'lerde kısa bölüm ve ölçüm tablosu var.
+**Ne yapıldı:** `rag/` klasörü 143 kuralı arayıp kaynaklı cevap veriyor: CLI, `POST /sor` ve `/sor` deneme sayfası. Haritadaki eşleştirme değişmedi. README'lerde tanıtım, akış çizimi, ölçüm tablosu ve sınırlar var. `rag/baslat.bat` ile açılıyor.
 
 - `rag/arama.py`: BAAI/bge-m3 + Chroma + BM25, sıra birleştirme. `RAG_BM25_AGIRLIK` 0,1; 16 ayar sorusuyla seçildi.
 - `rag/ornek_sorular.json`: her kurala 5 günlük dil sorusu (gemma4:e4b yazdı, ölçüm sorularını görmedi). Ayar sorularında yalnız anlam aramasını 0,812'den 1,000'e çıkardı.
@@ -19,7 +19,6 @@ Dal: `rag/kaynakli-cevap`. Yerel commit var, push yok. Push, yayın ve Vercel ka
 **Açık kalan:**
 1. Anlam bozan cevaplar modele giden `kurum` ve `kime_uygulanir` alanlarından geliyor (`rag/cevap.py`, `istem`). Düzeltilirse sınama soruları artık görülmüş sayılır, yeni sorularla ölçülmeli.
 2. Claude yolu gerçek API ile denenmedi.
-3. `rag/baslat.bat` çift tıklanarak denenmedi; içindeki uv komutu ayrı bir ortamda çalıştı.
-4. İlk soru yavaş (ölçümde 56 sn, sayfada 94 sn), sonrakiler 12-14 sn.
+3. İlk soru yavaş (ölçümde 56 sn, sayfada 94 sn), sonrakiler 12-14 sn.
 
 **Çalıştırma:** `rag\baslat.bat` ya da `.venv\Scripts\python -m uvicorn dev_server:app --port 8788`, sonra `/sor`. Yazılı cevap için Ollama açık ve `gemma4:e4b` kurulu olmalı.

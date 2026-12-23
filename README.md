@@ -12,7 +12,7 @@
   <a href="https://polimetrics.vercel.app/veri/index.json"><img src="https://img.shields.io/badge/open_data-JSON-D9A441?style=for-the-badge" alt="Open JSON data"></a>
 </p>
 
-<p align="center"><a href="#try-it-in-a-minute">Try it</a> · <a href="#what-is-inside">What is inside</a> · <a href="#use-it-from-your-ai">Use it from your AI</a> · <a href="#run-your-own-copy">Run your own copy</a> · <a href="README.tr.md">Türkçe</a></p>
+<p align="center"><a href="#try-it-in-a-minute">Try it</a> · <a href="#ask-the-rules-answers-with-a-source-on-every-sentence">Ask the rules</a> · <a href="#what-is-inside">What is inside</a> · <a href="#use-it-from-your-ai">Use it from your AI</a> · <a href="#run-your-own-copy">Run your own copy</a> · <a href="README.tr.md">Türkçe</a></p>
 
 A compliance question usually starts the same way: someone opens a dozen government sites and reads. Polimetrics does the first pass. Describe your company, and it lists the obligations you are likely to have, the regulator behind each one and the legal basis.
 
@@ -23,6 +23,64 @@ For a mid-sized e-commerce company that is **67 candidate obligations from 8 reg
 Open the [compliance map](https://polimetrics.vercel.app/en/map/), pick one of the nine sample companies or describe your own, and export the list as CSV. The matching runs in your browser with plain rules: no AI, and your company details are never sent anywhere.
 
 <img src=".github/harita.png" alt="The compliance map with the e-commerce sample selected" width="100%">
+
+## Ask the rules: answers with a source on every sentence
+
+**58 rule citations, zero invented sources. 18 out of 18 questions the catalogue cannot answer were turned down. On a laptop, with nothing spent on an API.**
+
+Language models answer legal questions with confidence, and sometimes make up the article they cite. Here the model writes from the rules put in front of it, not from memory. The relevant ones are found first among the 143, the model sees only those, and a separate program checks every rule code and every number it writes. An answer that fails the check never reaches the screen.
+
+<img src=".github/sor.png" alt="The ask page in Turkish: a data leak question answered with 72 hours, with the rule text and Law 6698 as its legal basis below" width="100%">
+
+> **Question (asked in Turkish):** Our customer data leaked. Whom do I notify, and within how many hours?
+> **Answer:** In a personal data breach, the Board must be notified within 72 hours at the latest. `kvkk-ihlal`
+> **Legal basis:** Law no. 6698, art. 12/5
+
+### Behind the curtain
+
+```mermaid
+flowchart LR
+  S["Everyday question"] --> A["Search by meaning<br/>bge-m3 + Chroma"]
+  S --> K["Search by words<br/>BM25"]
+  A --> B["8 closest rules"]
+  K --> B
+  B -->|"not close enough"| Y["Not in this catalogue"]
+  B --> M["Local model writes<br/>gemma4:e4b"]
+  M -->|"no rule fits"| Y
+  M --> D{"Code checks:<br/>are the sources and<br/>numbers in the rules?"}
+  D -->|"pass"| C["Answer with sources"]
+  D -->|"fail, one retry"| M
+```
+
+- **The rules learned everyday language.** The law says "deposit taking"; people say "I hold other people's money". A local model wrote 5 everyday questions for each rule. On the 16 tuning questions, hit rate for search by meaning went from 0.81 to 1.00.
+- **The legal basis does not come from the model.** The law and article under each answer are copied straight from the catalogue.
+- **Your question stays on your computer.** By default both search and model run locally. If you choose Claude with your own key, the question text goes to Anthropic and the page says so. That path has not been tried against the real API yet.
+
+### Report card
+
+We wrote the questions ourselves, before running any search. We tuned on 24, then ran the other 60 once.
+
+| 60 test questions | Result |
+|---|---|
+| Answer rests on the right rule | **41/42** |
+| Unanswerable question turned down | **18/18** |
+| Invented rule codes shown | **0/58** |
+| Right rule in the top 5 (meaning / BM25 / combined) | 0.929 / 0.929 / 0.905 |
+| MRR (meaning / BM25 / combined) | 0.809 / 0.808 / 0.806 |
+| Median time per question (laptop, CPU only) | 13.7 s |
+| API cost per question | 0 |
+
+**The bad grades are here too.** We compared all 42 answers with the rule text: 3 cite the right rule but distort it (one presents a request the company must answer in 30 days as the regulator's job), and 1 answers from the wrong topic. The AI tool used in development did that comparison, not a lawyer. The check catches invented sources, not this kind of error, which is why the rule's own text sits under every answer. Combined search did not beat either single method; the gap is one question. Every question and answer is open: [`rag/olcum`](rag/olcum).
+
+### Try it yourself
+
+It is not on the live site; it runs on your own computer. It is separate from the matching on the map, which still uses plain rules. The questions and the page are in Turkish.
+
+1. Install [Ollama](https://ollama.com) and run `ollama pull gemma4:e4b`. Without a model you get the list of matching rules only.
+2. Install [uv](https://docs.astral.sh/uv/) and open `rag\baslat.bat` (Windows). It installs the packages and opens `/sor`. The first run downloads a few GB, and the first answer after each start can take a minute or two.
+3. From the command line: `python -m rag "your question"`. From code: `POST /sor`.
+
+Source: [`rag/`](rag). Search is in [`arama.py`](rag/arama.py), the flow in [`cevap.py`](rag/cevap.py), the check in [`dogrula.py`](rag/dogrula.py).
 
 ## What is inside
 
@@ -49,32 +107,6 @@ It is a static site plus one serverless function, so it runs on the free tier of
 1. Fork this repository and import it in Vercel. Framework preset: Other. `vercel.json` sets up the rest.
 2. Optional: add a free Google AI Studio key as the `GEMINI_API_KEY` repository secret. Without it the bot falls back to rule-based tagging.
 3. Local preview: `pip install fastapi uvicorn`, then `python -m uvicorn dev_server:app --port 8788`. It mirrors the Vercel routes, including `/mcp`.
-
-## Ask the rules (RAG, local only)
-
-Ask in everyday Turkish, for example "our customer data leaked, whom do I notify and within how many hours?", and the answer comes from the 143 rules. Each sentence carries the code of the rule it rests on, with the rule text and its legal basis below. If no rule fits, it says the catalogue has no answer. This is separate from the matching on the map, which still uses plain rules. It is not on the live site.
-
-**Run it:** `rag\baslat.bat` (Windows, needs [uv](https://docs.astral.sh/uv/)) installs the packages and opens `/sor`. For written answers, run `ollama pull gemma4:e4b` first; without a model you get the list of matching rules. The first run downloads a few GB, and the first answer after each start can take a minute or two. From the command line: `python -m rag "your question"`. From code: `POST /sor`.
-
-**How it works:** the question is searched by meaning (bge-m3 and Chroma) and by shared words (BM25). A LangGraph flow passes the 8 closest rules to the model. Code then checks that every rule code and every number in the answer appears in those rules; an answer that fails is not shown. You can also choose Claude with your own key, in which case the question text goes to Anthropic. That path has not been tried against the real API yet.
-
-**Measurement:** we wrote the questions ourselves, before running any search. 24 were used for tuning. The numbers below come from the other 60, of which 18 have no answer in the catalogue.
-
-| Search (42 questions) | Hit@5 | MRR |
-|---|---|---|
-| Meaning only | 0.929 | 0.809 |
-| BM25 only | 0.929 | 0.808 |
-| Combined (in use) | 0.905 | 0.806 |
-
-| Answers (gemma4:e4b, local) | Result |
-|---|---|
-| Answer rests on the right rule | 41/42 |
-| Unanswerable question refused | 18/18 |
-| Invented rule codes shown | 0/58 |
-| Median time per question (laptop, CPU only) | 13.7 s |
-| API cost per question | 0 |
-
-**Weak points:** combined search did not beat either single method here; the gap is one question, so this sample cannot say which is better. All 42 answers were compared with the rule text: 3 cite the right rule but distort it (one presents a request the company must answer in 30 days as the regulator's job), and 1 answers from the wrong topic. The AI tool used in development did that comparison, not a lawyer. The code check catches invented sources, not this kind of error, which is why the rule text itself is shown under every answer. Details: [`rag/olcum`](rag/olcum).
 
 ## Limits
 

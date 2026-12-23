@@ -803,3 +803,20 @@ p + h3, p + h4, ul + h3, ul + h4 { margin-block-start: 1.1em; }
   .split-bar i + i { animation-delay: .75s; }
 }
 @keyframes hat-ac { from { transform: scaleX(0); } }
+
+/* Ana sayfa: Kurala sor tanıtımı */
+.ks { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 24px 40px; }
+.ks-giris { margin: 0; font-size: 1.06rem; line-height: 1.55; max-inline-size: 58ch; }
+.ks-ornek { margin-block-start: 18px; padding: 14px 16px; background: var(--well); border-radius: var(--radius-sm); }
+.ks-ornek p { margin: 0 0 6px; color: var(--ink-soft); }
+.ks-ornek p:last-child { margin: 0; font-size: 0.8125rem; }
+.ks-ornek b { color: var(--ink); }
+.ks-ornek code { font-size: 0.8rem; color: var(--acc); white-space: nowrap; }
+.ks-adim { margin: 0; padding-inline-start: 1.4em; display: grid; gap: 12px; align-content: start; color: var(--ink-soft); line-height: 1.5; }
+.ks-adim b { color: var(--ink); }
+.ks-sayi { display: flex; flex-wrap: wrap; gap: 14px 48px; margin: 24px 0 0; padding-block-start: 18px; border-block-start: 1px solid var(--line); }
+.ks-sayi div { display: flex; flex-direction: column-reverse; }
+.ks-sayi dt { font-size: 0.8125rem; color: var(--mute); }
+.ks-sayi dd { margin: 0; font-family: var(--font-serif); font-size: 1.9rem; font-weight: 600; font-variant-numeric: tabular-nums lining-nums; }
+.ks-alt { display: flex; flex-wrap: wrap; gap: 10px 12px; align-items: center; margin-block-start: 20px; }
+.ks-alt p { margin: 0; flex: 1 1 320px; font-size: 0.8125rem; color: var(--mute); }

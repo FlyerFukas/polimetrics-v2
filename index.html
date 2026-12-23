@@ -428,6 +428,41 @@
         <div class="b"><div class="cards" id="cards"></div></div>
       </section>
 
+      <section class="c s-12" id="kurala-sor">
+        <header>
+          <h2>Kurala sor: her cümlesinin kaynağı olan cevap</h2>
+          <span class="sub">Açık kaynak · Kendi bilgisayarında çalışır</span>
+        </header>
+        <div class="b">
+          <div class="ks">
+            <div>
+              <p class="ks-giris">Dil modelleri hukuk sorusuna kendinden emin cevap verir, dayandığı maddeyi de bazen uydurur. Burada model önce bulunan kuralları okuyup yazıyor, yazdığı her kaynağı ayrı bir program denetliyor.</p>
+              <div class="ks-ornek">
+                <p>Müşteri verilerimiz sızdı, kaç saat içinde kime bildirmeliyim?</p>
+                <p><b>Kişisel veri ihlali durumunda, Kurula en geç 72 saat içinde bildirim yapılmalıdır.</b> <code>kvkk-ihlal</code></p>
+                <p>Dayanak: 6698 sayılı Kanun m.12/5</p>
+              </div>
+            </div>
+            <ol class="ks-adim">
+              <li><b>Sor.</b> Soruyu günlük dille yazıyorsun.</li>
+              <li><b>Bul.</b> 143 kural hem anlama hem kelimeye göre aranıyor, en yakın 8 tanesi seçiliyor.</li>
+              <li><b>Yaz.</b> Bilgisayarındaki model yalnız bu 8 kurala dayanarak cevap yazıyor.</li>
+              <li><b>Denetle.</b> Kod, her kaynağın ve sayının o kurallarda geçtiğine bakıyor. Geçmiyorsa cevap gösterilmiyor.</li>
+            </ol>
+          </div>
+          <dl class="ks-sayi">
+            <div><dt>Uydurma kural kodu</dt><dd>0/58</dd></div>
+            <div><dt>Doğru kurala dayanan cevap</dt><dd>41/42</dd></div>
+            <div><dt>Cevabı olmayan soruyu reddetme</dt><dd>18/18</dd></div>
+          </dl>
+          <div class="ks-alt">
+            <a class="btn primary" href="https://github.com/FlyerFukas/polimetrics-v2/tree/main/rag">Kaynak kodunu aç</a>
+            <a class="btn" href="https://github.com/FlyerFukas/polimetrics-v2/blob/main/README.tr.md#kurala-sor-her-cümlesinin-kaynağı-olan-cevap">Nasıl kurulur, neyi yapamaz?</a>
+            <p>Kendi yazdığımız 60 soruyla ölçüldü. 42 cevabın 3'ü doğru kuralı gösterip anlamını bozdu, bu yüzden kuralın kendi metni her cevabın altında gösteriliyor.</p>
+          </div>
+        </div>
+      </section>
+
       <section class="c s-12" id="takvim">
         <header>
           <h2>Kritik tarihler (20 Aralık-20 Ocak)</h2>
