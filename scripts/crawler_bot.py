@@ -13,7 +13,7 @@ Kullanım modları:
 from __future__ import annotations
 
 import argparse
-from datetime import datetime
+from datetime import date, datetime, timedelta
 from email.utils import parsedate_to_datetime
 import hashlib
 import json
@@ -28,15 +28,65 @@ import httpx
 PROJECT_ROOT = pathlib.Path(__file__).resolve().parent.parent
 VERI_DIR = PROJECT_ROOT / "veri"
 
+# KVKK ve Rekabet Kurumu 26.12.2026 itibarıyla RSS yayınlamıyor (biri ana sayfaya yönleniyor,
+# öteki HTML döndürüyor); haberleri basın akışlarından geliyor.
 FREE_SOURCES: list[dict[str, str]] = [
-    {"ad": "KVKK", "bolge": "TR", "kaynak_turu": "resmi", "url": "https://www.kvkk.gov.tr/rss"},
-    {"ad": "Rekabet Kurumu", "bolge": "TR", "kaynak_turu": "resmi", "url": "https://www.rekabet.gov.tr/tr/Rss"},
     {"ad": "European Commission (Digital Strategy)", "bolge": "AB", "kaynak_turu": "resmi", "url": "https://digital-strategy.ec.europa.eu/en/rss.xml"},
     {"ad": "EDPB", "bolge": "AB", "kaynak_turu": "resmi", "url": "https://www.edpb.europa.eu/feed/news_en"},
-    {"ad": "Council of the EU", "bolge": "AB", "kaynak_turu": "resmi", "url": "https://www.consilium.europa.eu/en/press/press-releases/rss/"},
-    {"ad": "Anadolu Ajansı", "bolge": "TR", "kaynak_turu": "basin", "url": "https://www.aa.com.tr/tr/rss/default?cat=ekonomi"},
-    {"ad": "Euractiv", "bolge": "AB", "kaynak_turu": "basin", "url": "https://www.rapporteur.com/feed/"},
+    {"ad": "Council of the EU", "bolge": "AB", "kaynak_turu": "resmi", "url": "https://www.consilium.europa.eu/en/rss/pressreleases.ashx", "suz": True},
+    {"ad": "Anadolu Ajansı", "bolge": "TR", "kaynak_turu": "basin", "url": "https://www.aa.com.tr/tr/rss/default?cat=ekonomi", "suz": True},
+    {"ad": "Anadolu Ajansı", "bolge": "TR", "kaynak_turu": "basin", "url": "https://www.aa.com.tr/tr/rss/default?cat=guncel", "suz": True},
+    {"ad": "Euractiv", "bolge": "AB", "kaynak_turu": "basin", "url": "https://www.rapporteur.com/feed/", "suz": True},
 ]
+
+# Editör eliyle hazırlanan bölümlerin (ana dosya, seçki, Made in EU şeridi) dayandığı hafta.
+EDITOR_HAFTA = "2026-W51"
+
+# "suz" işaretli akışlar genel haber de verir; başlık ya da özette bunlardan biri yoksa kayıt alınmaz.
+ILGILI = re.compile(
+    r"\b(?:"
+    r"kanun\w*|yasa|yasas\w*|yasal\w*|yönetmeli\w*|tebli[ğg]\w*|mevzuat\w*|resm[iî] gazete|yürürlü\w*|"
+    r"rekabet (?:kurulu|kurumu)\w*|idari para ceza\w*|kvkk|kişisel veri\w*|bddk|spk|btk|epdk|masak|tbmm|"
+    r"vergi\w*|gümrük\w*|e-ticaret\w*|siber\w*|yapay zek[aâ]\w*|karbon\w*|emisyon\w*|ambalaj\w*|"
+    r"avrupa komisyonu\w*|avrupa parlamentosu\w*|made (?:in|with) europe|"
+    r"regulat\w*|directive|legislat\w*|law|laws|antitrust|gdpr|dsa|dma|data protection|privacy|cyber\w*|"
+    r"artificial intelligence|ai act|cbam|emissions|deforestation|packaging|tariffs?|made in eu\w*"
+    r")\b",
+    re.I,
+)
+
+
+def ilgili_mi(baslik: str, metin: str, suz: bool) -> bool:
+    return not suz or bool(ILGILI.search(f"{baslik} {metin}"))
+
+
+def hedef_hafta(bugun: date) -> tuple[str, str, str]:
+    """Dünün ISO haftası: pazartesi çalışması biten haftayı, diğer günler içinde olunanı toplar."""
+    dun = bugun - timedelta(days=1)
+    yil, no, gun = dun.isocalendar()
+    bas = dun - timedelta(days=gun - 1)
+    return f"{yil}-W{no:02d}", bas.isoformat(), (bas + timedelta(days=6)).isoformat()
+
+
+AYLAR = "Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık".split()
+MONTHS = "January February March April May June July August September October November December".split()
+
+
+def _aralik(bas: str, bitis: str, aylar: list[str]) -> str:
+    a, b = date.fromisoformat(bas), date.fromisoformat(bitis)
+    if (a.year, a.month) == (b.year, b.month):
+        return f"{a.day}-{b.day} {aylar[b.month - 1]} {b.year}"
+    ilk = f"{a.day} {aylar[a.month - 1]}" + (f" {a.year}" if a.year != b.year else "")
+    return f"{ilk} - {b.day} {aylar[b.month - 1]} {b.year}"
+
+
+def _hafta_oku(hafta: str) -> dict[str, Any]:
+    return json.loads((VERI_DIR / "hafta" / f"{hafta}.json").read_text(encoding="utf-8"))
+
+
+def _son_hafta() -> str:
+    idx = json.loads((VERI_DIR / "index.json").read_text(encoding="utf-8"))
+    return next((d["son_hafta"] for d in idx.get("veri_setleri", []) if "son_hafta" in d), EDITOR_HAFTA)
 
 
 def make_signal_id(url: str) -> str:
@@ -47,47 +97,73 @@ def make_signal_id(url: str) -> str:
 
 
 def sync_html_from_weekly_json(hafta: str | None = None) -> int:
-    """`veri/hafta/{hafta}.json` kayıtlarını `index.html` ve `en/index.html` içine gömer."""
-    idx = json.loads((VERI_DIR / "index.json").read_text(encoding="utf-8"))
-    active_week = hafta or next(
-        (d["son_hafta"] for d in idx.get("veri_setleri", []) if "son_hafta" in d),
-        "2026-W51",
-    )
-    weekly = json.loads((VERI_DIR / "hafta" / f"{active_week}.json").read_text(encoding="utf-8"))
+    """Haftalık JSON'u `index.html` ve `en/index.html` içine gömer, başlıktaki hafta ve tarihleri günceller.
+
+    Editör haftasının kayıtları da gömülür: seçki ve dosya bölümleri onlara bağlı.
+    """
+    active = hafta or _son_hafta()
+    weekly = _hafta_oku(active)
     embed_records: list[dict[str, Any]] = []
-    for rec in weekly.get("kayitlar", []):
-        item = dict(rec)
-        if item.get("asama") == "uclu_muzakere":
-            item["asama"] = "trilog"
-        embed_records.append(item)
+    for kod in dict.fromkeys([EDITOR_HAFTA, active]):
+        for rec in _hafta_oku(kod).get("kayitlar", []):
+            item = {**rec, "hafta": kod}
+            if item.get("asama") == "uclu_muzakere":
+                item["asama"] = "trilog"
+            embed_records.append(item)
 
-    json_blob = json.dumps(embed_records, ensure_ascii=False)
-    script_pattern = re.compile(
-        r'(<script id="data" type="application/json">)(.*?)(</script>)',
-        re.S,
-    )
+    # "</" kaçışı: akıştan gelen bir başlık script etiketini kapatamasın.
+    json_blob = json.dumps(embed_records, ensure_ascii=False).replace("</", "<\\/")
+    script_pattern = re.compile(r'<script id="data" type="application/json"[^>]*>(.*?)</script>', re.S)
+    yil, no = active.split("-W")
+    bas, bitis = weekly["donem"]["baslangic"], weekly["donem"]["bitis"]
+    bugun = date.today()
 
-    for rel in ("index.html", "en/index.html"):
+    for rel, aylar, degisimler in (
+        ("index.html", AYLAR, [
+            (r"<p>\d+\. hafta \([^)]*\)", "<p>{no}. hafta ({aralik})"),
+            (r"paneli, \d+\. hafta \([^)]*\)", "paneli, {no}. hafta ({aralik})"),
+            (r'(Son güncelleme: <strong class="num-tab">)[^<]*', r"\g<1>{bugun}"),
+            (r">Veri W\d+<", ">Veri W{no}<"),
+        ]),
+        ("en/index.html", MONTHS, [
+            (r"<p>Week \d+ \([^)]*\)", "<p>Week {no} ({aralik})"),
+            (r"dashboard, week \d+ \([^)]*\)", "dashboard, week {no} ({aralik})"),
+            (r'(Last updated: <strong class="num-tab">)[^<]*', r"\g<1>{bugun}"),
+            (r">Data W\d+<", ">Data W{no}<"),
+        ]),
+    ):
         html_file = PROJECT_ROOT / rel
         content = html_file.read_text(encoding="utf-8")
-        if "__EMBEDDED_RADAR_DATA__" in content:
-            updated = content.replace("__EMBEDDED_RADAR_DATA__", json_blob, 1)
-        else:
-            updated = script_pattern.sub(lambda m: f"{m.group(1)}{json_blob}{m.group(3)}", content, count=1)
-        html_file.write_text(updated, encoding="utf-8")
+        etiket = f'<script id="data" type="application/json" data-hafta="{active}">'
+        content = script_pattern.sub(lambda m: f"{etiket}{json_blob}</script>", content, count=1)
+        degerler = {
+            "no": int(no),
+            "aralik": _aralik(bas, bitis, aylar),
+            "bugun": f"{bugun.day} {aylar[bugun.month - 1]} {bugun.year}",
+        }
+        degisimler += [
+            (r"\(W\d+\)</title>", "(W{no})</title>"),
+            (r'/veri/hafta/\d{{4}}-W\d+\.json" style', f'/veri/hafta/{active}.json" style'),
+            (r"polimetrics-radar-\d{{4}}-W\d+", f"polimetrics-radar-{active}"),
+        ]
+        for desen, yeni in degisimler:
+            desen = desen.replace("{{", "{").replace("}}", "}")
+            content = re.sub(desen, yeni.format(**degerler), content, count=1)
+        html_file.write_text(content, encoding="utf-8")
 
     return len(embed_records)
 
 
 def _parse_date(raw: str | None) -> str:
+    """Tarih okunamazsa boş döner; tarihsiz haber bugünün haberi sayılmaz."""
     if not raw:
-        return datetime.now().strftime("%Y-%m-%d")
+        return ""
     if re.match(r"^\d{4}-\d{2}-\d{2}", raw.strip()):
         return raw.strip()[:10]
     try:
         return parsedate_to_datetime(raw.strip()).strftime("%Y-%m-%d")
     except Exception:
-        return datetime.now().strftime("%Y-%m-%d")
+        return ""
 
 
 def _heuristic_classify(item: dict[str, str]) -> dict[str, Any]:
@@ -109,75 +185,94 @@ def _heuristic_classify(item: dict[str, str]) -> dict[str, Any]:
     }
 
 
-def collect_free_feeds(provider: str = "rule_fallback", model: str | None = None) -> tuple[int, list[dict[str, str]]]:
-    """Açık RSS akışlarını tarar, mevcut hafta kayıtlarıyla birleştirir ve erişim hatalarını raporlar."""
-    idx = json.loads((VERI_DIR / "index.json").read_text(encoding="utf-8"))
-    active_week = next((d["son_hafta"] for d in idx.get("veri_setleri", []) if "son_hafta" in d), "2026-W51")
-    week_path = VERI_DIR / "hafta" / f"{active_week}.json"
-    weekly = json.loads(week_path.read_text(encoding="utf-8"))
-    existing_ids = {r["id"] for r in weekly.get("kayitlar", [])}
+def collect_free_feeds(
+    provider: str = "rule_fallback", model: str | None = None, bugun: date | None = None
+) -> tuple[int, list[dict[str, str]]]:
+    """Açık RSS akışlarından hedef haftanın ilgili kayıtlarını toplar ve erişim hatalarını raporlar."""
+    hafta, bas, bitis = hedef_hafta(bugun or date.today())
+    week_path = VERI_DIR / "hafta" / f"{hafta}.json"
+    if week_path.exists():
+        weekly = _hafta_oku(hafta)
+    else:
+        weekly = {**_hafta_oku(_son_hafta()), "hafta": hafta, "donem": {"baslangic": bas, "bitis": bitis}, "kayitlar": []}
+        weekly["aciklama"] = (
+            "Polimetrics'in Türkiye ve AB'den topladığı regülasyon sinyalleri. Başlık, kaynak, tarih ve bağlantı "
+            "kaynaktan mekanik olarak alınmıştır. 'ozet' alanı '[Editör onayı bekleniyor]' ile başlayan kayıtlar "
+            "henüz editör onayından geçmemiştir. 'kaynak_turu: basin' kayıtları resmî teyit içermez."
+        )
+    existing_ids = {
+        r["id"] for p in (VERI_DIR / "hafta").glob("*.json")
+        for r in json.loads(p.read_text(encoding="utf-8")).get("kayitlar", [])
+    }
     status_log: list[dict[str, str]] = []
     added = 0
 
-    with httpx.Client(timeout=12.0, follow_redirects=True, headers={"User-Agent": "PolimetricsBot/2.0"}) as client:
+    with httpx.Client(timeout=25.0, follow_redirects=True, headers={"User-Agent": "PolimetricsBot/2.0"}) as client:
         for src in FREE_SOURCES:
             stamp = datetime.now().strftime("%d %b %H.%M")
             try:
                 resp = client.get(src["url"])
             except httpx.HTTPError:
-                status_log.append({"zaman": stamp, "kaynak": src["ad"], "sorun": "HTTP zaman aşımı"})
+                status_log.append({"zaman": stamp, "kaynak": src["ad"], "sorun": "Bağlantı hatası"})
                 continue
 
-            if resp.status_code >= 400 or "captcha" in resp.text[:1500].lower():
+            if resp.status_code >= 400:
                 issue = "CAPTCHA / 403" if resp.status_code == 403 else str(resp.status_code)
                 status_log.append({"zaman": stamp, "kaynak": src["ad"], "sorun": issue})
                 continue
 
             try:
-                root = ET.fromstring(resp.text.strip())
+                root = ET.fromstring(resp.content)
             except ET.ParseError:
                 status_log.append({"zaman": stamp, "kaynak": src["ad"], "sorun": "Geçersiz XML"})
                 continue
 
-            for item_el in root.findall(".//item")[:10]:
+            for item_el in root.findall(".//item"):
                 title = (item_el.findtext("title") or "").strip()
                 link = (item_el.findtext("link") or "").strip()
-                if not title or not link:
+                if not title or not link.startswith(("http://", "https://")):
                     continue
                 sig_id = make_signal_id(link)
                 if sig_id in existing_ids:
                     continue
+                # Konsey akışı tarihi pubDate yerine Atom alanında verir.
+                tarih = _parse_date(item_el.findtext("pubDate") or item_el.findtext("{http://www.w3.org/2005/Atom}updated"))
+                metin = re.sub(r"<[^>]+>", " ", item_el.findtext("description") or "").strip()
+                if not bas <= tarih <= bitis or not ilgili_mi(title, metin, src.get("suz", False)):
+                    continue
                 raw_item = {
                     "id": sig_id,
-                    "yayin_tarihi": _parse_date(item_el.findtext("pubDate")),
+                    "yayin_tarihi": tarih,
                     "bolge": src["bolge"],
                     "kaynak_turu": src["kaynak_turu"],
                     "kaynak": src["ad"],
                     "baslik": title,
                     "url": link,
-                    "ham_metin": re.sub(r"<[^>]+>", " ", item_el.findtext("description") or "").strip(),
+                    "ham_metin": metin,
                 }
                 labels = _classify_with_llm(client, provider, model, raw_item)
-                weekly["kayitlar"].append(
-                    {
-                        "id": sig_id,
-                        "yayin_tarihi": raw_item["yayin_tarihi"],
-                        "bolge": raw_item["bolge"],
-                        "kaynak_turu": raw_item["kaynak_turu"],
-                        "kaynak": raw_item["kaynak"],
-                        "baslik": raw_item["baslik"],
-                        "url": raw_item["url"],
-                        **labels,
-                    }
-                )
+                weekly["kayitlar"].append({**{k: v for k, v in raw_item.items() if k != "ham_metin"}, **labels})
                 existing_ids.add(sig_id)
                 added += 1
 
     if added > 0:
         week_path.write_text(json.dumps(weekly, ensure_ascii=False, indent=1), encoding="utf-8")
-        sync_html_from_weekly_json(active_week)
+        if hafta >= _son_hafta():
+            _dizini_guncelle(hafta)
+        sync_html_from_weekly_json()
 
     return added, status_log
+
+
+def _dizini_guncelle(hafta: str) -> None:
+    yol = VERI_DIR / "index.json"
+    idx = json.loads(yol.read_text(encoding="utf-8"))
+    idx["guncelleme"] = date.today().isoformat()
+    for d in idx["veri_setleri"]:
+        if "son_hafta" in d:
+            d["son_hafta"] = hafta
+            d["url"] = f"{idx['site']}/veri/hafta/{hafta}.json"
+    yol.write_text(json.dumps(idx, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
 def _classify_with_llm(

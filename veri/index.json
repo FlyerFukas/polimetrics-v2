@@ -1,13 +1,13 @@
 {
  "site": "https://polimetrics.vercel.app",
- "guncelleme": "2026-12-21",
+ "guncelleme": "2026-12-26",
  "aciklama": "Polimetrics açık veri dizini. Tüm dosyalar JSON, UTF-8; başka sitelerden okunabilir (CORS açık).",
  "veri_setleri": [
   {
    "ad": "Haftalık radar",
-   "url": "https://polimetrics.vercel.app/veri/hafta/2026-W51.json",
+   "url": "https://polimetrics.vercel.app/veri/hafta/2026-W52.json",
    "sayfa": "https://polimetrics.vercel.app/",
-   "son_hafta": "2026-W51"
+   "son_hafta": "2026-W52"
   },
   {
    "ad": "Yükümlülük kataloğu ve örnek profiller",

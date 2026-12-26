@@ -61,7 +61,7 @@ async def mcp_post(request: Request) -> Response:
         if tname == "veri_dizini":
             data = json.loads((VERI / "index.json").read_text(encoding="utf-8"))
         elif tname == "haftalik_radar":
-            hafta = args.get("hafta") or "2026-W51"
+            hafta = args.get("hafta") or json.loads((VERI / "index.json").read_text(encoding="utf-8"))["veri_setleri"][0]["son_hafta"]
             data = json.loads((VERI / "hafta" / f"{hafta}.json").read_text(encoding="utf-8"))
         elif tname in {"yukumluluk_sablonlari", "ornek_profiller", "eslestirme_kurali"}:
             fn = "profil.en.json" if args.get("dil") == "en" else "profil.json"
