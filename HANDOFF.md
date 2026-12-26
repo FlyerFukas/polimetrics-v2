@@ -1,5 +1,15 @@
 # HANDOFF
 
+## 26 Aralık 2026: radar botu düzeltildi (yayında, dc9419e)
+
+Yapılan: hafta ilerliyor (dünün ISO haftası; pazartesi biten haftayı toplar), sayfa başlığı ve tarihler veriden yazılıyor, genel haber akışlarına konu süzgeci, AB Konseyi için çalışan akış (.../rss/pressreleases.ashx), tarihi okunamayan haber alınmıyor. 52. hafta 15 kayıtla yayında. Ana dosya, seçki ve Made in EU şeridi elle hazırlandığı için "51. hafta" etiketiyle duruyor.
+
+Doğrulanan: testler 19/19, TR ve EN sayfa tarayıcıda 1280 ve 390 px, Actions elle tetiklendi (başarılı, 0 yeni kayıt).
+
+Açık: KVKK ve Rekabet Kurumu RSS yayınlamıyor (haberleri basından geliyor). Gemini anahtarı yok, özetler kural tabanlı ve "Editör onayı bekleniyor" işaretli. Kritik tarih tablosu ve "5 yürürlük 1 Ocak'ta" yazısı elle yazılı, eskiyecek.
+
+Dosyalar: scripts/crawler_bot.py, tests/test_bot.py, .github/workflows/free-radar-bot.yml.
+
 ## 26 Aralık 2026: canlıya /kurala-sor/ sayfası eklendi (yayında, 43ae4dd)
 
 Sunuculu RAG nasıl olurdu: ölçümden 5 örnek cevap, akış, yerel/sunucu kıyası, gerekenler, bilinen hatalar. Menüde ve ana sayfa tanıtımında bağlantı var. İngilizce sayfa yok. Yalnız bu iş origin/main ye gitti; /sor ve RAG düzeltme commitleri rag/kaynakli-cevap dalında yerel duruyor. Sayfadaki 16 GB bellek tahmin, ölçülmedi.
