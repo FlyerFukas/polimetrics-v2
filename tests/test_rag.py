@@ -164,3 +164,9 @@ def test_cumleye_sizan_kod_kodlar_alanina_tasinir():
     from rag.dogrula import Iddia
 
     assert _temizle(Iddia(metin="Kayıt zorunludur. [gida-5996]", kodlar=[])) == {"metin": "Kayıt zorunludur.", "kodlar": ["gida-5996"]}
+
+
+def test_istem_kurum_ve_sart_gondermez():
+    b = c.Bulgu(B["kvkk-basvuru"], 1.0, 0.9)
+    govde = c.istem("soru", [b], [])[1][1]
+    assert "Kişisel Verileri Koruma Kurumu" not in govde and "kime_uygulanir" not in govde

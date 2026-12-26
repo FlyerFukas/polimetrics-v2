@@ -1,0 +1,878 @@
+{
+ "model": "gemma4:e4b",
+ "ozet": {
+  "soru": 30,
+  "cevabi_olan": 25,
+  "cevabi_olmayan": 5,
+  "dogru_kurala_dayanan_cevap": "23/25",
+  "cevabi_varken_yok_dedi": "2/25",
+  "dogru_reddetme": "4/5",
+  "gosterilen_atif": 30,
+  "gosterilen_uydurma_atif": 0,
+  "denetimin_ilk_denemede_yakaladigi": 0,
+  "denetimden_gecemeyen": 0,
+  "medyan_sn": 14.0,
+  "en_uzun_sn": 64.86,
+  "soru_basina_usd": 0.0
+ },
+ "satirlar": [
+  {
+   "no": "kapsam-01",
+   "bolum": "kapsam",
+   "soru": "Markette sattığım ürünlerin raflarına fiyat yazmak mecburi mi?",
+   "beklenen": [
+    "fiyat-etiket"
+   ],
+   "durum": "cevap",
+   "cevap": [
+    "Perakende satışa sunulan malların üzerine veya yakınına fiyat etiketi konulması zorunludur."
+   ],
+   "kodlar": [
+    "fiyat-etiket"
+   ],
+   "getirilen": [
+    "fiyat-etiket",
+    "eh-tarife-onay",
+    "tutun-kodlama",
+    "ttk-unvan",
+    "ttk-defter",
+    "titck",
+    "tutun-yasal-uyari",
+    "tutun-stok-raporlama"
+   ],
+   "deneme": 1,
+   "sure_sn": 64.86,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "kapsam-02",
+   "bolum": "kapsam",
+   "soru": "Personelime ne kadar fazla mesai yaptırabilirim, bir üst sınır var mı?",
+   "beklenen": [
+    "fazla-mesai"
+   ],
+   "durum": "cevap",
+   "cevap": [
+    "Fazla çalışma yılda 270 saati aşamaz.",
+    "Fazla çalışma için onay alınmalı ve zamlı ücret veya serbest zaman uygulanmalıdır."
+   ],
+   "kodlar": [
+    "fazla-mesai"
+   ],
+   "getirilen": [
+    "fazla-mesai",
+    "engelli-kota",
+    "kidem",
+    "isg-kurul",
+    "rk-birlesme",
+    "yillik-izin",
+    "ttk-mudur",
+    "bes-otomatik"
+   ],
+   "deneme": 1,
+   "sure_sn": 13.13,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "kapsam-03",
+   "bolum": "kapsam",
+   "soru": "İşçimiz makinede elini kesti, nereye ne zaman haber vermeliyiz?",
+   "beklenen": [
+    "is-kazasi"
+   ],
+   "durum": "cevap",
+   "cevap": [
+    "İş kazası üç iş günü içinde SGK’ya bildirilmelidir.",
+    "İş kazası ve meslek hastalığı ayrıca ÇSGB’ye bildirilmelidir."
+   ],
+   "kodlar": [
+    "is-kazasi"
+   ],
+   "getirilen": [
+    "is-kazasi",
+    "kvkk-ihlal",
+    "tutun-proje-tadilat",
+    "eh-sebeke-guvenlik",
+    "sg-olay-bildirim",
+    "tutun-kodlama",
+    "kidem",
+    "isyeri-vergi"
+   ],
+   "deneme": 1,
+   "sure_sn": 16.66,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "kapsam-04",
+   "bolum": "kapsam",
+   "soru": "Yeni eleman yarın başlıyor, sigortasını ne zaman yapmalıyım?",
+   "beklenen": [
+    "ise-giris"
+   ],
+   "durum": "cevap",
+   "cevap": [
+    "Sigortalı, işe başlamadan önce (inşaat/tarımda kanuni istisnalar saklı) işe girişle bildirilmelidir."
+   ],
+   "kodlar": [
+    "ise-giris"
+   ],
+   "getirilen": [
+    "sgk-prim",
+    "ise-giris",
+    "issizlik-prim",
+    "ttk-as-sermaye",
+    "e-defter",
+    "seddk",
+    "saglik-gozetim",
+    "kidem"
+   ],
+   "deneme": 1,
+   "sure_sn": 13.18,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "kapsam-05",
+   "bolum": "kapsam",
+   "soru": "Anonim şirketiz, resmi tebligatlar için elektronik adres almak şart mı?",
+   "beklenen": [
+    "uets"
+   ],
+   "durum": "cevap",
+   "cevap": [
+    "Anonim şirketler, UETS adresi almak ve tebligatı bu adresten takip etmek zorundadır."
+   ],
+   "kodlar": [
+    "uets"
+   ],
+   "getirilen": [
+    "uets",
+    "kvk-beyan",
+    "ttk-faaliyet-raporu",
+    "ttk-pay-defteri",
+    "ttk-mersis",
+    "verbis-ozel",
+    "ttk-website",
+    "e-irsaliye"
+   ],
+   "deneme": 1,
+   "sure_sn": 13.32,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "kapsam-06",
+   "bolum": "kapsam",
+   "soru": "Bir rakiple oturup satış fiyatlarımızı birlikte belirlesek sorun olur mu?",
+   "beklenen": [
+    "rk-4"
+   ],
+   "durum": "cevap",
+   "cevap": [
+    "Teşebbüsler arasında rekabeti doğrudan veya dolaylı olarak engelleyen anlaşma ve uyumlu eylemler hukuka aykırıdır."
+   ],
+   "kodlar": [
+    "rk-4"
+   ],
+   "getirilen": [
+    "rk-4",
+    "fiyat-etiket",
+    "tutun-teshir",
+    "6563-haksiz",
+    "ttk-ltd-sermaye",
+    "tutun-otv",
+    "tkhk-garanti",
+    "rk-birlesme"
+   ],
+   "deneme": 1,
+   "sure_sn": 15.14,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "kapsam-07",
+   "bolum": "kapsam",
+   "soru": "Dernek değil kooperatif kurduk, organları oluşturup tescil ettirmemiz gerekiyor mu?",
+   "beklenen": [
+    "koop-1163"
+   ],
+   "durum": "cevap",
+   "cevap": [
+    "Kooperatif, 1163 sayılı Kanun uyarınca zorunlu organlarını kurmalı ve sicile tescil ettirmelidir."
+   ],
+   "kodlar": [
+    "koop-1163"
+   ],
+   "getirilen": [
+    "koop-1163",
+    "ttk-sicil",
+    "gida-5996",
+    "ttk-defter",
+    "spk-araci",
+    "rk-birlesme",
+    "verbis-ozel",
+    "ced"
+   ],
+   "deneme": 1,
+   "sure_sn": 14.51,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "kapsam-08",
+   "bolum": "kapsam",
+   "soru": "Müşterilere kampanya mesajı atacağım, önceden izin almam gerekiyor mu?",
+   "beklenen": [
+    "ticari-elektronik"
+   ],
+   "durum": "cevap",
+   "cevap": [
+    "Tüketiciye ticari elektronik ileti, kural olarak önceden alınmış onay ile gönderilmelidir."
+   ],
+   "kodlar": [
+    "ticari-elektronik"
+   ],
+   "getirilen": [
+    "kvkk-aydinlatma",
+    "ticari-elektronik",
+    "btk-5809",
+    "spk-araci",
+    "6493-odeme",
+    "eh-yetkilendirme-bildirim",
+    "eh-abonelik-sozlesme",
+    "titck"
+   ],
+   "deneme": 1,
+   "sure_sn": 16.02,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "kapsam-09",
+   "bolum": "kapsam",
+   "soru": "Verileri Amerika'daki bir sunucuda saklayabilir miyiz?",
+   "beklenen": [
+    "kvkk-aktarim"
+   ],
+   "durum": "cevap",
+   "cevap": [
+    "Yurt dışına veri aktarımı ancak m.9’daki yollardan biriyle (yeterlilik, uygun güvence, istisna) yapılır."
+   ],
+   "kodlar": [
+    "kvkk-aktarim"
+   ],
+   "getirilen": [
+    "eh-trafik-konum",
+    "kvkk-aktarim",
+    "kvkk-envanter",
+    "eh-sebeke-guvenlik",
+    "kvkk-ozel",
+    "kvkk-silme",
+    "kvkk-12",
+    "5651-log"
+   ],
+   "deneme": 1,
+   "sure_sn": 14.82,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "kapsam-10",
+   "bolum": "kapsam",
+   "soru": "Lokanta açıyoruz, gıda için bir yere kayıt yaptırmamız lazım mı?",
+   "beklenen": [
+    "gida-5996"
+   ],
+   "durum": "cevap",
+   "cevap": [
+    "Gıda işletmeleri kayıt veya onay almak zorundadır."
+   ],
+   "kodlar": [
+    "gida-5996"
+   ],
+   "getirilen": [
+    "gida-5996",
+    "verbis",
+    "verbis-ozel",
+    "titck",
+    "isyeri-vergi",
+    "vuk-defter",
+    "etbis",
+    "ttk-defter"
+   ],
+   "deneme": 1,
+   "sure_sn": 13.79,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "kapsam-11",
+   "bolum": "kapsam",
+   "soru": "Kiraladığımız dükkandan taşındık, vergi dairesine haber vermeli miyiz?",
+   "beklenen": [
+    "isyeri-vergi"
+   ],
+   "durum": "cevap",
+   "cevap": [
+    "İşe başlama, adres ve faaliyet değişiklikleri vergi dairesine bildirilir."
+   ],
+   "kodlar": [
+    "isyeri-vergi"
+   ],
+   "getirilen": [
+    "isyeri-vergi",
+    "is-kazasi",
+    "tutun-proje-tadilat",
+    "kvk-beyan",
+    "muhtasar",
+    "kidem",
+    "ttk-mersis",
+    "rk-birlesme"
+   ],
+   "deneme": 1,
+   "sure_sn": 12.18,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "kapsam-12",
+   "bolum": "kapsam",
+   "soru": "Forum sitesi işletiyorum, kullanıcıların yazdıklarını tek tek kontrol etmek zorunda mıyım?",
+   "beklenen": [
+    "5651-yer"
+   ],
+   "durum": "cevap",
+   "cevap": [
+    "Yer sağlayıcı, yer sağladığı içeriği kontrol etmekle yükümlü değildir.",
+    "Ancak, hukuka aykırılığı bildirilen içeriğe erişimi kesmeli ve bilgileri saklamalısın."
+   ],
+   "kodlar": [
+    "5651-yer"
+   ],
+   "getirilen": [
+    "5651-yer",
+    "masak-uyum",
+    "bddk-uyum",
+    "tutun-denetim-erisim",
+    "sg-denetim-bilgi",
+    "kvkk-riza",
+    "ttk-website",
+    "bagimsiz-denetim"
+   ],
+   "deneme": 1,
+   "sure_sn": 20.35,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "kapsam-13",
+   "bolum": "kapsam",
+   "soru": "Sosyal medya uygulamamızda mahkeme kaldırma kararı gelirse ne yapmalıyız?",
+   "beklenen": [
+    "internet-icerik-kaldirma",
+    "5651-yer"
+   ],
+   "durum": "yok",
+   "cevap": [],
+   "kodlar": [],
+   "getirilen": [
+    "internet-icerik-kaldirma",
+    "5651-yer",
+    "ttk-ltd-sermaye",
+    "eh-sebeke-guvenlik",
+    "spk-kap",
+    "ttk-genel-kurul",
+    "eh-trafik-konum",
+    "eh-abonelik-sozlesme"
+   ],
+   "deneme": 0,
+   "sure_sn": 0.48,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "kapsam-14",
+   "bolum": "kapsam",
+   "soru": "Tütün fabrikası kurmak istiyoruz, önce hangi belgeyi almamız gerekiyor?",
+   "beklenen": [
+    "tutun-tesis-kurma",
+    "tutun-asgari-kapasite"
+   ],
+   "durum": "cevap",
+   "cevap": [
+    "Türkiye'de tütün mamulleri üretim tesisi kurulabilmesi için Bakanlıktan Tesis Kurma Uygunluk Belgesi alınması zorunludur.",
+    "Bu belge verildikten sonra, tesis kurulumu tamamlandıktan sonra üretime başlanabilmesi için Bakanlıktan Üretim ve Faaliyet Uygunluk Belgesi alınması zorunludur.",
+    "Tesis Kurma Uygunluk Belgesi, veriliş tarihinden itibaren on sekiz ay geçerlidir.",
+    "Tesis Kurma aşamasında verilen teminat, Üretim ve Faaliyet Uygunluk Belgesi alınması aşamasında güncellenerek devam ettirilir."
+   ],
+   "kodlar": [
+    "tutun-tesis-kurma",
+    "tutun-uretim-faaliyet",
+    "tutun-teminat"
+   ],
+   "getirilen": [
+    "tutun-piyasaya-arz-uygunluk",
+    "tutun-tesis-kurma",
+    "tutun-ithalat-uygunluk",
+    "ced",
+    "tutun-ticaret-yetki",
+    "tutun-denetim-erisim",
+    "tutun-teminat",
+    "tutun-uretim-faaliyet"
+   ],
+   "deneme": 1,
+   "sure_sn": 34.05,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "kapsam-15",
+   "bolum": "kapsam",
+   "soru": "Sattığımız çamaşır makinesi için garanti belgesi vermek zorunda mıyız?",
+   "beklenen": [
+    "tkhk-garanti"
+   ],
+   "durum": "yok",
+   "cevap": [],
+   "kodlar": [],
+   "getirilen": [
+    "tkhk-garanti",
+    "tutun-stok-raporlama",
+    "tutun-piyasaya-arz-uygunluk",
+    "tutun-proje-tadilat",
+    "ucret-bordro",
+    "e-irsaliye",
+    "tutun-tesis-kurma",
+    "tutun-kodlama"
+   ],
+   "deneme": 1,
+   "sure_sn": 10.53,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "kapsam-16",
+   "bolum": "kapsam",
+   "soru": "Personelin maaşından vergiyi ve sigorta bildirimini hangi beyanla veriyoruz?",
+   "beklenen": [
+    "muhtasar"
+   ],
+   "durum": "cevap",
+   "cevap": [
+    "Ücret ve vergisi tevkif suretiyle alınan kazançlar ile SGK prim bildirimi MPHB ile verilmelidir."
+   ],
+   "kodlar": [
+    "muhtasar"
+   ],
+   "getirilen": [
+    "kvk-beyan",
+    "muhtasar",
+    "ucret-bordro",
+    "is-kazasi",
+    "issizlik-prim",
+    "gvk-beyan",
+    "sgk-prim",
+    "kdv-beyan"
+   ],
+   "deneme": 1,
+   "sure_sn": 12.47,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "kapsam-17",
+   "bolum": "kapsam",
+   "soru": "Elektrik satışı yapmak istiyoruz, lisans gerekiyor mu?",
+   "beklenen": [
+    "epdk"
+   ],
+   "durum": "cevap",
+   "cevap": [
+    "Üretim, dağıtım, tedarik ve toptan satış faaliyetleri EPDK lisansına tabidir."
+   ],
+   "kodlar": [
+    "epdk"
+   ],
+   "getirilen": [
+    "epdk",
+    "eh-yetkilendirme-bildirim",
+    "tutun-tesis-kurma",
+    "seddk",
+    "spk-araci",
+    "ced",
+    "btk-5809",
+    "sg-tedarik-guvenlik"
+   ],
+   "deneme": 1,
+   "sure_sn": 12.93,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "kapsam-18",
+   "bolum": "kapsam",
+   "soru": "Şirketimiz hangi kişisel verileri ne için tuttuğunu yazılı bir listede göstermeli mi?",
+   "beklenen": [
+    "kvkk-envanter"
+   ],
+   "durum": "cevap",
+   "cevap": [
+    "Veri kategorileri, amaç, alıcı, saklama ve yurt dışı aktarım envanterde tutulmalıdır."
+   ],
+   "kodlar": [
+    "kvkk-envanter"
+   ],
+   "getirilen": [
+    "verbis",
+    "kvkk-envanter",
+    "ttk-faaliyet-raporu",
+    "kvkk-aydinlatma",
+    "kvkk-12",
+    "verbis-ozel",
+    "ttk-unvan",
+    "spk-kap"
+   ],
+   "deneme": 1,
+   "sure_sn": 13.51,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "kapsam-19",
+   "bolum": "kapsam",
+   "soru": "12 kişilik bir ofisiz, engelli personel çalıştırmak zorunda mıyız?",
+   "beklenen": [
+    "engelli-kota"
+   ],
+   "durum": "cevap",
+   "cevap": [
+    "50 veya daha fazla işçi çalıştıran özel sektör işyerleri %3 oranında engelli işçi çalıştırmak zorundadır."
+   ],
+   "kodlar": [
+    "engelli-kota"
+   ],
+   "getirilen": [
+    "engelli-kota",
+    "isg-kurul",
+    "isyeri-hekimi",
+    "isg-egitim",
+    "verbis",
+    "yillik-izin",
+    "ise-giris",
+    "bes-otomatik"
+   ],
+   "deneme": 1,
+   "sure_sn": 14.17,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "kapsam-20",
+   "bolum": "kapsam",
+   "soru": "Küçük bir şirketiz, e-fatura kullanmak zorunda mıyız?",
+   "beklenen": [
+    "e-fatura"
+   ],
+   "durum": "cevap",
+   "cevap": [
+    "GİB’in belirlediği ciro ve sektör eşiklerini aşan mükellefler e-Fatura’ya geçmek zorundadır.",
+    "Alıcı da e-Fatura kapsamındaysa e-fatura kesilmelidir.",
+    "İnternet üzerinden mal ve hizmet satışı yapanlar, tebliğdeki eşiklere bakılmaksızın e-Fatura kapsamına alınabilir."
+   ],
+   "kodlar": [
+    "e-fatura",
+    "e-fatura-eticaret"
+   ],
+   "getirilen": [
+    "e-arsiv",
+    "e-irsaliye",
+    "e-fatura-eticaret",
+    "sg-olay-bildirim",
+    "e-defter",
+    "e-fatura",
+    "ttk-website",
+    "kvk-beyan"
+   ],
+   "deneme": 1,
+   "sure_sn": 22.38,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "kapsam-21",
+   "bolum": "kapsam",
+   "soru": "Veri sorumluları siciline kaydolmamız gerekiyor mu?",
+   "beklenen": [
+    "verbis",
+    "verbis-ozel"
+   ],
+   "durum": "cevap",
+   "cevap": [
+    "Eşikleri aşan veya özel nitelikli/konum verisi işleyen veri sorumluları Veri Sorumluları Siciline kaydolmalıdır.",
+    "Özel nitelikli kişisel veri işleyenler, çalışan/ciro eşiğine bakılmaksızın sicile kaydolmalıdır."
+   ],
+   "kodlar": [
+    "verbis",
+    "verbis-ozel"
+   ],
+   "getirilen": [
+    "verbis",
+    "verbis-ozel",
+    "etbis",
+    "ttk-sicil",
+    "eh-sebeke-guvenlik",
+    "kvkk-aktarim",
+    "kvkk-isleyen",
+    "ttk-defter"
+   ],
+   "deneme": 1,
+   "sure_sn": 18.78,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "kapsam-22",
+   "bolum": "kapsam",
+   "soru": "Abonemiz numarasını rakip operatöre taşımak istiyor, engelleyebilir miyiz?",
+   "beklenen": [
+    "eh-numara-tasima"
+   ],
+   "durum": "cevap",
+   "cevap": [
+    "Abonenin numarasını başka işletmeciye taşıma talebi yönetmelikte öngörülen süre ve usulde karşılanmalıdır ve taşıma engellenemez."
+   ],
+   "kodlar": [
+    "eh-numara-tasima"
+   ],
+   "getirilen": [
+    "eh-numara-tasima",
+    "eh-erisim-arabaglanti",
+    "ticari-elektronik",
+    "kvkk-12",
+    "kvkk-ihlal",
+    "eh-abonelik-sozlesme",
+    "tutun-teshir",
+    "kvkk-aktarim"
+   ],
+   "deneme": 1,
+   "sure_sn": 14.65,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "kapsam-23",
+   "bolum": "kapsam",
+   "soru": "Yabancı bir mühendis işe alacağız, çalışma iznini nasıl alırız?",
+   "beklenen": [],
+   "durum": "yok",
+   "cevap": [],
+   "kodlar": [],
+   "getirilen": [
+    "sube-tescil",
+    "yillik-izin",
+    "ise-giris",
+    "ced",
+    "cevre-izin",
+    "fazla-mesai",
+    "tutun-uretim-faaliyet",
+    "isg-egitim"
+   ],
+   "deneme": 1,
+   "sure_sn": 7.93,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "kapsam-24",
+   "bolum": "kapsam",
+   "soru": "Markamızı tescil ettirmek için nereye başvuracağız?",
+   "beklenen": [],
+   "durum": "cevap",
+   "cevap": [
+    "Ticari işletme ve ticaret şirketleri, kanunda gösterilen hususları ticaret siciline tescil ettirir ve Türkiye Ticaret Sicili Gazetesi’nde ilan eder.",
+    "Türkiye’de şube açan yabancı şirket, şubeyi ticaret siciline tescil ettirir ve kanuni temsilci atar.",
+    "Şirket kuruluşu ve sonraki değişiklikler MERSİS üzerinden yürütülür; adres, sermaye, organ ve temsil bilgisi güncel tutulur."
+   ],
+   "kodlar": [
+    "ttk-sicil",
+    "sube-tescil",
+    "ttk-mersis"
+   ],
+   "getirilen": [
+    "ttk-sicil",
+    "koop-1163",
+    "tutun-marka-yazim",
+    "tutun-reklam-yasagi",
+    "sube-tescil",
+    "tutun-marka-yayilimi",
+    "ttk-mersis",
+    "seddk"
+   ],
+   "deneme": 1,
+   "sure_sn": 25.78,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "kapsam-25",
+   "bolum": "kapsam",
+   "soru": "Beş yıl çalışmış personel ayrılırsa kıdem tazminatı nasıl hesaplanır?",
+   "beklenen": [
+    "kidem"
+   ],
+   "durum": "cevap",
+   "cevap": [
+    "Kanuni fesih hallerinde kıdem ve ihbar hesaplanır.",
+    "Kıdem hesaplaması için bir yıllık kıdem şartı göz önünde bulundurulur.",
+    "Kıdem tazminatında 30 günlük tavan izlenir."
+   ],
+   "kodlar": [
+    "kidem"
+   ],
+   "getirilen": [
+    "kidem",
+    "yillik-izin",
+    "bes-otomatik",
+    "eh-idari-ucret",
+    "sgk-prim",
+    "fazla-mesai",
+    "issizlik-prim",
+    "is-sozlesmesi"
+   ],
+   "deneme": 1,
+   "sure_sn": 19.51,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "kapsam-26",
+   "bolum": "kapsam",
+   "soru": "Personelin yıllık ücretli izni kaç gün olmalı?",
+   "beklenen": [
+    "yillik-izin"
+   ],
+   "durum": "cevap",
+   "cevap": [
+    "Kıdeme bağlı olarak yıllık izin, 14 ile 26 gün arasında kullandırılmalıdır."
+   ],
+   "kodlar": [
+    "yillik-izin"
+   ],
+   "getirilen": [
+    "yillik-izin",
+    "fazla-mesai",
+    "sgk-prim",
+    "kidem",
+    "esit-davranma",
+    "eh-idari-ucret",
+    "is-kazasi",
+    "saglik-gozetim"
+   ],
+   "deneme": 1,
+   "sure_sn": 13.76,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "kapsam-27",
+   "bolum": "kapsam",
+   "soru": "Başka bir şirketi satın alırsak Rekabet Kurumundan izin almamız gerekir mi?",
+   "beklenen": [
+    "rk-birlesme"
+   ],
+   "durum": "cevap",
+   "cevap": [
+    "Belirli eşikleri aşan birleşme ve devralmalar, hukuki geçerlilik kazanabilmesi için Rekabet Kurumundan izin alınmasını gerektirir."
+   ],
+   "kodlar": [
+    "rk-birlesme"
+   ],
+   "getirilen": [
+    "rk-birlesme",
+    "ced",
+    "spk-araci",
+    "tutun-uretim-faaliyet",
+    "epdk",
+    "tutun-proje-tadilat",
+    "tutun-tesis-kurma",
+    "sg-tedarik-guvenlik"
+   ],
+   "deneme": 1,
+   "sure_sn": 14.72,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "kapsam-28",
+   "bolum": "kapsam",
+   "soru": "Dükkan açmak için belediyeden hangi ruhsatı almalıyız?",
+   "beklenen": [],
+   "durum": "yok",
+   "cevap": [],
+   "kodlar": [],
+   "getirilen": [
+    "tutun-uretim-faaliyet",
+    "tutun-tesis-kurma",
+    "epdk",
+    "eh-yetkilendirme-bildirim",
+    "ced",
+    "6493-odeme",
+    "spk-araci",
+    "gida-5996"
+   ],
+   "deneme": 1,
+   "sure_sn": 8.56,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "kapsam-29",
+   "bolum": "kapsam",
+   "soru": "İhracat yaparken gümrük beyannamesini kim doldurur?",
+   "beklenen": [],
+   "durum": "yok",
+   "cevap": [],
+   "kodlar": [],
+   "getirilen": [
+    "gvk-beyan",
+    "tutun-stok-raporlama",
+    "6563-bilgi",
+    "tutun-ithalat-uygunluk",
+    "e-irsaliye",
+    "ise-giris",
+    "kdv-beyan",
+    "tutun-teminat"
+   ],
+   "deneme": 1,
+   "sure_sn": 9.29,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  },
+  {
+   "no": "kapsam-30",
+   "bolum": "kapsam",
+   "soru": "Bu yıl asgari ücret ne kadar?",
+   "beklenen": [],
+   "durum": "yok",
+   "cevap": [],
+   "kodlar": [],
+   "getirilen": [
+    "eh-idari-ucret",
+    "kidem",
+    "eh-acil-cagri",
+    "ttk-as-sermaye",
+    "ttk-ltd-sermaye",
+    "tkhk-reklam",
+    "fazla-mesai",
+    "tutun-teminat"
+   ],
+   "deneme": 0,
+   "sure_sn": 0.38,
+   "usd": 0.0,
+   "denetim_sorunlari": []
+  }
+ ]
+}

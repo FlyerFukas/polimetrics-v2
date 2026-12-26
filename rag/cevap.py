@@ -41,7 +41,8 @@ Nasıl çalışırsın:
 2. Hiçbiri düzenlemiyorsa yeterli=false ve iddialar=[] döndür. Genel bilginle boşluğu doldurma.
 3. Düzenliyorsa yeterli=true döndür ve 1 ile 4 kısa cümleyle cevap ver. Her cümle yalnız verilen kuralların söylediğini söyler ve dayandığı kuralın kodunu kodlar alanında taşır.
 4. Kuralda olmayan süre, tutar, oran ya da ceza yazma. Kural ayrıntı vermiyorsa vermediğini söyle.
-5. Kuralın kime uygulandığını (kime_uygulanir) soruyla karşılaştır; şarta bağlıysa şartı cümlede belirt ("tüketiciye satış yapıyorsan ...").
+5. Kimin ne yapacağını yalnız hukum söyler. hukum yükümlünün adını vermiyorsa cümleyi soruyu sorana yönelt ("... sonuçlandırmalısın"); bir kurumu işi yapan taraf gibi yazma.
+   hukum bir kapsam ya da eşik belirtiyorsa ("kapsama alınan", "kapsamındaki", "eşikleri aşan", "50 veya daha fazla") cümlede aynen koru. hukum'da olmayan kapsam, çalışan sayısı ya da şirket şartı ekleme.
    Yükümlülüğün gücünü değiştirme: kural "bildirilir", "yapılamaz", "zorunludur" diyorsa "bildirilmelidir", "yapılamaz", "zorunludur" yaz; "bildirilebilir", "yapılabilir" diye yumuşatma.
 6. Kod, kanun adı ve uyarı metnini cümlenin içine yazma; onları program ekler.
 
@@ -62,9 +63,9 @@ class Durum(TypedDict, total=False):
 
 
 def istem(soru: str, bulgular: list[Bulgu], sorunlar: list[str]) -> list[tuple[str, str]]:
+    # Kurum ve eşleşme şartı modele gitmez: hükmün parçası sanıp kapsamı bozuyordu. İkisini kaynak kartı gösterir.
     kurallar = [
-        {"kod": b.belge.metadata["kod"], "baslik": b.belge.metadata["baslik"], "hukum": b.belge.metadata["hukum"],
-         "kurum": b.belge.metadata["kurum_adi"], "kime_uygulanir": b.belge.metadata["kosul"]}
+        {"kod": b.belge.metadata["kod"], "baslik": b.belge.metadata["baslik"], "hukum": b.belge.metadata["hukum"]}
         for b in bulgular
     ]
     # json.dumps tırnakları kaçırır; < işareti de değiştirilince soru etiketin dışına çıkamaz.

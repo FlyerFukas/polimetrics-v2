@@ -134,7 +134,7 @@ function kaynakKarti(k) {
   const h = el('h3', k.baslik); const [ad, renk] = ONCELIK[k.oncelik] || [k.oncelik, 'g'];
   h.append(el('span', ad, 'pill ' + renk)); a.append(h, el('p', k.hukum));
   const dl = el('dl');
-  for (const [t, d] of [['Dayanak', k.dayanak], ['Kurum', `${k.kurum_adi} (${k.kurum})`], ['Kime uygulanır', k.kosul], ['Kod', k.kod]]) dl.append(el('dt', t), el('dd', d));
+  for (const [t, d] of [['Dayanak', k.dayanak], ['İlgili kurum', `${k.kurum_adi} (${k.kurum})`], ['Haritada eşleşme şartı', k.kosul], ['Kod', k.kod]]) dl.append(el('dt', t), el('dd', d));
   a.append(dl); return a;
 }
 function goster(s) {

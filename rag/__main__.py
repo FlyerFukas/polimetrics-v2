@@ -37,7 +37,7 @@ def main() -> int:
     if kaynaklar:
         print("\nKaynaklar:" if s["durum"] == "cevap" else "\nEn yakın kurallar:")
         for k in kaynaklar:
-            print(f"  [{k['kod']}] {k['baslik']} | {k['kurum']} | {k['dayanak']}\n      {k['hukum']}\n      Kime uygulanır: {k['kosul']}")
+            print(f"  [{k['kod']}] {k['baslik']} | {k['kurum']} | {k['dayanak']}\n      {k['hukum']}\n      Haritada eşleşme şartı: {k['kosul']}")
     print(f"\n{s['uyari']}")
     print(f"({s['mod']}, {s['olcum']['sure_sn']} sn, {s['olcum']['usd']:.4f} USD)")
     return 0

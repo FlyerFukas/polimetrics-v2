@@ -41,7 +41,7 @@ def ozet(satirlar: list[dict]) -> dict:
 def main() -> None:
     p = argparse.ArgumentParser()
     p.add_argument("--mod", default="yerel", choices=["yerel", "claude", "kaynak"])
-    p.add_argument("--bolum", default="sinama", choices=["ayar", "sinama"])
+    p.add_argument("--bolum", default="sinama", choices=["ayar", "sinama", "kapsam"])
     a = p.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
     yol = KLASOR / f"sonuc-{a.mod}-{a.bolum}.json"

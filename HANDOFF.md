@@ -1,5 +1,13 @@
 # HANDOFF
 
+## 26 Aralık 2026: anlam bozan cevaplar düzeltildi (yerel commit, push yok)
+
+Dal: `rag/kaynakli-cevap`. `istem` artık modele `kurum` ve `kime_uygulanir` göndermiyor; kaynak kartında "İlgili kurum" ve "Haritada eşleşme şartı" olarak duruyor. 5. madde: yükümlü ve kapsam yalnız hükümden okunur.
+
+**Doğrulanan:** testler 17/17. sinama-10, 16, 23 yeniden soruldu, üçünde de eski bozulma yok. 30 yeni 'kapsam' sorusu bir kez çalıştırıldı (`rag/olcum/sonuc-yerel-kapsam.json`): doğru kurala dayanan cevap 23/25, doğru reddetme 4/5, uydurma kod 0/30. Gösterilen cevaplar hükümle YZ tarafından karşılaştırıldı (hukukçu değil): anlam bozan görülmedi. İlk etikette 3 soru yanlışlıkla "cevapsız" yazılmıştı, sonradan düzeltildi, cevaplar yeniden üretilmedi.
+
+**Açık:** yanlış konudan cevap sürüyor (sinama-19; kapsam-24 marka tescili, ticaret sicili anlatıyor). Kural aramada geldiği halde reddedilen 2 soru: kapsam-13 (içerik kaldırma), kapsam-15 (garanti belgesi). README'deki ölçüm tablosu eski isteme ait.
+
 ## 23 Aralık 2026: kaynaklı cevap (RAG) tamam, yalnız yerelde
 
 Dal: `rag/kaynakli-cevap`. Proje sahibinin isteğiyle GitHub'a gönderildi. RAG yalnız yerelde çalışır; canlı sitede yalnız ana sayfadaki tanıtım bölümü ("Kurala sor", TR ve EN) var.
