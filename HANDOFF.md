@@ -1,5 +1,9 @@
 # HANDOFF
 
+## 26 Aralık 2026: canlıya /kurala-sor/ sayfası eklendi (yayında, 43ae4dd)
+
+Sunuculu RAG nasıl olurdu: ölçümden 5 örnek cevap, akış, yerel/sunucu kıyası, gerekenler, bilinen hatalar. Menüde ve ana sayfa tanıtımında bağlantı var. İngilizce sayfa yok. Yalnız bu iş origin/main ye gitti; /sor ve RAG düzeltme commitleri rag/kaynakli-cevap dalında yerel duruyor. Sayfadaki 16 GB bellek tahmin, ölçülmedi.
+
 ## 26 Aralık 2026: `/sor` sayfası kolaylaştırıldı (yerel commit, push yok)
 
 Soru kutusu ve düğme önde, örnek sorular altında, süzgeçler ve model seçimi 'Aramayı daralt' içinde. Enter gönderir, sayfa cevaba kayar, saniye sayar, kaynaklar kural adıyla görünür, parantezdeki kod metinden silinir. Tarayıcıda 1280 ve 390 px'te denendi. Canlıda `/sor` yok (404), yalnız ana sayfada tanıtım var.
