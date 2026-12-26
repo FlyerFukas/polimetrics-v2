@@ -7,7 +7,7 @@ Kurallar: Profil sonuçları aday listedir, hukuki görüş değildir. Kaynak ol
 ## Veri
 
 - [Veri dizini](https://polimetrics.vercel.app/veri/index.json): tüm veri setleri, alan açıklamaları ve eşleştirme kuralı
-- [Haftalık radar 2026-W51](https://polimetrics.vercel.app/veri/hafta/2026-W51.json): 14-20 Aralık 2026 Türkiye ve AB sinyalleri (kaynak, tarih, bağlantı, onaylı özet, aşama)
+- [Haftalık radar 2026-W52](https://polimetrics.vercel.app/veri/hafta/2026-W52.json): 21-27 Aralık 2026 Türkiye ve AB sinyalleri (kaynak, tarih, bağlantı, özet, aşama)
 - [Yükümlülük kataloğu](https://polimetrics.vercel.app/veri/profil.json): onaylı yükümlülük şablonları (hüküm, dayanak, kurum, öncelik, uygulanabilirlik koşulları), sözlükler ve 9 örnek şirket profili
 
 ## MCP

@@ -39,7 +39,7 @@ jobs:
           if [ -n "$(git status --porcelain)" ]; then
             git config user.name "FlyerFukas"
             git config user.email "250136320+FlyerFukas@users.noreply.github.com"
-            git add veri/ index.html en/index.html
+            git add veri/ index.html en/index.html yontem/index.html en/method/index.html llms.txt
             git commit -m "chore(veri): otomatik regülasyon sinyali güncellemesi"
             git push
           fi

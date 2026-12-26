@@ -151,6 +151,21 @@ def sync_html_from_weekly_json(hafta: str | None = None) -> int:
             content = re.sub(desen, yeni.format(**degerler), content, count=1)
         html_file.write_text(content, encoding="utf-8")
 
+    # Yöntem sayfaları ve llms.txt de güncel haftanın dosyasını göstersin.
+    adres = f"/veri/hafta/{active}.json"
+    llms = (
+        f"- [Haftalık radar {active}](https://polimetrics.vercel.app{adres}): {_aralik(bas, bitis, AYLAR)} "
+        "Türkiye ve AB sinyalleri (kaynak, tarih, bağlantı, özet, aşama)"
+    )
+    for rel, desen, yeni in (
+        ("yontem/index.html", r"<span>\d+\. hafta Türkiye", f"<span>{int(no)}. hafta Türkiye"),
+        ("en/method/index.html", r"<span>Week \d+ Türkiye", f"<span>Week {int(no)} Türkiye"),
+        ("llms.txt", r"- \[Haftalık radar \d{4}-W\d+\][^\n]*", llms),
+    ):
+        dosya = PROJECT_ROOT / rel
+        content = re.sub(r"/veri/hafta/\d{4}-W\d+\.json", adres, dosya.read_text(encoding="utf-8"))
+        dosya.write_text(re.sub(desen, lambda _: yeni, content), encoding="utf-8")
+
     return len(embed_records)
 
 
