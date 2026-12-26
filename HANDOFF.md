@@ -1,8 +1,8 @@
 # HANDOFF
 
-## 26 Aralık 2026: radar botu düzeltildi (yayında, dc9419e)
+## 26 Aralık 2026: radar botu düzeltildi (yayında, dc9419e + 37a5cd0)
 
-Yapılan: hafta ilerliyor (dünün ISO haftası; pazartesi biten haftayı toplar), sayfa başlığı ve tarihler veriden yazılıyor, genel haber akışlarına konu süzgeci, AB Konseyi için çalışan akış (.../rss/pressreleases.ashx), tarihi okunamayan haber alınmıyor. 52. hafta 15 kayıtla yayında. Ana dosya, seçki ve Made in EU şeridi elle hazırlandığı için "51. hafta" etiketiyle duruyor.
+Yapılan: hafta ilerliyor (dünün ISO haftası; pazartesi biten haftayı toplar), sayfa başlığı ve tarihler veriden yazılıyor, genel haber akışlarına konu süzgeci, AB Konseyi için çalışan akış (.../rss/pressreleases.ashx), tarihi okunamayan haber alınmıyor. 52. hafta 15 kayıtla yayında. Yöntem sayfaları ve llms.txt de güncel haftayı gösteriyor (canlıda doğrulandı). Ana dosya, seçki ve Made in EU şeridi elle hazırlandığı için "51. hafta" etiketiyle duruyor.
 
 Doğrulanan: testler 19/19, TR ve EN sayfa tarayıcıda 1280 ve 390 px, Actions elle tetiklendi (başarılı, 0 yeni kayıt).
 
