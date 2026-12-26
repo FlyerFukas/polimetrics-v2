@@ -170,3 +170,8 @@ def test_istem_kurum_ve_sart_gondermez():
     b = c.Bulgu(B["kvkk-basvuru"], 1.0, 0.9)
     govde = c.istem("soru", [b], [])[1][1]
     assert "Kişisel Verileri Koruma Kurumu" not in govde and "kime_uygulanir" not in govde
+
+
+def test_parantezdeki_kod_metinden_silinir():
+    s = c._temizle(Iddia(metin="Bildirim yapmalısın. (kvkk-ihlal)", kodlar=["kvkk-ihlal"]))
+    assert s["metin"] == "Bildirim yapmalısın."

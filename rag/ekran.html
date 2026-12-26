@@ -24,11 +24,16 @@
 .alt { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; }
 .alt .btn { min-block-size: 42px; padding-inline: 20px; font-size: 0.92rem; }
 .alt p { font-size: 0.8125rem; color: var(--mute); margin: 0; flex: 1 1 260px; }
-.ornekler { display: flex; flex-wrap: wrap; gap: 8px; margin-block-start: 14px; }
-.ornekler .btn { min-block-size: 34px; text-align: start; }
+.ornekler { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.ornekler span { inline-size: 100%; font-size: 0.8125rem; color: var(--mute); }
+.ornekler .btn { min-block-size: 44px; text-align: start; font-weight: 500; }
+.ayar { border-block-start: 1px solid var(--line); }
+.ayar summary { cursor: pointer; padding-block: 12px 0; min-block-size: 44px; font-size: 0.875rem; font-weight: 600; color: var(--acc); }
+.ayar .secim { padding-block-start: 8px; }
+#sonuc { scroll-margin-block-start: 90px; }
 .cevap { margin: 0; padding: 0; list-style: none; display: grid; gap: 12px; }
 .cevap li { font-size: 1.06rem; line-height: 1.55; max-inline-size: 72ch; }
-.cevap a { white-space: nowrap; font-size: 0.8rem; margin-inline-start: 4px; }
+.cevap a { display: block; inline-size: fit-content; font-size: 0.8125rem; padding-block: 4px; }
 .mesaj { font-size: 1.06rem; margin: 0; max-inline-size: 72ch; }
 .kaynak { padding-block: 14px; border-block-end: 1px solid var(--line); scroll-margin-block-start: 90px; }
 .kaynak:first-child { padding-block-start: 0; }
@@ -72,20 +77,22 @@
       <section class="c s-12">
         <div class="b">
           <form class="soru-form" id="form">
-            <div class="alan"><label for="soru">Sorun</label>
-              <textarea id="soru" maxlength="500" required placeholder="Örneğin: Müşterilere kampanya SMS'i atmadan önce izin almam gerekir mi?"></textarea></div>
-            <div class="secim">
-              <div class="alan"><label for="mod">Cevabı kim yazsın</label><select id="mod"></select></div>
-              <div class="alan"><label for="kurum">Kurum</label><select id="kurum"><option value="">Hepsi</option></select></div>
-              <div class="alan"><label for="alan">Alan</label><select id="alan"><option value="">Hepsi</option></select></div>
-              <div class="alan"><label for="oncelik">Öncelik</label><select id="oncelik"><option value="">Hepsi</option><option value="kritik">Kritik</option><option value="yuksek">Yüksek</option><option value="orta">Orta</option><option value="izleme">İzleme</option></select></div>
-            </div>
-            <div class="alt"><button class="btn primary" type="submit" id="gonder">Sor</button><p id="gizlilik"></p></div>
+            <div class="alan"><label for="soru">Neyi öğrenmek istiyorsun?</label>
+              <textarea id="soru" maxlength="500" required placeholder="Örneğin: Müşterilere kampanya SMS'i atmadan önce izin almam gerekir mi?" aria-describedby="ipucu"></textarea></div>
+            <div class="alt"><button class="btn primary" type="submit" id="gonder">Sor</button><p id="ipucu">Enter ile gönderilir. <span id="gizlilik"></span></p></div>
+            <div class="ornekler" id="ornekler" role="group" aria-label="Örnek sorular"><span>Örnek sorular</span></div>
+            <details class="ayar"><summary id="ayar-ozet">Aramayı daralt</summary>
+              <div class="secim">
+                <div class="alan"><label for="alan">Konu</label><select id="alan"><option value="">Hepsi</option></select></div>
+                <div class="alan"><label for="kurum">Kurum</label><select id="kurum"><option value="">Hepsi</option></select></div>
+                <div class="alan"><label for="oncelik">Öncelik</label><select id="oncelik"><option value="">Hepsi</option><option value="kritik">Kritik</option><option value="yuksek">Yüksek</option><option value="orta">Orta</option><option value="izleme">İzleme</option></select></div>
+                <div class="alan"><label for="mod">Cevabı kim yazsın</label><select id="mod"></select></div>
+              </div>
+            </details>
           </form>
-          <div class="ornekler" id="ornekler" role="group" aria-label="Örnek sorular"></div>
         </div>
       </section>
-      <section class="c s-12" id="sonuc" hidden aria-live="polite">
+      <section class="c s-12" id="sonuc" hidden aria-live="polite" tabindex="-1">
         <header><h2 id="sonuc-baslik">Cevap</h2><span class="sub" id="olcum"></span></header>
         <div class="b">
           <div class="note" id="not" hidden></div>
@@ -122,8 +129,13 @@ fetch('/sor/durum').then((y) => y.json()).then((d) => {
   for (const k of d.kurumlar) $('kurum').append(new Option(k, k));
   for (const [k, ad] of Object.entries(d.alanlar)) $('alan').append(new Option(ad, k));
   gizlilik();
-});
+}).catch(() => { $('gizlilik').textContent = 'Sunucuya ulaşılamadı.'; });
 $('mod').addEventListener('change', gizlilik);
+$('soru').addEventListener('keydown', (o) => { if (o.key === 'Enter' && !o.shiftKey && !o.isComposing) { o.preventDefault(); $('form').requestSubmit(); } });
+for (const s of ['alan', 'kurum', 'oncelik']) $(s).addEventListener('change', () => {
+  const n = ['alan', 'kurum', 'oncelik'].filter((x) => $(x).value).length;
+  $('ayar-ozet').textContent = 'Aramayı daralt' + (n ? ` (${n} süzgeç açık)` : '');
+});
 for (const o of ORNEK) {
   const b = el('button', o, 'btn'); b.type = 'button';
   b.onclick = () => { $('soru').value = o; $('form').requestSubmit(); };
@@ -134,21 +146,21 @@ function kaynakKarti(k) {
   const h = el('h3', k.baslik); const [ad, renk] = ONCELIK[k.oncelik] || [k.oncelik, 'g'];
   h.append(el('span', ad, 'pill ' + renk)); a.append(h, el('p', k.hukum));
   const dl = el('dl');
-  for (const [t, d] of [['Dayanak', k.dayanak], ['İlgili kurum', `${k.kurum_adi} (${k.kurum})`], ['Haritada eşleşme şartı', k.kosul], ['Kod', k.kod]]) dl.append(el('dt', t), el('dd', d));
+  for (const [t, d] of [['Dayanak', k.dayanak], ['İlgili kurum', `${k.kurum_adi} (${k.kurum})`], ['Haritada eşleşme şartı', k.kosul]]) dl.append(el('dt', t), el('dd', d));
   a.append(dl); return a;
 }
 function goster(s) {
   $('sonuc-baslik').textContent = { cevap: 'Cevap', yok: 'Katalogda yok', kaynak: 'En yakın kurallar', dogrulanamadi: 'Cevap gösterilmiyor' }[s.durum];
   $('not').hidden = !s.not; $('not').textContent = s.not || '';
-  const mesaj = s.mesaj || (s.durum === 'kaynak' ? 'Model kullanılmadı. Soruna en yakın kurallar aşağıda, en yakını başta.' : '');
+  const mesaj = (s.durum === 'yok' ? s.mesaj + ' Soruyu başka sözcüklerle yazmayı ya da haritada şirket profiline göre bakmayı dene.' : s.mesaj) || (s.durum === 'kaynak' ? 'Model kullanılmadı. Soruna en yakın kurallar aşağıda, en yakını başta.' : '');
   $('mesaj').hidden = !mesaj; $('mesaj').textContent = mesaj;
   $('cevap').replaceChildren(...s.cevap.map((c) => {
     const li = el('li', c.metin);
-    for (const k of c.kodlar) { const a = el('a', k); a.href = '#k-' + k; li.append(' ', a); }
+    for (const k of c.kodlar) { const a = el('a', 'Kaynak: ' + (s.kaynaklar.find((x) => x.kod === k)?.baslik || k)); a.href = '#k-' + k; li.append(a); }
     return li;
   }));
   $('uyari').textContent = s.uyari;
-  $('olcum').textContent = `${s.olcum.sure_sn.toLocaleString('tr-TR')} sn` + (s.olcum.usd ? ` · ${s.olcum.usd.toFixed(4)} USD` : '');
+  $('olcum').textContent = s.olcum.sure_sn && `${Math.round(s.olcum.sure_sn)} sn sürdü` + (s.olcum.usd ? ` · ${s.olcum.usd.toFixed(4)} USD` : '');
   const kaynaklar = s.kaynaklar.length ? s.kaynaklar : s.yakin_kurallar;
   $('kaynak-kutu').hidden = !kaynaklar.length;
   $('kaynak-baslik').textContent = s.durum === 'cevap' ? 'Kaynaklar' : 'En yakın kurallar';
@@ -156,19 +168,25 @@ function goster(s) {
 }
 $('form').addEventListener('submit', async (o) => {
   o.preventDefault();
+  if ($('gonder').disabled) return;
   $('gonder').disabled = true; $('gonder').textContent = 'Aranıyor';
   $('sonuc').hidden = false; $('kaynak-kutu').hidden = true;
-  goster({ durum: 'cevap', cevap: [], kaynaklar: [], yakin_kurallar: [], uyari: '', olcum: { sure_sn: 0 }, mesaj: 'Kurallar aranıyor ve cevap yazılıyor. Yerel modelde yarım dakikayı bulabilir.' });
-  $('olcum').textContent = '';
+  goster({ durum: 'cevap', cevap: [], kaynaklar: [], yakin_kurallar: [], uyari: '', olcum: { sure_sn: 0 }, mesaj: 'Kurallar aranıyor ve cevap yazılıyor. İlk soru bir dakikayı bulabilir, sonrakiler daha hızlı.' });
+  $('sonuc').focus({ preventScroll: true });
+  $('sonuc').scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  const bas = Date.now();
+  const sayac = setInterval(() => { $('olcum').textContent = `${Math.round((Date.now() - bas) / 1000)} sn geçti`; }, 1000);
   try {
     const y = await fetch('/sor', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({
       soru: $('soru').value, mod: $('mod').value, kurum: $('kurum').value || null, alan: $('alan').value || null, oncelik: $('oncelik').value || null }) });
     if (!y.ok) throw new Error(y.status);
+    clearInterval(sayac);
     goster(await y.json());
+    $('sonuc').scrollIntoView({ block: 'start' });
   } catch (h) {
     $('sonuc-baslik').textContent = 'Bir sorun çıktı'; $('mesaj').hidden = false;
     $('mesaj').textContent = 'Cevap alınamadı. Sunucunun çalıştığından emin olup yeniden dene.';
-  } finally { $('gonder').disabled = false; $('gonder').textContent = 'Sor'; }
+  } finally { clearInterval(sayac); $('gonder').disabled = false; $('gonder').textContent = 'Sor'; }
 });
 </script>
 </body>

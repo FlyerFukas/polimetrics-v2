@@ -1,5 +1,9 @@
 # HANDOFF
 
+## 26 Aralık 2026: `/sor` sayfası kolaylaştırıldı (yerel commit, push yok)
+
+Soru kutusu ve düğme önde, örnek sorular altında, süzgeçler ve model seçimi 'Aramayı daralt' içinde. Enter gönderir, sayfa cevaba kayar, saniye sayar, kaynaklar kural adıyla görünür, parantezdeki kod metinden silinir. Tarayıcıda 1280 ve 390 px'te denendi. Canlıda `/sor` yok (404), yalnız ana sayfada tanıtım var.
+
 ## 26 Aralık 2026: anlam bozan cevaplar düzeltildi (yerel commit, push yok)
 
 Dal: `rag/kaynakli-cevap`. `istem` artık modele `kurum` ve `kime_uygulanir` göndermiyor; kaynak kartında "İlgili kurum" ve "Haritada eşleşme şartı" olarak duruyor. 5. madde: yükümlü ve kapsam yalnız hükümden okunur.

@@ -158,7 +158,10 @@ def _kaynak(b: Document) -> dict[str, Any]:
 def _temizle(i: Iddia) -> dict[str, Any]:
     """Cümlenin içine sızan [kod] yazımını kodlar alanına taşır."""
     metin = re.sub(r"\s*" + METINDE_KOD.pattern, "", i.metin).strip()
-    return {"metin": metin, "kodlar": list(dict.fromkeys([*i.kodlar, *METINDE_KOD.findall(i.metin)]))}
+    kodlar = list(dict.fromkeys([*i.kodlar, *METINDE_KOD.findall(i.metin)]))
+    for k in kodlar:  # model kodu parantez içinde de yazabiliyor
+        metin = metin.replace(f" ({k})", "")
+    return {"metin": metin, "kodlar": kodlar}
 
 
 def sor(soru: str, mod: str = "otomatik", **suzgec: str | None) -> dict[str, Any]:
