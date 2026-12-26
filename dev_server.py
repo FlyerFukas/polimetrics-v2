@@ -111,6 +111,11 @@ def method_tr() -> FileResponse:
     return FileResponse(ROOT / "yontem" / "index.html", media_type="text/html; charset=utf-8")
 
 
+@app.get("/kurala-sor/")
+def kurala_sor() -> FileResponse:
+    return FileResponse(ROOT / "kurala-sor" / "index.html", media_type="text/html; charset=utf-8")
+
+
 @app.get("/en/")
 @app.get("/en")
 def home_en() -> FileResponse:
