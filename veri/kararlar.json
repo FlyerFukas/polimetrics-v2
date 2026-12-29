@@ -1,0 +1,2540 @@
+{
+ "kapsam_metni": "Tarama 2017 ile 2026 arasını kapsıyor: 844 karar okundu, 1 karar okunamadı. Yalnız üç büyük operatörün tüketici hakları yaptırımları listeleniyor.",
+ "gruplar": {
+  "Türk Telekom": "Türk Telekom, TT Mobil, TTNET, Avea",
+  "Turkcell": "Turkcell, Superonline",
+  "Vodafone": "Vodafone, Vodafone Net"
+ },
+ "yontem": [
+  "Kararların PDF'leri btk.gov.tr'den alındı. Ceza cümleleri sabit kurallarla ayrıştırıldı, listedeki hiçbir satırı bir dil modeli üretmedi. Her satırda karardaki cümle ve PDF bağlantısı var.",
+  "Bir cezanın \"tüketici hakkı\" sayılması BTK'nın kendi dayanağına göre: İdari Yaptırımlar Yönetmeliği'nin tüketici hakları maddesi (m.12) ya da çağrı merkezi kalite kuralı. Şebeke, yatırım yükümlülüğü ve abonenin isteği dışında numara taşıma gibi başka maddelere dayanan cezalar bu listede yok.",
+  "Kararlarda ceza çoğunlukla tutar olarak değil, net satışın oranı olarak yazıyor. Bu yüzden burada da oran var, TL tutarı hesaplanmadı. Karardan sonra açılan davalar ve iptaller izlenmiyor.",
+  "Sonraki adım soruyu günlük dille yazıp cevabı karar numaralarıyla almak. O bölüm henüz yok."
+ ],
+ "okunan": 844,
+ "okunamayan": 1,
+ "satirlar": [
+  {
+   "tarih": "2026-04-02",
+   "no": "2026/İK-THD/89",
+   "ad": "Çağrı Merkezi Hizmetine İlişkin Hizmet Kalitesi Yükümlülüklerini Yerine Getirmeyen Turknet ve Superonline'a İdari Yaptırım Uygulanması (2025 3. Dönem)",
+   "isletmeci": "Superonline",
+   "grup": "Turkcell",
+   "yaptirim": "Yazılı uyarı",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/07/36115440-18d7-497d-b496-09ba269d0b06.pdf",
+   "maddeler": [
+    {
+     "konu": "Çağrı merkezi",
+     "ozet": "Tüketici şikâyetleri hedeflenen 24 saatte çözülmedi.",
+     "ihlal": "Kurumumuza yaptığı 2025 yılı üçüncü dönem hizmet kalitesi bildiriminde \"Tüketici şikâyetleri çözüm süresi\" hizmet kalitesi ölçütünün 24 saat veya daha az olması şeklinde belirlenmiş olan hedef değerini 2025 yılı üçüncü çeyrek dönemi için 26,29 saat ile sağlayamadığı",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    }
+   ]
+  },
+  {
+   "tarih": "2025-11-06",
+   "no": "2025/İK-THD/370",
+   "ad": "Çağrı Merkezi Hizmetine İlişkin Hizmet Kalitesi Yükümlülüklerini Yerine Getirmeyen Turknet ve TT Mobil'in Uyarılması (2025 2. Dönem)",
+   "isletmeci": "TT Mobil",
+   "grup": "Türk Telekom",
+   "yaptirim": "Yazılı uyarı",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/3ad7ae07-5a75-4e64-bd4e-dd74f6021b86.pdf",
+   "maddeler": [
+    {
+     "konu": "Çağrı merkezi",
+     "ozet": "Müşteri hizmetleri çağrılara hedeflenen sürede cevap vermedi.",
+     "ihlal": "Kurumumuza yaptığı 2025 yılı ikinci dönem hizmet kalitesi bildiriminde \"Müşteri hizmetleri için cevap verme süresi\" hizmet kalitesi ölçütünün % 80'lik hedef değerini 2025 yılı ikinci çeyrek dönemi için %70,65 ile sağlayamadığı",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    }
+   ]
+  },
+  {
+   "tarih": "2024-06-04",
+   "no": "2024/İK-THD/245",
+   "ad": "Çağrı Merkezi Hizmetine İlişkin Hizmet Kalitesi Yükümlülüklerini Yerine Getirmeyen Turknet (2023-4), Türk Telekom (2024-1) ve Netgsm’in (2024-1) İhlali",
+   "isletmeci": "Türk Telekom",
+   "grup": "Türk Telekom",
+   "yaptirim": "Yazılı uyarı",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/abb5b79d-a558-43c0-873f-6347705731b4.pdf",
+   "maddeler": [
+    {
+     "konu": "Çağrı merkezi",
+     "ozet": "Tüketici şikâyetleri hedeflenen 24 saatte çözülmedi.",
+     "ihlal": "Kurumumuza yaptığı 2024 yılı birinci dönem hizmet kalitesi bildiriminde \"Tüketici şikayetleri çözüm süresi\" hizmet kalitesi ölçütünün 24 saat veya daha az olması şeklinde belirlenmiş olan hedef değerini 2024 yılı birinci çeyrek dönemi için 25,73 saat ile sağlayamadığı",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    }
+   ]
+  },
+  {
+   "tarih": "2024-05-20",
+   "no": "2024/İK-THD/226",
+   "ad": "Süresinde Yapılmayan Nakil İşlemleri",
+   "isletmeci": "Superonline",
+   "grup": "Turkcell",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/2ddc796c-31c6-45f9-8ebe-04c92af09cd6.pdf",
+   "maddeler": [
+    {
+     "konu": "Nakil",
+     "ozet": "Nakil talepleri 10 günlük sürede karşılanmadı.",
+     "ihlal": "28.04.2018- 31.12.2022 döneminde Superonline İletişim Hizmetleri A.Ş.'den kaynaklanan sebeplerle mevzuatta belirlenen 10 günlük sürede nakil işlemlerinin yerine getirilmediği başvuruların bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 6.865.092.330,27 TL'nin onbinde üç (%0,03)'ü oranında idari para ceza",
+     "oran": 0.03,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "6.865.092.330,27"
+    }
+   ]
+  },
+  {
+   "tarih": "2024-05-20",
+   "no": "2024/İK-THD/226",
+   "ad": "Süresinde Yapılmayan Nakil İşlemleri",
+   "isletmeci": "Türk Telekom",
+   "grup": "Türk Telekom",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/2ddc796c-31c6-45f9-8ebe-04c92af09cd6.pdf",
+   "maddeler": [
+    {
+     "konu": "Nakil",
+     "ozet": "Nakil talepleri 10 günlük sürede karşılanmadı.",
+     "ihlal": "28.04.2018- 31.12.2022 döneminde Türk Telekomünikasyon A.Ş.'den kaynaklanan sebeplerle mevzuatta belirlenen 10 günlük sürede nakil işlemlerinin yerine getirilmediği başvuruların bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 14.690.327.391,75 TL'nin yüzbinde altı (%0,006)'sı oranında idari para ceza",
+     "oran": 0.006,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "14.690.327.391,75"
+    }
+   ]
+  },
+  {
+   "tarih": "2024-05-20",
+   "no": "2024/İK-THD/226",
+   "ad": "Süresinde Yapılmayan Nakil İşlemleri",
+   "isletmeci": "Vodafone Net",
+   "grup": "Vodafone",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/2ddc796c-31c6-45f9-8ebe-04c92af09cd6.pdf",
+   "maddeler": [
+    {
+     "konu": "Nakil",
+     "ozet": "Nakil talepleri 10 günlük sürede karşılanmadı.",
+     "ihlal": "28.04.2018- 28.02.2023 döneminde Vodafone Net İletişim Hizmetleri A.Ş.'den kaynaklanan sebeplerle mevzuatta belirlenen 10 günlük sürede nakil işlemlerinin yerine getirilmediği başvuruların bulunması nedeniyle",
+     "dayanak": "2022 yılı net satış tutarı olan 5.057.879.475,15 TL'nin onbinde dört (%0,04)'ü oranında idari para ceza",
+     "oran": 0.04,
+     "oran_yazi": null,
+     "matrah_yili": 2022,
+     "matrah": "5.057.879.475,15"
+    }
+   ]
+  },
+  {
+   "tarih": "2024-05-17",
+   "no": "2024/İK-THD/219",
+   "ad": "Dönemsel İnternet Hizmetin Dönem Dışında Açılması ve Faturalama Yapılması (F.O.E. Şikâyeti)",
+   "isletmeci": "TTNET",
+   "grup": "Türk Telekom",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/896bfa38-d725-4167-8ef5-445af2f01e89.pdf",
+   "maddeler": [
+    {
+     "konu": "Faturalama ve ücret",
+     "ozet": "Yazlık internet abonelerine hizmet dönemi dışında fatura kesildi.",
+     "ihlal": "sistemsel sorun yüzünden 2023 yılının Haziran-Eylül ayları arasındaki dönemde yazlık internet kapsamındaki hizmet dönemi dışında abonelere faturalama yapılması nedeniyle",
+     "dayanak": "2022 yılı net satış tutarı olan 14.139.343.692,81.-TL'nin yüz binde altı (%0,006)'sı oranında idari para ceza",
+     "oran": 0.006,
+     "oran_yazi": null,
+     "matrah_yili": 2022,
+     "matrah": "14.139.343.692,81"
+    }
+   ]
+  },
+  {
+   "tarih": "2024-03-05",
+   "no": "2024/İK-SDD/93",
+   "ad": "İdari Yaptırım - TTNET A.Ş. Tarafından Fesihte Cihaz Teslimine İlişkin Yanlış Bilgilendirme Yapılması",
+   "isletmeci": "TTNET",
+   "grup": "Türk Telekom",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/cd1e6c71-91bd-4ed5-b7f2-1cc0bc13ad90.pdf",
+   "maddeler": [
+    {
+     "konu": "Bilgilendirme",
+     "ozet": "Fesihte modemin ne zaman teslim edileceği abonelere yanlış bildirildi.",
+     "ihlal": "abonelerle imzalanan abonelik sözleşmesinin 8.8'inci maddesi ile \"Cihaz Kurulum Tutanağı\"nda modem teslimi \"aboneliğin sona ermesine\" bağlandığı halde, abonelerin fesih başvurusunda bulunduğu gün TTNET A.Ş. tarafından gönderilen SMS'ler ile bu bilgilerden farklı olarak modemin aboneliğin sona ermesinden itibaren değil, \"fesih başvurusunun yapıldığı günden itibaren 7 gün içinde\" teslim edilmesi gerektiği yönünde abonelere yanlış bir biçimde bilgilendirmeler yapılması nedeniyle",
+     "dayanak": "2022 yılı net satış tutarı olan 14.139.343.692,81.-TL'nin on binde yedisi (%0,07) oranında idari para ceza",
+     "oran": 0.07,
+     "oran_yazi": null,
+     "matrah_yili": 2022,
+     "matrah": "14.139.343.692,81"
+    }
+   ]
+  },
+  {
+   "tarih": "2024-02-20",
+   "no": "2024/İK-THD/76",
+   "ad": "TT Mobil'in Borç ve Alacak Sorgusu ve İade Sürecine İlişkin İhlalleri",
+   "isletmeci": "TT Mobil",
+   "grup": "Türk Telekom",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/f0039521-637a-4517-bb23-7813a514af0d.pdf",
+   "maddeler": [
+    {
+     "konu": "İade ve bakiye",
+     "ozet": "Faturasız hat kapatılınca kalan bakiye için bilgilendirme ya da iade zamanında yapılmadı.",
+     "ihlal": "aboneliğini fesheden ön ödemeli abonelere kalan bakiyelerin iadesine ilişkin bilgilendirme SMS'lerinin gönderilmemesi ve bakiyelerin iade işlemlerinin onbeş (15) gün içinde gerçekleştirilmemesine yönelik ihlali nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 11.198.697.612,80.-TL'nin yüzbinde sekiz (%0,008)'i kadar idari para ceza",
+     "oran": 0.008,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "11.198.697.612,80"
+    }
+   ]
+  },
+  {
+   "tarih": "2024-02-07",
+   "no": "2024/İK-SDD/56",
+   "ad": "İnceleme - Fesih Süreçlerine İlişkin Denetim",
+   "isletmeci": "Superonline",
+   "grup": "Turkcell",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/4fd51ba2-9bc3-4214-95ee-811f78387319.pdf",
+   "maddeler": [
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Fesih isteyen abonenin ücretlendirmesi 24 saat içinde durdurulmadı.",
+     "ihlal": "01.01.2019-28.02.2022 tarihleri arasında yapılan fesih başvuruları içerisinde ücretlendirmenin başvuruyu müteakip 24 saat içinde durdurulmadığı fesih başvuruları bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 6.865.092.330,27.-TL'nin yüz binde bir (%0,001)'i oranında idari para ceza",
+     "oran": 0.001,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "6.865.092.330,27"
+    },
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Fesih başvurusunun alındığı 24 saat içinde aboneye bildirilmedi.",
+     "ihlal": "01.01.2019-28.02.2022 tarihleri arasında fesih başvurusu alınan aboneler içerisinde 24 saat içerisinde başvurunun alındığı bilgilendirmesinin yapılmadığı abonelerin bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 6.865.092.330,27.-TL'nin milyonda dört (%0,0004)'ü oranında idari para ceza",
+     "oran": 0.0004,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "6.865.092.330,27"
+    },
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Fesih mevzuattaki sürede yapılmadı.",
+     "ihlal": "01.01.2019-28.02.2022 tarihleri arasında fesih başvurusu yapan aboneler içerisinde başvuruyu müteakip mevzuatta belirtilen sürede fesih işlemi gerçekleştirilmeyen abonelerin bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 6.865.092.330,27.- TL'nin yüz binde iki (%0,002)'si oranında idari para ceza",
+     "oran": 0.002,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "6.865.092.330,27"
+    },
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Feshin tamamlandığı 7 gün içinde aboneye bildirilmedi.",
+     "ihlal": "01.01.2019-28.02.2022 tarihleri arasında fesih başvurusu yapan aboneler içerisinde fesih işleminin tamamlandığına ilişkin bildirimin 7 gün içinde yapılmadığı abonelerin bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 6.865.092.330,27.- TL'nin milyonda iki (%0,0002)'si oranında idari para ceza",
+     "oran": 0.0002,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "6.865.092.330,27"
+    },
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Fesihten sonra son fatura 4 ay içinde gönderilmedi.",
+     "ihlal": "01.01.2019-28.02.2022 tarihleri arasında fesih işleminden sonra geri kalan alacaklar için borcu olan aboneler içerisinde son faturalarının 4 ay içinde gönderilmemiş abonelerin bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 6.865.092.330,27.-TL'nin milyonda iki (%0,0002)'si oranında idari para ceza",
+     "oran": 0.0002,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "6.865.092.330,27"
+    }
+   ]
+  },
+  {
+   "tarih": "2024-02-07",
+   "no": "2024/İK-SDD/56",
+   "ad": "İnceleme - Fesih Süreçlerine İlişkin Denetim",
+   "isletmeci": "Türk Telekom",
+   "grup": "Türk Telekom",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/4fd51ba2-9bc3-4214-95ee-811f78387319.pdf",
+   "maddeler": [
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Fesih isteyen abonenin ücretlendirmesi 24 saat içinde durdurulmadı.",
+     "ihlal": "01.01.2014- 28.02.2022 tarihleri arasında yapılan fesih başvuruları içerisinde ücretlendirmenin başvuruyu müteakip 24 saat içinde durdurulmadığı fesih başvuruları bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 14.690.327.391,75.- TL'nin yüz binde bir (%0,001)'i oranında idari para ceza",
+     "oran": 0.001,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "14.690.327.391,75"
+    },
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Fesih başvurusunun alındığı 24 saat içinde aboneye bildirilmedi.",
+     "ihlal": "01.01.2014- 28.02.2022 tarihleri arasında fesih başvurusu alınan aboneler içerisinde 24 saat içerisinde başvurunun alındığı bilgilendirmesinin yapılmadığı abonelerin bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 14.690.327.391,75.-TL'nin yüz binde sekiz (%0,008)'i oranında idari para ceza",
+     "oran": 0.008,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "14.690.327.391,75"
+    },
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Fesih mevzuattaki sürede yapılmadı.",
+     "ihlal": "01.01.2014-28.02.2022 tarihleri arasında fesih başvurusu yapan aboneler içerisinde başvuruyu müteakip mevzuatta belirtilen sürede fesih işlemi gerçekleştirilmeyen abonelerin bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 14.690.327.391,75.-TL'nin yüz binde beş (%0,005)'i oranında idari para ceza",
+     "oran": 0.005,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "14.690.327.391,75"
+    },
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Feshin tamamlandığı 7 gün içinde aboneye bildirilmedi.",
+     "ihlal": "01.01.2014-28.02.2022 tarihleri arasında fesih başvurusu yapan aboneler içerisinde fesih işleminin tamamlandığına ilişkin bildirimin 7 gün içinde yapılmadığı abonelerin bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 14.690.327.391,75.-TL'nin on binde bir (%0,01)'i oranında idari para ceza",
+     "oran": 0.01,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "14.690.327.391,75"
+    },
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Fesihten sonra son fatura 4 ay içinde gönderilmedi.",
+     "ihlal": "01.01.2014-28.02.2022 tarihleri arasında fesih işleminden sonra geri kalan alacaklar için borcu olan aboneler içerisinde son faturalarının 4 ay içinde gönderilmemiş abonelerin bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 14.690.327.391,75.- TL'nin milyonda iki (%0,0002)'si oranında idari para ceza",
+     "oran": 0.0002,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "14.690.327.391,75"
+    }
+   ]
+  },
+  {
+   "tarih": "2024-02-07",
+   "no": "2024/İK-SDD/56",
+   "ad": "İnceleme - Fesih Süreçlerine İlişkin Denetim",
+   "isletmeci": "TT Mobil",
+   "grup": "Türk Telekom",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/4fd51ba2-9bc3-4214-95ee-811f78387319.pdf",
+   "maddeler": [
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Fesih isteyen abonenin ücretlendirmesi 24 saat içinde durdurulmadı.",
+     "ihlal": "01.11.2014- 28.02.2022 tarihleri arasında yapılan fesih başvuruları içerisinde ücretlendirmenin başvuruyu müteakip 24 saat içinde durdurulmadığı fesih başvuruları bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 11.198.697.612,80.-TL'nin yüz binde beş (%0,005)'i oranında idari para ceza",
+     "oran": 0.005,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "11.198.697.612,80"
+    },
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Fesih başvurusunun alındığı 24 saat içinde aboneye bildirilmedi.",
+     "ihlal": "01.11.2014- 28.02.2022 tarihleri arasında fesih başvurusu alınan aboneler içerisinde 24 saat başvurunun alındığı bilgilendirmesinin yapılmadığı abonelerin bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 11.198.697.612,80.-TL'nin yüz binde on beş (%0,015)'i oranında idari para ceza",
+     "oran": 0.015,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "11.198.697.612,80"
+    },
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Fesih mevzuattaki sürede yapılmadı.",
+     "ihlal": "01.11.2014-28.02.2022 tarihleri arasında fesih başvurusu yapan aboneler içerisinde başvuruyu müteakip mevzuatta belirtilen sürede fesih işlemi gerçekleştirilmeyen abonelerin bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 11.198.697.612,80.-TL'nin yüz binde bir (%0,001)'i oranında idari para ceza",
+     "oran": 0.001,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "11.198.697.612,80"
+    },
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Feshin tamamlandığı 7 gün içinde aboneye bildirilmedi.",
+     "ihlal": "01.11.2014-28.02.2022 tarihleri arasında fesih başvurusu yapan aboneler içerisinde fesih işleminin tamamlandığına ilişkin bildirimin 7 gün içinde yapılmadığı abonelerin bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 11.198.697.612,80.-TL'nin on binde bir (%0,01)'i oranında idari para ceza",
+     "oran": 0.01,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "11.198.697.612,80"
+    },
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Fesihten sonra son fatura 4 ay içinde gönderilmedi.",
+     "ihlal": "01.11.2014-28.02.2022 tarihleri arasında fesih işleminden sonra geri kalan alacaklar için borcu olan aboneler içerisinde son faturalarının 4 ay içinde gönderilmemiş abonelerin bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 11.198.697.612,80.- TL'nin on binde bir (%0,01)'i oranında idari para ceza",
+     "oran": 0.01,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "11.198.697.612,80"
+    }
+   ]
+  },
+  {
+   "tarih": "2024-02-07",
+   "no": "2024/İK-SDD/56",
+   "ad": "İnceleme - Fesih Süreçlerine İlişkin Denetim",
+   "isletmeci": "TTNET",
+   "grup": "Türk Telekom",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/4fd51ba2-9bc3-4214-95ee-811f78387319.pdf",
+   "maddeler": [
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Fesih isteyen abonenin ücretlendirmesi 24 saat içinde durdurulmadı.",
+     "ihlal": "31.10.2020 - 28.02.2022 tarihleri arasında yapılan fesih başvuruları içerisinde ücretlendirmenin başvuruyu müteakip 24 saat içinde durdurulmadığı fesih başvuruları bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 10.828.140.082,61.-TL'nin on binde bir (%0,01)'i oranında idari para ceza",
+     "oran": 0.01,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "10.828.140.082,61"
+    },
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Fesih başvurusunun alındığı 24 saat içinde aboneye bildirilmedi.",
+     "ihlal": "31.10.2020 - 28.02.2022 tarihleri arasında fesih başvurusu alınan aboneler içerisinde 24 saat içerisinde başvurunun alındığı bilgilendirmesinin yapılmadığı abonelerin bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 10.828.140.082,61.-TL'nin yüz binde dört (%0,004)'ü oranında idari para ceza",
+     "oran": 0.004,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "10.828.140.082,61"
+    },
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Fesih mevzuattaki sürede yapılmadı.",
+     "ihlal": "31.10.2020 - 28.02.2022 tarihleri arasında fesih başvurusu yapan aboneler içerisinde başvuruyu müteakip mevzuatta belirtilen sürede fesih işlemi gerçekleştirilmeyen abonelerin bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 10.828.140.082,61.-TL'nin on binde bir (%0,01)'i oranında idari para ceza",
+     "oran": 0.01,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "10.828.140.082,61"
+    },
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Feshin tamamlandığı 7 gün içinde aboneye bildirilmedi.",
+     "ihlal": "31.10.2020 - 18.02.2022 tarihleri arasında fesih başvurusu yapan aboneler içerisinde fesih işleminin tamamlandığına ilişkin bildirimin 7 gün içinde yapılmadığı abonelerin bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 10.828.140.082,61.- TL'nin on binde bir (%0,01)'i oranında idari para ceza",
+     "oran": 0.01,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "10.828.140.082,61"
+    },
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Fesihten sonra son fatura 4 ay içinde gönderilmedi.",
+     "ihlal": "31.10.2020 - 28.02.2022 tarihleri arasında fesih işleminden sonra geri kalan alacaklar için borcu olan aboneler içerisinde son faturalarının 4 ay içinde gönderilmemiş abonelerin bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 10.828.140.082,61.-TL'nin milyonda beş (%0,0005)'i oranında idari para ceza",
+     "oran": 0.0005,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "10.828.140.082,61"
+    }
+   ]
+  },
+  {
+   "tarih": "2024-02-07",
+   "no": "2024/İK-SDD/56",
+   "ad": "İnceleme - Fesih Süreçlerine İlişkin Denetim",
+   "isletmeci": "Turkcell",
+   "grup": "Turkcell",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/4fd51ba2-9bc3-4214-95ee-811f78387319.pdf",
+   "maddeler": [
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Fesih isteyen abonenin ücretlendirmesi 24 saat içinde durdurulmadı.",
+     "ihlal": "01.11.2014- 28.02.2022 tarihleri arasında yapılan fesih başvuruları içerisinde ücretlendirmenin başvuruyu müteakip 24 saat içinde durdurulmadığı fesih başvuruları bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 20.839.281.736,48.-TL'nin on binde bir (%0,01)'i oranında idari para ceza",
+     "oran": 0.01,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "20.839.281.736,48"
+    },
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Fesih başvurusunun alındığı 24 saat içinde aboneye bildirilmedi.",
+     "ihlal": "01.11.2014- 28.02.2022 tarihleri arasında fesih başvurusu alınan aboneler içerisinde 24 saat içerisinde başvurunun alındığı bilgilendirmesinin yapılmadığı abonelerin bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 20.839.281.736,48.-TL'nin yüz binde iki (%0,002)'si oranında idari para ceza",
+     "oran": 0.002,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "20.839.281.736,48"
+    },
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Fesih mevzuattaki sürede yapılmadı.",
+     "ihlal": "01.11.2014 - 28.02.2022 tarihleri arasında fesih başvurusu yapan aboneler içerisinde başvuruyu müteakip mevzuatta belirtilen sürede fesih işlemi gerçekleştirilmeyen abonelerin bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 20.839.281.736,48.-TL'nin yüz binde altı (%0,006)'sı oranında idari para ceza",
+     "oran": 0.006,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "20.839.281.736,48"
+    },
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Feshin tamamlandığı 7 gün içinde aboneye bildirilmedi.",
+     "ihlal": "01.11.2014 - 28.02.2022 tarihleri arasında fesih başvurusu yapan aboneler içerisinde fesih işleminin tamamlandığına ilişkin bildirimin 7 gün içinde yapılmadığı abonelerin bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 20.839.281.736,48.-TL'nin on binde bir (%0,01)'i oranında idari para ceza",
+     "oran": 0.01,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "20.839.281.736,48"
+    },
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Fesihten sonra son fatura 4 ay içinde gönderilmedi.",
+     "ihlal": "01.11.2014 - 28.02.2022 tarihleri arasında fesih işleminden sonra geri kalan alacaklar için borcu olan aboneler içerisinde son faturalarının 4 ay içinde gönderilmemiş abonelerin bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 20.839.281.736,48.- TL'nin on milyonda iki (%0,00002)'si oranında idari para ceza",
+     "oran": 2e-05,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "20.839.281.736,48"
+    }
+   ]
+  },
+  {
+   "tarih": "2024-02-07",
+   "no": "2024/İK-SDD/56",
+   "ad": "İnceleme - Fesih Süreçlerine İlişkin Denetim",
+   "isletmeci": "Vodafone",
+   "grup": "Vodafone",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/4fd51ba2-9bc3-4214-95ee-811f78387319.pdf",
+   "maddeler": [
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Fesih isteyen abonenin ücretlendirmesi 24 saat içinde durdurulmadı.",
+     "ihlal": "01.12.2014- 28.02.2022 tarihleri arasında yapılan fesih başvuruları içerisinde ücretlendirmenin başvuruyu müteakip 24 saat içinde durdurulmadığı fesih başvuruları bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 13.721.769.482,41.-TL'nin on binde iki (%0,02)'si oranında idari para ceza",
+     "oran": 0.02,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "13.721.769.482,41"
+    },
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Fesih başvurusunun alındığı 24 saat içinde aboneye bildirilmedi.",
+     "ihlal": "01.12.2014 - 28.02.2022 tarihleri arasında fesih başvurusu alınan aboneler içerisinde 24 saat içerisinde başvurunun alındığı bilgilendirmesinin yapılmadığı abonelerin bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 13.721.769.482,41.-TL'nin on binde iki (%0,02)'si oranında idari para ceza",
+     "oran": 0.02,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "13.721.769.482,41"
+    },
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Fesih mevzuattaki sürede yapılmadı.",
+     "ihlal": "01.12.2014 - 28.02.2022 tarihleri arasında fesih başvurusu yapan aboneler içerisinde başvuruyu müteakip mevzuatta belirtilen sürede fesih işlemi gerçekleştirilmeyen abonelerin bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 13.721.769.482,41.-TL'nin milyonda yedi (%0,0007)'si oranında idari para ceza",
+     "oran": 0.0007,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "13.721.769.482,41"
+    },
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Feshin tamamlandığı 7 gün içinde aboneye bildirilmedi.",
+     "ihlal": "01.12.2014 - 28.02.2022 tarihleri arasında fesih başvurusu yapan aboneler içerisinde fesih işleminin tamamlandığına ilişkin bildirimin 7 gün içinde yapılmadığı abonelerin bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 13.721.769.482,41.-TL'nin milyonda üç (%0,0003)'ü oranında idari para ceza",
+     "oran": 0.0003,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "13.721.769.482,41"
+    },
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Fesihten sonra son fatura 4 ay içinde gönderilmedi.",
+     "ihlal": "01.12.2014 - 28.02.2022 tarihleri arasında fesih işleminden sonra geri kalan alacaklar için borcu olan aboneler içerisinde son faturalarının 4 ay içinde gönderilmemiş abonelerin bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 13.721.769.482,41.-TL'nin yüz binde üç (%0,003)'ü oranında idari para ceza",
+     "oran": 0.003,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "13.721.769.482,41"
+    }
+   ]
+  },
+  {
+   "tarih": "2024-02-07",
+   "no": "2024/İK-SDD/56",
+   "ad": "İnceleme - Fesih Süreçlerine İlişkin Denetim",
+   "isletmeci": "Vodafone Net",
+   "grup": "Vodafone",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/4fd51ba2-9bc3-4214-95ee-811f78387319.pdf",
+   "maddeler": [
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Fesih isteyen abonenin ücretlendirmesi 24 saat içinde durdurulmadı.",
+     "ihlal": "02.12.2014- 28.02.2022 tarihleri arasında yapılan fesih başvuruları içerisinde ücretlendirmenin başvuruyu müteakip 24 saat içinde durdurulmadığı fesih başvuruları bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 3.761.196.057,27.-TL'nin on binde beş (%0,05)'i oranında idari para ceza",
+     "oran": 0.05,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "3.761.196.057,27"
+    },
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Fesih başvurusunun alındığı 24 saat içinde aboneye bildirilmedi.",
+     "ihlal": "02.12.2014 - 28.02.2022 tarihleri arasında fesih başvurusu alınan aboneler içerisinde 24 saat içerisinde başvurunun alındığı bilgilendirmesinin yapılmadığı abonelerin bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 3.761.196.057,27.-TL'nin on binde bir (%0,01)'i oranında idari para ceza",
+     "oran": 0.01,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "3.761.196.057,27"
+    },
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Fesih mevzuattaki sürede yapılmadı.",
+     "ihlal": "02.12.2014 - 28.02.2022 tarihleri arasında fesih başvurusu yapan aboneler içerisinde başvuruyu müteakip mevzuatta belirtilen sürede fesih işlemi gerçekleştirilmeyen abonelerin bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 3.761.196.057,27.-TL'nin on binde beş (%0,05)'i oranında idari para ceza",
+     "oran": 0.05,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "3.761.196.057,27"
+    },
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Feshin tamamlandığı 7 gün içinde aboneye bildirilmedi.",
+     "ihlal": "02.12.2014-28.02.2022 tarihleri arasında fesih başvurusu yapan aboneler içerisinde fesih işleminin tamamlandığına ilişkin bildirimin 7 gün içinde yapılmadığı abonelerin bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 3.761.196.057,27.-TL'nin yüz binde altı (%0,006)'sı oranında idari para ceza",
+     "oran": 0.006,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "3.761.196.057,27"
+    },
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Fesihten sonra son fatura 4 ay içinde gönderilmedi.",
+     "ihlal": "02.12.2014 - 28.02.2022 tarihleri arasında fesih işleminden sonra geri kalan alacaklar için borcu olan aboneler içerisinde son faturalarının 4 ay içinde gönderilmemiş abonelerin bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 3.761.196.057,27.-TL'nin yüz binde on beş (%0,015)'i oranında idari para ceza",
+     "oran": 0.015,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "3.761.196.057,27"
+    },
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "e-Devlet'ten gelen fesih başvuruları işleme alınmadı.",
+     "ihlal": "2020 yılının Ekim ayı ile 2022 yılı Şubat ayı dönem aralığında abonelerin eDK üzerinden yapılan fesih başvurularını iletebilmeleri için sistemlerin çalışır halde tutulmaması ve söz konusu başvuruların işleme alınmaması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 3.761.196.057,27.-TL'nin yüz binde beş (%0,005)'i oranında idari para ceza",
+     "oran": 0.005,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "3.761.196.057,27"
+    }
+   ]
+  },
+  {
+   "tarih": "2024-02-07",
+   "no": "2024/İK-SDD/54",
+   "ad": "İnceleme - Sosyal Açıdan Desteklenmesi Gereken Kesimler",
+   "isletmeci": "Superonline",
+   "grup": "Turkcell",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/451d83f7-63f0-422f-ada2-8f9ee0a546c6.pdf",
+   "maddeler": [
+    {
+     "konu": "Engelli, gazi ve şehit yakını hakları",
+     "ozet": "Bazı tarifelerde en az %25 indirim ya da ek fayda uygulanmadı.",
+     "ihlal": "Superonline İletişim Hizmetleri Anonim Şirketi tarafından Usul ve Esasların söz konusu maddesinin yürürlük tarihinden sonra asgari %25 indirim/ek faydanın uygulanmadığı tarifelerin bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 6.865.092.330,27.-TL'nin yüzbinde onüçü (%0,013) oranında idari para ceza",
+     "oran": 0.013,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "6.865.092.330,27"
+    }
+   ]
+  },
+  {
+   "tarih": "2024-02-07",
+   "no": "2024/İK-SDD/54",
+   "ad": "İnceleme - Sosyal Açıdan Desteklenmesi Gereken Kesimler",
+   "isletmeci": "Superonline",
+   "grup": "Turkcell",
+   "yaptirim": "Yazılı uyarı",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/451d83f7-63f0-422f-ada2-8f9ee0a546c6.pdf",
+   "maddeler": [
+    {
+     "konu": "Engelli, gazi ve şehit yakını hakları",
+     "ozet": "Bu abonelere yönelik bir hizmet geç sunuldu, eksik sunuldu ya da raporlanmadı.",
+     "ihlal": "söz konusu hizmetin 01.01.2019 olan yürürlük tarihi itibarıyla sunulmaya başlanmaması ve 2021 III. Çeyrek döneminde gecikmeli olarak sunulmaya başlanması nedeniyle",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    }
+   ]
+  },
+  {
+   "tarih": "2024-02-07",
+   "no": "2024/İK-SDD/54",
+   "ad": "İnceleme - Sosyal Açıdan Desteklenmesi Gereken Kesimler",
+   "isletmeci": "Türk Telekom",
+   "grup": "Türk Telekom",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/451d83f7-63f0-422f-ada2-8f9ee0a546c6.pdf",
+   "maddeler": [
+    {
+     "konu": "Engelli, gazi ve şehit yakını hakları",
+     "ozet": "Bazı tarifelerde en az %25 indirim ya da ek fayda uygulanmadı.",
+     "ihlal": "Türk Telekomünikasyon Anonim Şirketi tarafından Usul ve Esasların söz konusu maddesinin yürürlük tarihinden sonra asgari %25 indirim/ek faydanın uygulanmadığı tarifelerin bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 14.690.327.391,75.-TL'nin yüz binde otuzbeşi (%0,035) oranında idari para ceza",
+     "oran": 0.035,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "14.690.327.391,75"
+    }
+   ]
+  },
+  {
+   "tarih": "2024-02-07",
+   "no": "2024/İK-SDD/54",
+   "ad": "İnceleme - Sosyal Açıdan Desteklenmesi Gereken Kesimler",
+   "isletmeci": "Türk Telekom",
+   "grup": "Türk Telekom",
+   "yaptirim": "Yazılı uyarı",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/451d83f7-63f0-422f-ada2-8f9ee0a546c6.pdf",
+   "maddeler": [
+    {
+     "konu": "Engelli, gazi ve şehit yakını hakları",
+     "ozet": "Bu abonelere yönelik bir hizmet geç sunuldu, eksik sunuldu ya da raporlanmadı.",
+     "ihlal": "Raporlama, işbu Usul ve Esasların ilgili maddelerinin yürürlüğe girdiği tarihten sonraki ilk raporlama döneminde başlar.\" hükmü kapsamında; Türk Telekomünikasyon Anonim Şirketi tarafından Nisan 2019 itibarıyla gönderilmeye başlanması gereken Usul ve Esasların \"Görüntülü Çağrı Merkezi\" başlıklı 7'nci maddesi verilerinin 2019-IV., 2020-I., 2020-II., 2020-III. ve 2020-IV Çeyrekleri ve \"Yazılı Çağrı Merkezi\" başlıklı 8'inci maddesi verilerinin ise 2020-I., 2020-II., 2020-III. ve 2020-IV Çeyrekleri için raporlanmaması nedeniyle",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    }
+   ]
+  },
+  {
+   "tarih": "2024-02-07",
+   "no": "2024/İK-SDD/54",
+   "ad": "İnceleme - Sosyal Açıdan Desteklenmesi Gereken Kesimler",
+   "isletmeci": "TT Mobil",
+   "grup": "Türk Telekom",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/451d83f7-63f0-422f-ada2-8f9ee0a546c6.pdf",
+   "maddeler": [
+    {
+     "konu": "Engelli, gazi ve şehit yakını hakları",
+     "ozet": "Bazı tarifelerde en az %25 indirim ya da ek fayda uygulanmadı.",
+     "ihlal": "TT Mobil İletişim Hizmetleri Anonim Şirketi tarafından Usul ve Esasların söz konusu maddesinin yürürlük tarihinden sonra asgari %25 indirim/ek faydanın uygulanmadığı tarifelerin bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 11.198.697.612,80.-TL'nin on binde üçü (%0,03) oranında idari para ceza",
+     "oran": 0.03,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "11.198.697.612,80"
+    }
+   ]
+  },
+  {
+   "tarih": "2024-02-07",
+   "no": "2024/İK-SDD/54",
+   "ad": "İnceleme - Sosyal Açıdan Desteklenmesi Gereken Kesimler",
+   "isletmeci": "TT Mobil",
+   "grup": "Türk Telekom",
+   "yaptirim": "Yazılı uyarı",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/451d83f7-63f0-422f-ada2-8f9ee0a546c6.pdf",
+   "maddeler": [
+    {
+     "konu": "Engelli, gazi ve şehit yakını hakları",
+     "ozet": "Bu abonelere yönelik bir hizmet geç sunuldu, eksik sunuldu ya da raporlanmadı.",
+     "ihlal": "Raporlama, işbu Usul ve Esasların ilgili maddelerinin yürürlüğe girdiği tarihten sonraki ilk raporlama döneminde başlar.\" hükmü kapsamında; TT Mobil İletişim Hizmetleri Anonim Şirketi tarafından Nisan 2019 itibarıyla gönderilmeye başlanması gereken Usul ve Esasların \"Görüntülü Çağrı Merkezi\" başlıklı 7'nci maddesi verilerinin 2019-IV., 2020-I., 2020-II., 2020-III. ve 2020-IV Çeyrekleri ve \"Yazılı Çağrı Merkezi\" başlıklı 8'inci maddesi verilerinin ise 2020-I., 2020-II., 2020-III. ve 2020-IV Çeyrekleri için raporlanmaması nedeniyle",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    },
+    {
+     "konu": "Engelli, gazi ve şehit yakını hakları",
+     "ozet": "Bu abonelere yönelik bir hizmet geç sunuldu, eksik sunuldu ya da raporlanmadı.",
+     "ihlal": "söz konusu hizmetin yürürlük tarihi itibarıyla sunulmaya başlanmaması ve Şubat 2021 tarihi itibarıyla gecikmeli olarak sunulmaya başlanması nedeniyle",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    }
+   ]
+  },
+  {
+   "tarih": "2024-02-07",
+   "no": "2024/İK-SDD/54",
+   "ad": "İnceleme - Sosyal Açıdan Desteklenmesi Gereken Kesimler",
+   "isletmeci": "TTNET",
+   "grup": "Türk Telekom",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/451d83f7-63f0-422f-ada2-8f9ee0a546c6.pdf",
+   "maddeler": [
+    {
+     "konu": "Engelli, gazi ve şehit yakını hakları",
+     "ozet": "Bazı tarifelerde en az %25 indirim ya da ek fayda uygulanmadı.",
+     "ihlal": "TTNET Anonim Şirketi tarafından Usul ve Esasların söz konusu maddesinin yürürlük tarihinden sonra asgari %25 indirim/ek faydanın uygulanmadığı tarifelerin bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 10.828.140.082,61.-TL'nin yüz binde üçü (%0,003) oranında idari para ceza",
+     "oran": 0.003,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "10.828.140.082,61"
+    }
+   ]
+  },
+  {
+   "tarih": "2024-02-07",
+   "no": "2024/İK-SDD/54",
+   "ad": "İnceleme - Sosyal Açıdan Desteklenmesi Gereken Kesimler",
+   "isletmeci": "TTNET",
+   "grup": "Türk Telekom",
+   "yaptirim": "Yazılı uyarı",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/451d83f7-63f0-422f-ada2-8f9ee0a546c6.pdf",
+   "maddeler": [
+    {
+     "konu": "Engelli, gazi ve şehit yakını hakları",
+     "ozet": "Bu abonelere yönelik bir hizmet geç sunuldu, eksik sunuldu ya da raporlanmadı.",
+     "ihlal": "Raporlama, işbu Usul ve Esasların ilgili maddelerinin yürürlüğe girdiği tarihten sonraki ilk raporlama döneminde başlar.\" hükmü kapsamında; TTNET Anonim Şirketi tarafından Nisan 2019 itibarıyla gönderilmeye başlanması gereken Usul ve Esasların \"Görüntülü Çağrı Merkezi\" başlıklı 7'nci maddesi verilerinin 2019-IV., 2020-I., 2020-II., 2020-III. ve 2020-IV Çeyrekleri ve \"Yazılı Çağrı Merkezi\" başlıklı 8'inci maddesi verilerinin ise 2020-I., 2020-II., 2020-III. ve 2020-IV Çeyrekleri için raporlanmaması nedeniyle",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    }
+   ]
+  },
+  {
+   "tarih": "2024-02-07",
+   "no": "2024/İK-SDD/54",
+   "ad": "İnceleme - Sosyal Açıdan Desteklenmesi Gereken Kesimler",
+   "isletmeci": "Turkcell",
+   "grup": "Turkcell",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/451d83f7-63f0-422f-ada2-8f9ee0a546c6.pdf",
+   "maddeler": [
+    {
+     "konu": "Engelli, gazi ve şehit yakını hakları",
+     "ozet": "Bazı tarifelerde en az %25 indirim ya da ek fayda uygulanmadı.",
+     "ihlal": "Turkcell İletişim Hizmetleri Anonim Şirketi tarafından Usul ve Esasların söz konusu maddesinin yürürlük tarihinden sonra asgari %25 indirim/ek faydanın uygulanmadığı tarifelerin bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 20.839.281.736,48.-TL'nin milyonda beşi (%0,0005) oranında idari para ceza",
+     "oran": 0.0005,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "20.839.281.736,48"
+    }
+   ]
+  },
+  {
+   "tarih": "2024-02-07",
+   "no": "2024/İK-SDD/54",
+   "ad": "İnceleme - Sosyal Açıdan Desteklenmesi Gereken Kesimler",
+   "isletmeci": "Turkcell",
+   "grup": "Turkcell",
+   "yaptirim": "Yazılı uyarı",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/451d83f7-63f0-422f-ada2-8f9ee0a546c6.pdf",
+   "maddeler": [
+    {
+     "konu": "Engelli, gazi ve şehit yakını hakları",
+     "ozet": "Bu abonelere yönelik bir hizmet geç sunuldu, eksik sunuldu ya da raporlanmadı.",
+     "ihlal": "söz konusu hizmetin yürürlük tarihi itibarıyla sunulmaya başlanmaması ve 31.12.2019 tarihi itibarıyla gecikmeli olarak sunulmaya başlanması nedeniyle",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    },
+    {
+     "konu": "Engelli, gazi ve şehit yakını hakları",
+     "ozet": "Bu abonelere yönelik bir hizmet geç sunuldu, eksik sunuldu ya da raporlanmadı.",
+     "ihlal": "söz konusu hizmetin yürürlük tarihi itibarıyla sunulmaya başlanmaması ve 2019 II. Çeyrek itibarıyla gecikmeli olarak sunulmaya başlanması nedeniyle",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    }
+   ]
+  },
+  {
+   "tarih": "2024-02-07",
+   "no": "2024/İK-SDD/54",
+   "ad": "İnceleme - Sosyal Açıdan Desteklenmesi Gereken Kesimler",
+   "isletmeci": "Vodafone",
+   "grup": "Vodafone",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/451d83f7-63f0-422f-ada2-8f9ee0a546c6.pdf",
+   "maddeler": [
+    {
+     "konu": "Engelli, gazi ve şehit yakını hakları",
+     "ozet": "Bazı tarifelerde en az %25 indirim ya da ek fayda uygulanmadı.",
+     "ihlal": "Vodafone Telekomünikasyon Anonim Şirketi tarafından Usul ve Esasların söz konusu maddesinin yürürlük tarihinden sonra asgari %25 indirim/ek faydanın uygulanmadığı tarifelerin bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 13.721.769.482,41.-TL'nin yüz binde yetmiş dördü (%0,074) oranında idari para ceza",
+     "oran": 0.074,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "13.721.769.482,41"
+    }
+   ]
+  },
+  {
+   "tarih": "2024-02-07",
+   "no": "2024/İK-SDD/54",
+   "ad": "İnceleme - Sosyal Açıdan Desteklenmesi Gereken Kesimler",
+   "isletmeci": "Vodafone",
+   "grup": "Vodafone",
+   "yaptirim": "Yazılı uyarı",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/451d83f7-63f0-422f-ada2-8f9ee0a546c6.pdf",
+   "maddeler": [
+    {
+     "konu": "Engelli, gazi ve şehit yakını hakları",
+     "ozet": "Bu abonelere yönelik bir hizmet geç sunuldu, eksik sunuldu ya da raporlanmadı.",
+     "ihlal": "söz konusu hizmetin 01.03.2019 olan yürürlük tarihi itibarıyla sunulmaya başlanmaması ve 16.09.2019 tarihi itibarıyla gecikmeli sunulmaya başlanması, 21- 22.11.2022 tarihleri arasında gerçekleştirilen yerinde denetim itibarıyla uygulamanın gösterilememesi ve söz konusu hizmetin aktif olarak sunulamadığının anlaşılması nedeniyle",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    },
+    {
+     "konu": "Engelli, gazi ve şehit yakını hakları",
+     "ozet": "Bu abonelere yönelik bir hizmet geç sunuldu, eksik sunuldu ya da raporlanmadı.",
+     "ihlal": "söz konusu hizmetin 01.01.2019 olan yürürlük tarihi itibarıyla sunulmaya başlanmaması ve 04.04.2019 tarihi itibarıyla gecikmeli sunulmaya başlanması nedeniyle",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    },
+    {
+     "konu": "Engelli, gazi ve şehit yakını hakları",
+     "ozet": "Bu abonelere yönelik bir hizmet geç sunuldu, eksik sunuldu ya da raporlanmadı.",
+     "ihlal": "söz konusu hizmetin yerinde denetim esnasında gösterilememesi ve halen aktif olarak sunulmaması nedeniyle",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    },
+    {
+     "konu": "Engelli, gazi ve şehit yakını hakları",
+     "ozet": "Bu abonelere yönelik bir hizmet geç sunuldu, eksik sunuldu ya da raporlanmadı.",
+     "ihlal": "söz konusu hizmetin, Aralık 2021 tarihinden 21-22.11.2022 tarihleri arasında gerçekleştirilen yerinde denetim tarihine kadar aktif olarak sunulamadığının anlaşılması ve yerinde denetim tarihi itibarıyla uygulamanın gösterilememesi nedeniyle",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    }
+   ]
+  },
+  {
+   "tarih": "2024-02-07",
+   "no": "2024/İK-SDD/54",
+   "ad": "İnceleme - Sosyal Açıdan Desteklenmesi Gereken Kesimler",
+   "isletmeci": "Vodafone Net",
+   "grup": "Vodafone",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/451d83f7-63f0-422f-ada2-8f9ee0a546c6.pdf",
+   "maddeler": [
+    {
+     "konu": "Engelli, gazi ve şehit yakını hakları",
+     "ozet": "Bazı tarifelerde en az %25 indirim ya da ek fayda uygulanmadı.",
+     "ihlal": "Vodafone Net İletişim Hizmetleri Anonim Şirketi tarafından Usul ve Esasların söz konusu maddesinin yürürlük tarihinden sonra asgari %25 indirim/ek faydanın uygulanmadığı tarifelerin bulunması nedeniyle",
+     "dayanak": "2021 yılı net satış tutarı olan 3.761.196.057,27.-TL'nin on binde biri (%0,01) oranında idari para ceza",
+     "oran": 0.01,
+     "oran_yazi": null,
+     "matrah_yili": 2021,
+     "matrah": "3.761.196.057,27"
+    }
+   ]
+  },
+  {
+   "tarih": "2024-02-07",
+   "no": "2024/İK-SDD/54",
+   "ad": "İnceleme - Sosyal Açıdan Desteklenmesi Gereken Kesimler",
+   "isletmeci": "Vodafone Net",
+   "grup": "Vodafone",
+   "yaptirim": "Yazılı uyarı",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/451d83f7-63f0-422f-ada2-8f9ee0a546c6.pdf",
+   "maddeler": [
+    {
+     "konu": "Engelli, gazi ve şehit yakını hakları",
+     "ozet": "Bu abonelere yönelik bir hizmet geç sunuldu, eksik sunuldu ya da raporlanmadı.",
+     "ihlal": "23-24.11.2022 tarihlerinde yapılan yerinde denetim sırasında söz konusu hizmetin abonelerin hizmet seçimine ilişkin tuşlamalar yapılmasını müteakip gerçek kişiye bağlanacak şekilde kurgulanmış olduğunun görülmesi nedeniyle",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    },
+    {
+     "konu": "Engelli, gazi ve şehit yakını hakları",
+     "ozet": "Bu abonelere yönelik bir hizmet geç sunuldu, eksik sunuldu ya da raporlanmadı.",
+     "ihlal": "söz konusu hizmetin 01.03.2019 olan yürürlük tarihi itibarıyla sunulmaya başlanmaması ve Eylül 2019 itibarıyla gecikmeli sunulması, 23-24.11.2022 tarihleri arasında gerçekleştirilen yerinde denetim itibarıyla uygulamanın gösterilememesi ve söz konusu hizmetin aktif olarak sunulamadığının anlaşılması nedeniyle",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    },
+    {
+     "konu": "Engelli, gazi ve şehit yakını hakları",
+     "ozet": "Bu abonelere yönelik bir hizmet geç sunuldu, eksik sunuldu ya da raporlanmadı.",
+     "ihlal": "söz konusu hizmetin 01.01.2019 olan yürürlük tarihi itibarıyla sunulmaya başlanmaması ve 01 Temmuz 2022 tarihi itibarıyla gecikmeli sunulmaya başlanması nedeniyle",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    },
+    {
+     "konu": "Engelli, gazi ve şehit yakını hakları",
+     "ozet": "Bu abonelere yönelik bir hizmet geç sunuldu, eksik sunuldu ya da raporlanmadı.",
+     "ihlal": "söz konusu bilgilendirmenin tüm abonelere yılda 2 kez yapılması gerekirken Vodafone Net İletişim Hizmetleri Anonim Şirketi tarafından 2019 yılında bir kez bilgilendirme yapılması nedeniyle",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    }
+   ]
+  },
+  {
+   "tarih": "2023-08-15",
+   "no": "2023/İK-THD/242",
+   "ad": "Çağrı Merkezi Hizmetine İlişkin Hizmet Kalitesi Yükümlülüklerini Yerine Getirmeyen İşletmecilerin Uyarılması (2021-2022 Bütün Dönemler)",
+   "isletmeci": "TT Mobil",
+   "grup": "Türk Telekom",
+   "yaptirim": "Yazılı uyarı",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/a5846fa6-e5f8-4017-b616-48191086f27f.pdf",
+   "maddeler": [
+    {
+     "konu": "Çağrı merkezi",
+     "ozet": "Müşteri hizmetleri çağrılara hedeflenen sürede cevap vermedi.",
+     "ihlal": "Kurumumuza yaptığı 2022 yılı ikinci dönem hizmet kalitesi bildiriminde \"Müşteri hizmetleri için cevap verme süresi\" hizmet kalitesi ölçütünün % 80'lik hedef değerini %65,62 ile sağlayamadığı",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    }
+   ]
+  },
+  {
+   "tarih": "2023-08-15",
+   "no": "2023/İK-THD/242",
+   "ad": "Çağrı Merkezi Hizmetine İlişkin Hizmet Kalitesi Yükümlülüklerini Yerine Getirmeyen İşletmecilerin Uyarılması (2021-2022 Bütün Dönemler)",
+   "isletmeci": "Turkcell",
+   "grup": "Turkcell",
+   "yaptirim": "Yazılı uyarı",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/a5846fa6-e5f8-4017-b616-48191086f27f.pdf",
+   "maddeler": [
+    {
+     "konu": "Çağrı merkezi",
+     "ozet": "Müşteri hizmetleri çağrılara hedeflenen sürede cevap vermedi.",
+     "ihlal": "Kurumumuza yaptığı 2022 yılı üçüncü dönem hizmet kalitesi bildiriminde \"Müşteri hizmetleri için cevap verme süresi\" hizmet kalitesi ölçütünün % 80'lik hedef değerini %60,13 ile sağlayamadığı",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    }
+   ]
+  },
+  {
+   "tarih": "2023-08-15",
+   "no": "2023/İK-THD/242",
+   "ad": "Çağrı Merkezi Hizmetine İlişkin Hizmet Kalitesi Yükümlülüklerini Yerine Getirmeyen İşletmecilerin Uyarılması (2021-2022 Bütün Dönemler)",
+   "isletmeci": "Superonline",
+   "grup": "Turkcell",
+   "yaptirim": "Yazılı uyarı",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/a5846fa6-e5f8-4017-b616-48191086f27f.pdf",
+   "maddeler": [
+    {
+     "konu": "Çağrı merkezi",
+     "ozet": "Müşteri hizmetleri çağrılara hedeflenen sürede cevap vermedi.",
+     "ihlal": "Kurumumuza yaptığı 2022 yılı üçüncü dönem hizmet kalitesi bildiriminde \"Müşteri hizmetleri için cevap verme süresi\" hizmet kalitesi ölçütünün % 80'lik hedef değerini %59,25 ile sağlayamadığı",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    }
+   ]
+  },
+  {
+   "tarih": "2023-08-15",
+   "no": "2023/İK-THD/242",
+   "ad": "Çağrı Merkezi Hizmetine İlişkin Hizmet Kalitesi Yükümlülüklerini Yerine Getirmeyen İşletmecilerin Uyarılması (2021-2022 Bütün Dönemler)",
+   "isletmeci": "Vodafone",
+   "grup": "Vodafone",
+   "yaptirim": "Yazılı uyarı",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/a5846fa6-e5f8-4017-b616-48191086f27f.pdf",
+   "maddeler": [
+    {
+     "konu": "Çağrı merkezi",
+     "ozet": "Müşteri hizmetleri çağrılara hedeflenen sürede cevap vermedi.",
+     "ihlal": "Kurumumuza yaptığı 2022 yılı dördüncü dönem hizmet kalitesi bildiriminde \"Müşteri hizmetleri için cevap verme süresi\" hizmet kalitesi ölçütünün % 80'lik hedef değerini %63,83 ile sağlayamadığı",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    }
+   ]
+  },
+  {
+   "tarih": "2023-01-17",
+   "no": "2023/İK-THD/26",
+   "ad": "Çağrı Merkezi Hizmetine İlişkin Hizmet Kalitesi Yükümlülüklerinin Yerine Getirilmemesi (2020 3.Dönem)",
+   "isletmeci": "Superonline",
+   "grup": "Turkcell",
+   "yaptirim": "Yazılı uyarı",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/f9811faf-7bb5-4a68-9834-1f4e5b56896c.pdf",
+   "maddeler": [
+    {
+     "konu": "Çağrı merkezi",
+     "ozet": "Müşteri hizmetleri çağrılara hedeflenen sürede cevap vermedi.",
+     "ihlal": "Kurumumuza yaptığı 2020 yılı üçüncü dönem hizmet kalitesi bildiriminde \"Müşteri hizmetleri için cevap verme süresi\" hizmet kalitesi ölçütünün % 80'lik hedef değerinin 2020 yılı üçüncü çeyrek dönemi için %58,21 ile sağlanamaması nedeniyle",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    }
+   ]
+  },
+  {
+   "tarih": "2023-01-17",
+   "no": "2023/İK-THD/26",
+   "ad": "Çağrı Merkezi Hizmetine İlişkin Hizmet Kalitesi Yükümlülüklerinin Yerine Getirilmemesi (2020 3.Dönem)",
+   "isletmeci": "Vodafone Net",
+   "grup": "Vodafone",
+   "yaptirim": "Yazılı uyarı",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/f9811faf-7bb5-4a68-9834-1f4e5b56896c.pdf",
+   "maddeler": [
+    {
+     "konu": "Çağrı merkezi",
+     "ozet": "Tüketici şikâyetleri hedeflenen 24 saatte çözülmedi.",
+     "ihlal": "Kurumumuza yaptığı 2020 yılı üçüncü dönem hizmet kalitesi bildiriminde \"Tüketici Şikayetleri çözüm süresi\" hizmet kalitesi ölçütünün 24 saat veya daha az olması şeklinde belirlenmiş olan hedef değerinin 159,65 saat ile sağlanamadığı",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    }
+   ]
+  },
+  {
+   "tarih": "2021-12-28",
+   "no": "2021/İK-THD/408",
+   "ad": "İdari Yaptırım (2020 Yılı Birinci Çeyrek Dönem Çağrı Merkezi Hizmetine İlişkin Hizmet Kalitesi Yükümlülükleri (TTNet - Turkcell - Vodafone - Millenicom - Andromeda))",
+   "isletmeci": "TTNET",
+   "grup": "Türk Telekom",
+   "yaptirim": "Yazılı uyarı",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/35b0422c-81e6-47af-a828-3021faf3d8b0.pdf",
+   "maddeler": [
+    {
+     "konu": "Çağrı merkezi",
+     "ozet": "Müşteri hizmetleri çağrılara hedeflenen sürede cevap vermedi.",
+     "ihlal": "Kurumumuza yaptığı 2020 yılı birinci dönem hizmet kalitesi bildiriminde \"Müşteri hizmetleri için cevap verme süresi\" hizmet kalitesi ölçütünün % 80'lik hedef değerini %73,69 oranı ile sağlayamadığı",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    }
+   ]
+  },
+  {
+   "tarih": "2021-12-28",
+   "no": "2021/İK-THD/408",
+   "ad": "İdari Yaptırım (2020 Yılı Birinci Çeyrek Dönem Çağrı Merkezi Hizmetine İlişkin Hizmet Kalitesi Yükümlülükleri (TTNet - Turkcell - Vodafone - Millenicom - Andromeda))",
+   "isletmeci": "Turkcell",
+   "grup": "Turkcell",
+   "yaptirim": "Yazılı uyarı",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/35b0422c-81e6-47af-a828-3021faf3d8b0.pdf",
+   "maddeler": [
+    {
+     "konu": "Çağrı merkezi",
+     "ozet": "Müşteri hizmetleri çağrılara hedeflenen sürede cevap vermedi.",
+     "ihlal": "Kurumumuza yaptığı 2020 yılı birinci dönem hizmet kalitesi bildiriminde \"Müşteri hizmetleri için cevap verme süresi\" hizmet kalitesi ölçütünün % 80'lik hedef değerini %76,20 oranı ile sağlayamadığı",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    }
+   ]
+  },
+  {
+   "tarih": "2021-12-28",
+   "no": "2021/İK-THD/408",
+   "ad": "İdari Yaptırım (2020 Yılı Birinci Çeyrek Dönem Çağrı Merkezi Hizmetine İlişkin Hizmet Kalitesi Yükümlülükleri (TTNet - Turkcell - Vodafone - Millenicom - Andromeda))",
+   "isletmeci": "Vodafone",
+   "grup": "Vodafone",
+   "yaptirim": "Yazılı uyarı",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/35b0422c-81e6-47af-a828-3021faf3d8b0.pdf",
+   "maddeler": [
+    {
+     "konu": "Çağrı merkezi",
+     "ozet": "Müşteri hizmetleri çağrılara hedeflenen sürede cevap vermedi.",
+     "ihlal": "Kurumumuza yaptığı 2020 yılı birinci dönem hizmet kalitesi bildiriminde \"Müşteri hizmetleri için cevap verme süresi\" hizmet kalitesi ölçütünün % 80'lik hedef değerini %72,01 oranı ile sağlayamadığı",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    }
+   ]
+  },
+  {
+   "tarih": "2021-06-22",
+   "no": "2021/İK-ETD/169",
+   "ad": "İdari Yaptırım (AKN Uygulamasına İlişkin Tüketici Hakları İhlali (TT Mobil))",
+   "isletmeci": "TT Mobil",
+   "grup": "Türk Telekom",
+   "yaptirim": "Yazılı uyarı",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/3526b543-e0f6-4c08-9ba8-f1a333f9759d.pdf",
+   "maddeler": [
+    {
+     "konu": "Bilgilendirme",
+     "ozet": "Kota dolunca hız düşürülerek adil kullanım uygulaması (AKN) sürdürüldü.",
+     "ihlal": "\"Prime Eksper Aşmayan 10 GB\" tarifesini kullanan abonelere, tarifelerinde belirlenmiş mobil veri kullanım sınırının aşılmasını müteakip hatta tanımlı başka mobil veri hakkı yok ise, hizmete ilişkin mobil veri kullanım hızını 256 Kbps'a düşürülerek devam ettirilmesi suretiyle Adil Kullanım Noktası (AKN) uygulamasına fiilen devam etmesi nedeniyle",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    }
+   ]
+  },
+  {
+   "tarih": "2021-05-04",
+   "no": "2021/İK-THD/122",
+   "ad": "İdari Yaptırım (Sunulmayan Hizmetin Ücretlendirilmesi (Turkcell))",
+   "isletmeci": "Turkcell",
+   "grup": "Turkcell",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/6d7c9b39-6829-4f3a-ac03-67f8ef6ebcdb.pdf",
+   "maddeler": [
+    {
+     "konu": "Faturalama ve ücret",
+     "ozet": "Yurt dışı kullanımı olmayan abonelere yurt dışı ücreti yansıtıldı.",
+     "ihlal": "herhangi bir yurt dışı kullanımı yapılmamış olmasına rağmen sekreter servisi üzerinden kendilerine sesli mesaj bırakılmış abonelere, yurt dışı tarifesi ücreti yansıtılması veya yurt dışı paketinin aktif hale getirilmesi nedeniyle",
+     "dayanak": "2019 yılı net satış tutarı (15.778.478.246,41₺)'nın milyonda onbeş (%0,0015)'i oranında idari para ceza",
+     "oran": 0.0015,
+     "oran_yazi": null,
+     "matrah_yili": 2019,
+     "matrah": "15.778.478.246,41"
+    }
+   ]
+  },
+  {
+   "tarih": "2021-03-16",
+   "no": "2021/İK-THD/76",
+   "ad": "İdari Yaptırım (Tüketici Haklarına İlişkin Mevzuat İhlali (Katlama Kampanyası) (Turkcell))",
+   "isletmeci": "Turkcell",
+   "grup": "Turkcell",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/8d2dfab6-b63c-42f0-b7ea-b39cba8d9693.pdf",
+   "maddeler": [
+    {
+     "konu": "Taahhüt ve cayma bedeli",
+     "ozet": "Taahhüt sürerken paket ve aşım ücretleri artırıldı.",
+     "ihlal": "Katlama/Katlanan Kampanyası kapsamında taahhütlü abonelerin aleyhine olacak şekilde taahhüt süresi içerisinde paket ve paket aşımı ücretlerinde artış yapan Turkcell İletişim Hizmetleri A.Ş.",
+     "dayanak": "2019 yılı net satış tutarı (15.778.478.246,41₺)'nın onbinde sekiz (%0,08)'i oranında idari para ceza",
+     "oran": 0.08,
+     "oran_yazi": null,
+     "matrah_yili": 2019,
+     "matrah": "15.778.478.246,41"
+    },
+    {
+     "konu": "Taahhüt ve cayma bedeli",
+     "ozet": "Taahhütnameye zorunlu bilgiler yazılmadı.",
+     "ihlal": "taahhütnamelerde olması gerekli bilgilere Katlama/Katlanan Kampanyası taahhütnamelerinde yer vermeyen Turkcell İletişim Hizmetleri A.Ş.",
+     "dayanak": "2019 yılı net satış tutarı (15.778.478.246,41₺)'nın onbinde üç (%0,03)'ü oranında idari para ceza",
+     "oran": 0.03,
+     "oran_yazi": null,
+     "matrah_yili": 2019,
+     "matrah": "15.778.478.246,41"
+    },
+    {
+     "konu": "Taahhüt ve cayma bedeli",
+     "ozet": "Telefonla ya da SMS'le alınan taahhütlerde zorunlu bilgiler verilmedi.",
+     "ihlal": "Katlama/Katlanan Kampanyası kapsamında abonelerden çağrı merkezi üzerinden veya kısa mesaj ile alınan taahhütlerde, abonelere verilmesi gerekli bilgileri vermeyen Turkcell İletişim Hizmetleri A.Ş.",
+     "dayanak": "2019 yılı net satış tutarı (15.778.478.246,41₺)'nın onbinde beş (%0,05)'i oranında idari para ceza",
+     "oran": 0.05,
+     "oran_yazi": null,
+     "matrah_yili": 2019,
+     "matrah": "15.778.478.246,41"
+    }
+   ]
+  },
+  {
+   "tarih": "2021-03-16",
+   "no": "2021/İK-SDD/73",
+   "ad": "İnceleme - Hizmet Kesintisi Denetimi (Ramazan Bayramı) (TT Mobil - Turkcell - Vodafone)",
+   "isletmeci": "TT Mobil",
+   "grup": "Türk Telekom",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/3625d265-f60e-460f-90aa-2958e812e7cc.pdf",
+   "maddeler": [
+    {
+     "konu": "Hizmet kesintisi",
+     "ozet": "Haberleşme hizmeti kesintisiz sağlanamadı.",
+     "ihlal": "24.05.2020 tarihinde (Ramazan Bayramı'nın birinci günü) haberleşme hizmetinin kesintisiz sağlanamamış olması nedeniyle",
+     "dayanak": "2019 yılı net satış tutarı (8.657.142.606,74₺)'nın yüzbinde iki (%0,002)'si oranında idari para ceza",
+     "oran": 0.002,
+     "oran_yazi": null,
+     "matrah_yili": 2019,
+     "matrah": "8.657.142.606,74"
+    },
+    {
+     "konu": "Bilgilendirme",
+     "ozet": "Kesinti sırasında Twitter'dan yanıltıcı bilgi verildi.",
+     "ihlal": "24.05.2020 tarihinde resmi Twitter hesabı üzerinden tüketicilere yapılan bilgilendirmenin yanıltıcı olması nedeniyle",
+     "dayanak": "2019 yılı net satış tutarı (8.657.142.606,74₺)'nın yüzbinde iki (%0,002)'si oranında idari para ceza",
+     "oran": 0.002,
+     "oran_yazi": null,
+     "matrah_yili": 2019,
+     "matrah": "8.657.142.606,74"
+    }
+   ]
+  },
+  {
+   "tarih": "2021-03-16",
+   "no": "2021/İK-SDD/73",
+   "ad": "İnceleme - Hizmet Kesintisi Denetimi (Ramazan Bayramı) (TT Mobil - Turkcell - Vodafone)",
+   "isletmeci": "Turkcell",
+   "grup": "Turkcell",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/3625d265-f60e-460f-90aa-2958e812e7cc.pdf",
+   "maddeler": [
+    {
+     "konu": "Hizmet kesintisi",
+     "ozet": "Haberleşme hizmeti kesintisiz sağlanamadı.",
+     "ihlal": "24.05.2020 tarihinde (Ramazan Bayramı'nın birinci günü) haberleşme hizmetinin kesintisiz sağlanamamış olması nedeniyle",
+     "dayanak": "2019 yılı net satış tutarı (15.778.478.246,41)'nın onbinde bir (%0,01)' i oranında idari para ceza",
+     "oran": 0.01,
+     "oran_yazi": null,
+     "matrah_yili": 2019,
+     "matrah": "15.778.478.246,41"
+    },
+    {
+     "konu": "Bilgilendirme",
+     "ozet": "Kesinti sırasında Twitter'dan yanıltıcı bilgi verildi.",
+     "ihlal": "24.05.2020 tarihinde resmi Twitter hesabı üzerinden tüketicilere yapılan bilgilendirmenin yanıltıcı olması nedeniyle",
+     "dayanak": "2019 yılı net satış tutarı (15.778.478.246,41)'nın yüzbinde iki (%0,002)'si oranında idari para ceza",
+     "oran": 0.002,
+     "oran_yazi": null,
+     "matrah_yili": 2019,
+     "matrah": "15.778.478.246,41"
+    }
+   ]
+  },
+  {
+   "tarih": "2021-03-16",
+   "no": "2021/İK-SDD/73",
+   "ad": "İnceleme - Hizmet Kesintisi Denetimi (Ramazan Bayramı) (TT Mobil - Turkcell - Vodafone)",
+   "isletmeci": "Vodafone",
+   "grup": "Vodafone",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/3625d265-f60e-460f-90aa-2958e812e7cc.pdf",
+   "maddeler": [
+    {
+     "konu": "Hizmet kesintisi",
+     "ozet": "Haberleşme hizmeti kesintisiz sağlanamadı.",
+     "ihlal": "24.05.2020 tarihinde (Ramazan Bayramı'nın birinci günü) haberleşme hizmetinin kesintisiz sağlanamamış olması nedeniyle",
+     "dayanak": "2019 yılı net satış tutarı (10.429.506.649,33)'nın yüzbinde altı (%0,006)'sı oranında idari para ceza",
+     "oran": 0.006,
+     "oran_yazi": null,
+     "matrah_yili": 2019,
+     "matrah": "10.429.506.649,33"
+    },
+    {
+     "konu": "Bilgilendirme",
+     "ozet": "Kesinti sırasında Twitter'dan yanıltıcı bilgi verildi.",
+     "ihlal": "24.05.2020 tarihinde resmi Twitter hesabı üzerinden tüketicilere yapılan bilgilendirmenin yanıltıcı olması nedeniyle",
+     "dayanak": "2019 yılı net satış tutarı (10.429.506.649,33)'nın yüzbinde iki (%0,002)'si oranında idari para ceza",
+     "oran": 0.002,
+     "oran_yazi": null,
+     "matrah_yili": 2019,
+     "matrah": "10.429.506.649,33"
+    }
+   ]
+  },
+  {
+   "tarih": "2020-10-27",
+   "no": "2020/İK-THD/296",
+   "ad": "İdari Yaptırım (2019 Yılı Dördüncü Çeyrek Dönem Hizmet Kalitesi Yükümlülüğü (Turkcell - Vodafone - Vodafone Net))",
+   "isletmeci": "Turkcell",
+   "grup": "Turkcell",
+   "yaptirim": "Yazılı uyarı",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/5dba082e-4e85-49a5-902d-f2763f8f768e.pdf",
+   "maddeler": [
+    {
+     "konu": "Çağrı merkezi",
+     "ozet": "Müşteri hizmetleri çağrılara hedeflenen sürede cevap vermedi.",
+     "ihlal": "Kurumumuza yaptığı 2019 yılı dördüncü dönem hizmet kalitesi bildiriminde \"Müşteri hizmetleri için cevap verme süresi\" hizmet kalitesi ölçütünün % 80'lik hedef değerini %66,74 oranı ile sağlayamadığı",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    }
+   ]
+  },
+  {
+   "tarih": "2020-10-27",
+   "no": "2020/İK-THD/296",
+   "ad": "İdari Yaptırım (2019 Yılı Dördüncü Çeyrek Dönem Hizmet Kalitesi Yükümlülüğü (Turkcell - Vodafone - Vodafone Net))",
+   "isletmeci": "Vodafone",
+   "grup": "Vodafone",
+   "yaptirim": "Yazılı uyarı",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/5dba082e-4e85-49a5-902d-f2763f8f768e.pdf",
+   "maddeler": [
+    {
+     "konu": "Çağrı merkezi",
+     "ozet": "Müşteri hizmetleri çağrılara hedeflenen sürede cevap vermedi.",
+     "ihlal": "Kurumumuza yaptığı 2019 yılı dördüncü dönem hizmet kalitesi bildiriminde \"Müşteri hizmetleri için cevap verme süresi\" hizmet kalitesi ölçütünün % 80'lik hedef değerini %64,95 oranı ile sağlayamadığı",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    }
+   ]
+  },
+  {
+   "tarih": "2020-10-27",
+   "no": "2020/İK-THD/296",
+   "ad": "İdari Yaptırım (2019 Yılı Dördüncü Çeyrek Dönem Hizmet Kalitesi Yükümlülüğü (Turkcell - Vodafone - Vodafone Net))",
+   "isletmeci": "Vodafone Net",
+   "grup": "Vodafone",
+   "yaptirim": "Yazılı uyarı",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/5dba082e-4e85-49a5-902d-f2763f8f768e.pdf",
+   "maddeler": [
+    {
+     "konu": "Çağrı merkezi",
+     "ozet": "Müşteri hizmetleri çağrılara hedeflenen sürede cevap vermedi.",
+     "ihlal": "Kurumumuza yaptığı 2019 yılı dördüncü dönem hizmet kalitesi bildiriminde \"Müşteri hizmetleri için cevap verme süresi\" hizmet kalitesi ölçütünün % 80'lik hedef değerini %76,66 oranı ile sağlayamadığı",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    }
+   ]
+  },
+  {
+   "tarih": "2020-09-01",
+   "no": "2020/İK-THD/251",
+   "ad": "İdari Yaptırım (Abonelik İptaline İlişkin Mevzuat İhlali (TTNET AŞ))",
+   "isletmeci": "TTNET",
+   "grup": "Türk Telekom",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/60fc24b6-4129-4da3-bf41-42ccb0e34a1e.pdf",
+   "maddeler": [
+    {
+     "konu": "Taahhüt ve cayma bedeli",
+     "ozet": "Yeni adresinde hizmet verilemediği için iptal eden abonelerden kurulum ücreti alındı.",
+     "ihlal": "28.04.2018 tarihinden itibaren, yerleşim yeri değişikliği nedeniyle yeni yerleşim yerinde aynı nitelikte hizmet sunulmaması yüzünden aboneliklerini iptal eden abonelere cayma bedeli olarak kurulum ücretini haksız bir şekilde yansıtması nedeni ile",
+     "dayanak": "2019 yılı net satış tutarı (6.907.616.443,22₺)'nın yüz binde on dört (%0,014)'ü oranında idari para ceza",
+     "oran": 0.014,
+     "oran_yazi": null,
+     "matrah_yili": 2019,
+     "matrah": "6.907.616.443,22"
+    }
+   ]
+  },
+  {
+   "tarih": "2020-09-01",
+   "no": "2020/İK-THD/250",
+   "ad": "İdari Yaptırım (TŞYS Entegrasyon İhlali (Türk Telekom - TT Mobil - TTNET AŞ - Vodafone - Vodafone Net - TNT International))",
+   "isletmeci": "TT Mobil",
+   "grup": "Türk Telekom",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/51d638b3-78ef-4724-a68e-424d4ad4fc18.pdf",
+   "maddeler": [
+    {
+     "konu": "Şikâyet süreci",
+     "ozet": "Tüketici şikâyet sistemi belirlenen tarihte devreye alınmadı.",
+     "ihlal": "şikâyet sistemini mezkûr Usul ve Esaslarda belirlenen tarihte devreye almaması nedeni ile",
+     "dayanak": "2019 yılı net satış tutarı (8.657.142.606,74₺)'nın yüz binde yedi (%0,007)'si oranında idari para ceza",
+     "oran": 0.007,
+     "oran_yazi": null,
+     "matrah_yili": 2019,
+     "matrah": "8.657.142.606,74"
+    }
+   ]
+  },
+  {
+   "tarih": "2020-09-01",
+   "no": "2020/İK-THD/250",
+   "ad": "İdari Yaptırım (TŞYS Entegrasyon İhlali (Türk Telekom - TT Mobil - TTNET AŞ - Vodafone - Vodafone Net - TNT International))",
+   "isletmeci": "Türk Telekom",
+   "grup": "Türk Telekom",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/51d638b3-78ef-4724-a68e-424d4ad4fc18.pdf",
+   "maddeler": [
+    {
+     "konu": "Şikâyet süreci",
+     "ozet": "Tüketici şikâyet sistemi belirlenen tarihte devreye alınmadı.",
+     "ihlal": "şikâyet sistemini mezkûr Usul ve Esaslarda belirlenen tarihte devreye almaması nedeni ile",
+     "dayanak": "2019 yılı net satış tutarı (10.599.714.387,24₺)'nın yüz binde yedi (%0,007)'si oranında idari para ceza",
+     "oran": 0.007,
+     "oran_yazi": null,
+     "matrah_yili": 2019,
+     "matrah": "10.599.714.387,24"
+    }
+   ]
+  },
+  {
+   "tarih": "2020-09-01",
+   "no": "2020/İK-THD/250",
+   "ad": "İdari Yaptırım (TŞYS Entegrasyon İhlali (Türk Telekom - TT Mobil - TTNET AŞ - Vodafone - Vodafone Net - TNT International))",
+   "isletmeci": "TTNET",
+   "grup": "Türk Telekom",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/51d638b3-78ef-4724-a68e-424d4ad4fc18.pdf",
+   "maddeler": [
+    {
+     "konu": "Şikâyet süreci",
+     "ozet": "Tüketici şikâyet sistemi belirlenen tarihte devreye alınmadı.",
+     "ihlal": "şikâyet sistemini mezkûr Usul ve Esaslarda belirlenen tarihte devreye almaması nedeni ile",
+     "dayanak": "2019 yılı net satış tutarı (6.907.616.443,22₺)'nın yüz binde yedi (%0,007)'si oranında idari para ceza",
+     "oran": 0.007,
+     "oran_yazi": null,
+     "matrah_yili": 2019,
+     "matrah": "6.907.616.443,22"
+    }
+   ]
+  },
+  {
+   "tarih": "2020-09-01",
+   "no": "2020/İK-THD/250",
+   "ad": "İdari Yaptırım (TŞYS Entegrasyon İhlali (Türk Telekom - TT Mobil - TTNET AŞ - Vodafone - Vodafone Net - TNT International))",
+   "isletmeci": "Vodafone",
+   "grup": "Vodafone",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/51d638b3-78ef-4724-a68e-424d4ad4fc18.pdf",
+   "maddeler": [
+    {
+     "konu": "Şikâyet süreci",
+     "ozet": "Tüketici şikâyet sistemi belirlenen tarihte devreye alınmadı.",
+     "ihlal": "şikâyet sistemini mezkûr Usul ve Esaslarda belirlenen tarihte devreye almaması nedeni ile",
+     "dayanak": "2019 yılı net satış tutarı (10.429.506.649,33₺)'nın milyonda otuz beş (%0,0035)'i oranında idari para ceza",
+     "oran": 0.0035,
+     "oran_yazi": null,
+     "matrah_yili": 2019,
+     "matrah": "10.429.506.649,33"
+    }
+   ]
+  },
+  {
+   "tarih": "2020-09-01",
+   "no": "2020/İK-THD/250",
+   "ad": "İdari Yaptırım (TŞYS Entegrasyon İhlali (Türk Telekom - TT Mobil - TTNET AŞ - Vodafone - Vodafone Net - TNT International))",
+   "isletmeci": "Vodafone Net",
+   "grup": "Vodafone",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/51d638b3-78ef-4724-a68e-424d4ad4fc18.pdf",
+   "maddeler": [
+    {
+     "konu": "Şikâyet süreci",
+     "ozet": "Tüketici şikâyet sistemi belirlenen tarihte devreye alınmadı.",
+     "ihlal": "şikâyet sistemini mezkûr Usul ve Esaslarda belirlenen tarihte devreye almaması nedeni ile",
+     "dayanak": "2019 yılı net satış tutarı (2.025.155.277,78₺)'nın milyonda otuz beş (%0,0035)'i oranında idari para ceza",
+     "oran": 0.0035,
+     "oran_yazi": null,
+     "matrah_yili": 2019,
+     "matrah": "2.025.155.277,78"
+    }
+   ]
+  },
+  {
+   "tarih": "2020-07-22",
+   "no": "2020/İK-THD/212",
+   "ad": "İdari Yaptırım (Faturalama İhlali (Yazlık İnternet Paketi Kampanyası) (TTNET))",
+   "isletmeci": "TTNET",
+   "grup": "Türk Telekom",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/f066424f-cd70-49ec-8ecc-a0b88b4db56f.pdf",
+   "maddeler": [
+    {
+     "konu": "Faturalama ve ücret",
+     "ozet": "Aynı paketi kullanmaya devam eden abonelerin ücreti artırıldı.",
+     "ihlal": "2016 veya 2017 yılında \"Yazlık İnternet 2016\" paketine abone olup, 2018 yılında da aynı paketi kullanmaya devam eden abonelere sistemsel aksaklık sonucu ücret artışı yaptığı tespit edilen TTNET A.Ş.",
+     "dayanak": "2018 yılı net satış tutarı (5.899.049.185,01₺)'nın onbinde bir (%0,01)''i oranında idari para ceza",
+     "oran": 0.01,
+     "oran_yazi": null,
+     "matrah_yili": 2018,
+     "matrah": "5.899.049.185,01"
+    }
+   ]
+  },
+  {
+   "tarih": "2020-07-22",
+   "no": "2020/İK-THD/211",
+   "ad": "İdari Yaptırım (2018/DK-THD/116 Nolu Kurul Kararı'nın İhlali (TTMobil - Turkcell))",
+   "isletmeci": "TT Mobil",
+   "grup": "Türk Telekom",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/c730575e-8592-44f1-b1ee-80c8c285318c.pdf",
+   "maddeler": [
+    {
+     "konu": "İade ve bakiye",
+     "ozet": "Faturasız hat kapatılınca kalan bakiye için bilgilendirme ya da iade zamanında yapılmadı.",
+     "ihlal": "Ağustos – Eylül 2019 dönemleri arasında abonelere yapılacak iadelerin 15 günü aşan sürelerde yapıldığının tespitine ilişkin ihlali nedeni ile, Bilgi Teknolojileri ve İletişim Kurumu İdari Yaptırımlar Yönetmeliği'nin \"Tüketici haklarına ilişkin ihlaller\" başlıklı 12'nci maddesinin üçüncü fıkrasında yer alan; \"(3) (Ek:RG-29/9/2018-30550) İşletmecinin birinci ve ikinci fıkralarda sayılan fiiller dışında tüketici haklarına ilişkin ilgili mevzuatı ihlal etmesi halinde işletmecinin bir önceki takvim yılındaki net satışlarının yüzde üçüne (%3) kadar idari para cezası uygulanır.\" hükmüne konu mevzuat ihlali fiillerinin işletmecinin sistemlerinde yaşanan aksaklıktan kaynaklı aynı fiil nedeni ile",
+     "dayanak": "2018 yılı net satış tutarı (7.532.437.126,89₺)'nın yüzbinde iki (%0,002)'si oranında idari para ceza",
+     "oran": 0.002,
+     "oran_yazi": null,
+     "matrah_yili": 2018,
+     "matrah": "7.532.437.126,89"
+    },
+    {
+     "konu": "İade ve bakiye",
+     "ozet": "Faturasız hat kapatılınca kalan bakiye için bilgilendirme ya da iade zamanında yapılmadı.",
+     "ihlal": "Haziran 2018 – Şubat 2020 dönemleri arasında numara taşıma işlemleri dışında farklı sebepler ile fesih yapan abonelere kalan bakiyelerinin iadelerine ilişkin bilgilendirme SMS'lerini göndermemesi nedeniyle",
+     "dayanak": "2019 yılı net satış tutarı (8.657.142.606,74₺)'nın yüzbinde yedi (%0,007)'si oranında idari para ceza",
+     "oran": 0.007,
+     "oran_yazi": null,
+     "matrah_yili": 2019,
+     "matrah": "8.657.142.606,74"
+    }
+   ]
+  },
+  {
+   "tarih": "2020-07-22",
+   "no": "2020/İK-THD/211",
+   "ad": "İdari Yaptırım (2018/DK-THD/116 Nolu Kurul Kararı'nın İhlali (TTMobil - Turkcell))",
+   "isletmeci": "Turkcell",
+   "grup": "Turkcell",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/c730575e-8592-44f1-b1ee-80c8c285318c.pdf",
+   "maddeler": [
+    {
+     "konu": "İade ve bakiye",
+     "ozet": "Faturasız hat kapatılınca kalan bakiye için bilgilendirme ya da iade zamanında yapılmadı.",
+     "ihlal": "12.12.2018 – 22.11.2019 tarihleri arasında sistemlerinde yaşanan teknik bir hata nedeniyle abonelere kalan bakiyelerinin iadelerine ilişkin bilgilendirme SMS'lerini göndermemesi nedeniyle",
+     "dayanak": "2018 yılı net satış tutarı (13.935.760.609,55₺)'nın yüzbinde onsekiz (%0,018)'i oranında idari para ceza",
+     "oran": 0.018,
+     "oran_yazi": null,
+     "matrah_yili": 2018,
+     "matrah": "13.935.760.609,55"
+    }
+   ]
+  },
+  {
+   "tarih": "2020-07-22",
+   "no": "2020/İK-THD/210",
+   "ad": "İdari Yaptırım (Tüketici Şikayetleri (Vodafone Net))",
+   "isletmeci": "Vodafone Net",
+   "grup": "Vodafone",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/b46042b6-a11e-49dd-bc37-c07c4267edde.pdf",
+   "maddeler": [
+    {
+     "konu": "Bilgilendirme",
+     "ozet": "Tüketicilere internet sayfası ve müşteri hizmetleri üzerinden yanlış bilgi verildi.",
+     "ihlal": "gerek çözüm ortağının internet sayfası üzerinden gerekse işletmeci yetkilileri ve müşteri hizmetleri vasıtası ile tüketicileri yanlış bilgilendirmesi nedeni ile",
+     "dayanak": "2018 yılı net satış tutarı (1.588.525.391,29₺)'nın yüzbinde bir (%0,001)'i oranında idari para ceza",
+     "oran": 0.001,
+     "oran_yazi": null,
+     "matrah_yili": 2018,
+     "matrah": "1.588.525.391,29"
+    },
+    {
+     "konu": "Hizmet kesintisi",
+     "ozet": "Abonenin internet hizmeti haklı gerekçe olmadan durduruldu.",
+     "ihlal": "tüketicinin almakta olduğu internet erişim hizmetini haklı bir gerekçe olmadan durdurması nedeni ile",
+     "dayanak": "2017 yılı net satış tutarı (1.261.590.842,85₺)'nın yüzbinde iki (%0,002)'si oranında idari para ceza",
+     "oran": 0.002,
+     "oran_yazi": null,
+     "matrah_yili": 2017,
+     "matrah": "1.261.590.842,85"
+    }
+   ]
+  },
+  {
+   "tarih": "2020-07-22",
+   "no": "2020/İK-THD/209",
+   "ad": "İdari Yaptırım (Abonelik Kimlik Belgesinin Dijital Ortamda Alınması Yükümlülüğü (THY 7/6) (TT Mobil - Turkcell - Vodafone))",
+   "isletmeci": "TT Mobil",
+   "grup": "Türk Telekom",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/1a575df2-2e14-476f-81e3-15917ba340ab.pdf",
+   "maddeler": [
+    {
+     "konu": "Abonelik kaydı",
+     "ozet": "Abonelikte kimlik belgesi kurala uygun, elektronik ortamda alınmadı.",
+     "ihlal": "28.04.2018 – 31.03.2020 tarihleri arasını kapsayan dönemde gerçekleştirilen 3.349.834 adet abonelik işleminde; kimlik belgesi veya muadili belge örneklerinin, asılları üzerinden ve yalnızca uygun elektronik ortama aktarılarak alınması yükümlülüğünün ihlali nedeni ile",
+     "dayanak": "2019 yılı net satış tutarı (8.657.142.606,74₺)'nın onbinde iki (%0,02)'si oranında idari para ceza",
+     "oran": 0.02,
+     "oran_yazi": null,
+     "matrah_yili": 2019,
+     "matrah": "8.657.142.606,74"
+    }
+   ]
+  },
+  {
+   "tarih": "2020-07-22",
+   "no": "2020/İK-THD/209",
+   "ad": "İdari Yaptırım (Abonelik Kimlik Belgesinin Dijital Ortamda Alınması Yükümlülüğü (THY 7/6) (TT Mobil - Turkcell - Vodafone))",
+   "isletmeci": "Turkcell",
+   "grup": "Turkcell",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/1a575df2-2e14-476f-81e3-15917ba340ab.pdf",
+   "maddeler": [
+    {
+     "konu": "Abonelik kaydı",
+     "ozet": "Abonelikte kimlik belgesi kurala uygun, elektronik ortamda alınmadı.",
+     "ihlal": "28.04.2018 – 31.03.2020 tarihleri arasını kapsayan dönemde gerçekleştirilen 375.533 adet abonelik işleminde; kimlik belgesi veya muadili belge örneklerinin, asılları üzerinden ve yalnızca uygun elektronik ortama aktarılarak alınması yükümlülüğünün ihlali nedeni ile",
+     "dayanak": "2019 yılı net satış tutarı (15.778.478.246,41₺)'nın milyonda onbeş (%0,0015)'i oranında idari para ceza",
+     "oran": 0.0015,
+     "oran_yazi": null,
+     "matrah_yili": 2019,
+     "matrah": "15.778.478.246,41"
+    }
+   ]
+  },
+  {
+   "tarih": "2020-07-22",
+   "no": "2020/İK-THD/209",
+   "ad": "İdari Yaptırım (Abonelik Kimlik Belgesinin Dijital Ortamda Alınması Yükümlülüğü (THY 7/6) (TT Mobil - Turkcell - Vodafone))",
+   "isletmeci": "Vodafone",
+   "grup": "Vodafone",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/1a575df2-2e14-476f-81e3-15917ba340ab.pdf",
+   "maddeler": [
+    {
+     "konu": "Abonelik kaydı",
+     "ozet": "Abonelikte kimlik belgesi kurala uygun, elektronik ortamda alınmadı.",
+     "ihlal": "28.04.2018 – 01.10.2019 tarihleri arasını kapsayan dönemde gerçekleştirilen toplam 1.155.268 adet abonelik işleminde; kimlik belgesi veya muadili belge örneklerinin, asılları üzerinden ve yalnızca uygun elektronik ortama aktarılarak alınması yükümlülüğünün ihlali nedeni ile",
+     "dayanak": "2018 yılı net satış tutarı (8.196.856.873,31₺)'nın yüzbinde yedi (%0,007)'si oranında idari para ceza",
+     "oran": 0.007,
+     "oran_yazi": null,
+     "matrah_yili": 2018,
+     "matrah": "8.196.856.873,31"
+    }
+   ]
+  },
+  {
+   "tarih": "2020-02-18",
+   "no": "2020/İK-THD/042",
+   "ad": "Çağrı Merkezi Hizmetine İlişkin Hizmet Kalitesi Yükümlülüklerini Yerine Getirmeyen İşletmecilerin Uyarılması (2019 1., 2. ve 3. Çeyrek Dönem)",
+   "isletmeci": "Superonline",
+   "grup": "Turkcell",
+   "yaptirim": "Yazılı uyarı",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/63c7d2cb-9bce-421f-a66c-27f6c3c8eb17.pdf",
+   "maddeler": [
+    {
+     "konu": "Çağrı merkezi",
+     "ozet": "Tüketici şikâyetleri hedeflenen 24 saatte çözülmedi.",
+     "ihlal": "Kurumumuza yaptığı 2019 yılı ikinci dönem hizmet kalitesi bildiriminde \"Tüketici şikayetleri çözüm süresi\" hizmet kalitesi ölçütünün 24 saat veya daha az olması şeklinde belirlenmiş olan hedef değeri 33.38 saat ile sağlayamadığının",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    }
+   ]
+  },
+  {
+   "tarih": "2020-02-18",
+   "no": "2020/İK-THD/042",
+   "ad": "Çağrı Merkezi Hizmetine İlişkin Hizmet Kalitesi Yükümlülüklerini Yerine Getirmeyen İşletmecilerin Uyarılması (2019 1., 2. ve 3. Çeyrek Dönem)",
+   "isletmeci": "TT Mobil",
+   "grup": "Türk Telekom",
+   "yaptirim": "Yazılı uyarı",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/63c7d2cb-9bce-421f-a66c-27f6c3c8eb17.pdf",
+   "maddeler": [
+    {
+     "konu": "Çağrı merkezi",
+     "ozet": "Çağrı merkezi kalite raporu BTK'ya süresinde gönderilmedi.",
+     "ihlal": "2019 yılı birinci ve ikinci dönem raporlarını süresi içerisinde Kurumumuza gönderme yükümlülüğünü yerine getirmediğinin",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    }
+   ]
+  },
+  {
+   "tarih": "2020-02-18",
+   "no": "2020/İK-THD/042",
+   "ad": "Çağrı Merkezi Hizmetine İlişkin Hizmet Kalitesi Yükümlülüklerini Yerine Getirmeyen İşletmecilerin Uyarılması (2019 1., 2. ve 3. Çeyrek Dönem)",
+   "isletmeci": "Turkcell",
+   "grup": "Turkcell",
+   "yaptirim": "Yazılı uyarı",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/63c7d2cb-9bce-421f-a66c-27f6c3c8eb17.pdf",
+   "maddeler": [
+    {
+     "konu": "Çağrı merkezi",
+     "ozet": "Çağrı merkezi kalite raporu BTK'ya süresinde gönderilmedi.",
+     "ihlal": "2019 yılı ikinci dönem raporunu süresi içerisinde Kurumumuza gönderme yükümlülüğünü yerine getirmediğinin",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    }
+   ]
+  },
+  {
+   "tarih": "2019-11-05",
+   "no": "2019/İK-THD/278",
+   "ad": "İdari Yaptırım (Faturalama İhlali (Superonline Turbo Paket))",
+   "isletmeci": "Superonline",
+   "grup": "Turkcell",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/05/036c9196-c670-457b-affd-07acfa90b58a.pdf",
+   "maddeler": [
+    {
+     "konu": "Faturalama ve ücret",
+     "ozet": "Abonelerden fazla ücret alındı.",
+     "ihlal": "Superonline İletişim Hizmetleri A.Ş. (Superonline)'nin \"Superonline Turbo Paket\" hizmeti kapsamında indirim ve kullanım sürelerinin uyumsuz olarak tanımlanmış olması ve deaktivasyonda yaşanan bir aksaklık neticesinde abonelere fazla ücretlendirme yaptığı tespit edilen Superonline",
+     "dayanak": "2018 yılı net satış tutarı (4.044.009.486,31TL)'nın yüzbinde onbeş (%0,015)'i oranında idari para ceza",
+     "oran": 0.015,
+     "oran_yazi": null,
+     "matrah_yili": 2018,
+     "matrah": "4.044.009.486,31"
+    }
+   ]
+  },
+  {
+   "tarih": "2019-11-05",
+   "no": "2019/İK-SDD/277",
+   "ad": "İnceleme - Superonline Fesih Denetimi",
+   "isletmeci": "Superonline",
+   "grup": "Turkcell",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/7cca69cd-591e-4668-9d3e-14300f8802bc.pdf",
+   "maddeler": [
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Fesih isteyen abonenin ücretlendirmesi 24 saat içinde durdurulmadı.",
+     "ihlal": "21.03.2013 – 31.12.2018 tarihleri arasında, fesih talebinde bulunan 815.201 aboneden 37.503 abonenin almış olduğu elektronik haberleşme hizmetinin/ücretlendirmenin, hiç durdurulmaması veya 24 saat sınırını aşan sürelerde durdurulması nedeniyle",
+     "dayanak": "2017 yılı net satış tutarı (2.402.693.888,80TL)'nın onbinde bir (%0,01)'i oranında idari para ceza",
+     "oran": 0.01,
+     "oran_yazi": null,
+     "matrah_yili": 2017,
+     "matrah": "2.402.693.888,80"
+    },
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Fesih mevzuattaki sürede yapılmadı.",
+     "ihlal": "21.03.2013 – 31.12.2018 tarihleri arası dönemde yazılı fesih talebinde bulunan toplam 812.772 aboneden 6027 abonenin fesih işleminin mevzuatta belirtilen süreler içerisinde gerçekleştirilmemesi nedeniyle",
+     "dayanak": "2017 yılı net satış tutarı (2.402.693.888,80TL)'nın onbinde bir (%0,01)'i oranında idari para ceza",
+     "oran": 0.01,
+     "oran_yazi": null,
+     "matrah_yili": 2017,
+     "matrah": "2.402.693.888,80"
+    },
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Fesih başvurusunun alındığı 24 saat içinde aboneye bildirilmedi.",
+     "ihlal": "21.06.2013 – 31.12.2018 tarihleri arasında yazılı fesih başvurusu yapmış olan toplam 800.291 aboneden 20.782 aboneye 24 saat içerisinde fesih talebinin alındığına ilişkin bildirimin hiç yapılmaması veya 24 saat sınırını aşan sürelerde yapılması nedeniyle",
+     "dayanak": "2017 yılı net satış tutarı (2.402.693.888,80TL)'nın yüzbinde beş (%0,005)'i oranında idari para ceza",
+     "oran": 0.005,
+     "oran_yazi": null,
+     "matrah_yili": 2017,
+     "matrah": "2.402.693.888,80"
+    },
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Feshin tamamlandığı 7 gün içinde aboneye bildirilmedi.",
+     "ihlal": "21.03.2013 – 31.12.2018 tarihleri arasında yazılı fesih başvurusunda bulunan toplam 812.772 aboneden 45.584 aboneye fesih işlemlerinin tamamlandığına ilişkin bildirimin, hiç yapılmaması veya 7 günlük süreyi aşan sürelerde yapılması nedeniyle",
+     "dayanak": "2017 yılı net satış tutarı (2.402.693.888,80TL)'nın yüzbinde beş (%0,005)'i oranında idari para ceza",
+     "oran": 0.005,
+     "oran_yazi": null,
+     "matrah_yili": 2017,
+     "matrah": "2.402.693.888,80"
+    },
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Fesihten sonra son fatura 4 ay içinde gönderilmedi.",
+     "ihlal": "21.06.2013 – 31.12.2018 tarihleri arasında yazılı fesih başvurusu yapmış olan toplam 800.291 aboneden 370 aboneye verilen elektronik haberleşme hizmetine ilişkin son faturanın, fesih işlemini müteakip 4 aydan sonra gönderilmeye devam edilmesi nedeniyle",
+     "dayanak": "2017 yılı net satış tutarı (2.402.693.888,80TL)'nın yüzbinde iki (%0,002)'si oranında idari para ceza",
+     "oran": 0.002,
+     "oran_yazi": null,
+     "matrah_yili": 2017,
+     "matrah": "2.402.693.888,80"
+    },
+    {
+     "konu": "Fesih işlemleri",
+     "ozet": "Abonelikler yazılı başvuru alınmadan feshedildi.",
+     "ihlal": "21.03.2013 – 31.12.2018 arası dönemde toplam 889.993 fesih başvurusu içerisinden 77.208 abonenin fesih işlemlerinin yazılı başvuru alınmaksızın gerçekleştirilmesi nedeniyle",
+     "dayanak": "2017 yılı net satış tutarı (2.402.693.888,80TL)'nın yüzbinde beş (%0,005)'i oranında idari para ceza",
+     "oran": 0.005,
+     "oran_yazi": null,
+     "matrah_yili": 2017,
+     "matrah": "2.402.693.888,80"
+    }
+   ]
+  },
+  {
+   "tarih": "2019-10-08",
+   "no": "2019/İK-THD/223",
+   "ad": "İdari Yaptırım (Faturalama İhlali (TT Mobil))",
+   "isletmeci": "TT Mobil",
+   "grup": "Türk Telekom",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/a78e85a1-5165-40dc-8853-12daa70af8f4.pdf",
+   "maddeler": [
+    {
+     "konu": "Faturalama ve ücret",
+     "ozet": "Tarife değiştiren abonelere yanlış fatura kesildi.",
+     "ihlal": "01.01.2016 tarihi ile 01.06.2018 tarihi arasında tarife değişikliği yapan abonelere doğru faturalama yapmayan TT Mobil İletişim Hizmetleri AŞ",
+     "dayanak": "2017 yılı net satış tutarı (6.596.296.916,10TL)'nın onbinde beş (%0,05)'İ oranında idari para ceza",
+     "oran": 0.05,
+     "oran_yazi": null,
+     "matrah_yili": 2017,
+     "matrah": "6.596.296.916,10"
+    }
+   ]
+  },
+  {
+   "tarih": "2019-09-20",
+   "no": "2019/İK-THD/172",
+   "ad": "İdari Yaptırım (Çağrı Merkezi Hizmetine İlişkin Hizmet Kalitesi Yükümlülüklerini Yerine Getirmeyen Superonline ve Vodafone'un Uyarılması (2018 - 3.Dönem))",
+   "isletmeci": "Superonline",
+   "grup": "Turkcell",
+   "yaptirim": "Yazılı uyarı",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/c5ddf7dc-c896-4f62-9ffe-a3981fa7f536.pdf",
+   "maddeler": [
+    {
+     "konu": "Çağrı merkezi",
+     "ozet": "Müşteri hizmetleri çağrılara hedeflenen sürede cevap vermedi.",
+     "ihlal": "Kurumumuza yaptığı 2018 yılı üçüncü dönem hizmet kalitesi bildiriminde; \"Müşteri hizmetleri için cevap verme süresi\" hizmet kalitesi ölçütünün %80'lik hedef değerini %75,23 oranı ile sağlayamadığının",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    }
+   ]
+  },
+  {
+   "tarih": "2019-09-20",
+   "no": "2019/İK-THD/172",
+   "ad": "İdari Yaptırım (Çağrı Merkezi Hizmetine İlişkin Hizmet Kalitesi Yükümlülüklerini Yerine Getirmeyen Superonline ve Vodafone'un Uyarılması (2018 - 3.Dönem))",
+   "isletmeci": "Vodafone",
+   "grup": "Vodafone",
+   "yaptirim": "Yazılı uyarı",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/c5ddf7dc-c896-4f62-9ffe-a3981fa7f536.pdf",
+   "maddeler": [
+    {
+     "konu": "Çağrı merkezi",
+     "ozet": "Müşteri hizmetleri çağrılara hedeflenen sürede cevap vermedi.",
+     "ihlal": "Kurumumuza yaptığı 2018 yılı üçüncü dönem hizmet kalitesi bildiriminde \"Müşteri hizmetleri için cevap verme süresi\" hizmet kalitesi ölçütünün %80'lik hedef değerini %66,00 oranı ile sağlayamadığının",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    }
+   ]
+  },
+  {
+   "tarih": "2019-03-21",
+   "no": "2019/İK-THD/079",
+   "ad": "İdari Yaptırım (Para Cezaları – TTNET, Kobikom)",
+   "isletmeci": "TTNET",
+   "grup": "Türk Telekom",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/bdec7ac5-3467-414b-b11c-c691fb96743e.pdf",
+   "maddeler": [
+    {
+     "konu": "Abonelik kaydı",
+     "ozet": "Yazılı abonelik sözleşmesi olmadan hizmet verildi.",
+     "ihlal": "abonelik sözleşmesinin yazılı şekilde kurulmaması ve dolayısıyla sözleşme olmadan hizmet sunulması nedeniyle",
+     "dayanak": "2016 yılı net satış tutarı (4.643.605.666,65TL)'nın onbinde iki (%0,02)'si oranında idari para ceza",
+     "oran": 0.02,
+     "oran_yazi": null,
+     "matrah_yili": 2016,
+     "matrah": "4.643.605.666,65"
+    }
+   ]
+  },
+  {
+   "tarih": "2019-03-05",
+   "no": "2019/İK-THD/066",
+   "ad": "İdari Yaptırım (Para Cezaları-Vodafone Net)",
+   "isletmeci": "Vodafone Net",
+   "grup": "Vodafone",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/3eba7a3d-fe6c-414d-9c18-313b0e52f247.pdf",
+   "maddeler": [
+    {
+     "konu": "Abonelik kaydı",
+     "ozet": "Bayi usulsüz abonelikler yaptı, bazı sözleşmelerin aslı saklanmadı.",
+     "ihlal": "yetkili bayisi olan Dante Telekomünikasyon Tel. Pazarlama ve Dağıtım Ticaret Ltd. Şti. tarafından 625 adet usulsüz abonelik yapılan ve idari sürece konu beş abonelik sözleşmesinin aslını muhafaza etmeyen Vodafone Net İletişim Hizmetleri AŞ.",
+     "dayanak": "2015 yılı net satış tutarı (674.871.480,66TL)'nın onbinde beşi (%0,05)'i oranında idari para ceza",
+     "oran": 0.05,
+     "oran_yazi": null,
+     "matrah_yili": 2015,
+     "matrah": "674.871.480,66"
+    }
+   ]
+  },
+  {
+   "tarih": "2018-12-18",
+   "no": "2018/İK-THD/366",
+   "ad": "Taahhütlü Aboneliklerde Paket Aşım Ücretleri",
+   "isletmeci": "Turkcell",
+   "grup": "Turkcell",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/40c406b5-d73c-4ddb-91bd-c32ec3577993.pdf",
+   "maddeler": [
+    {
+     "konu": "Taahhüt ve cayma bedeli",
+     "ozet": "Taahhüt sürerken paket aşım ücretleri abone aleyhine değiştirildi.",
+     "ihlal": "taahhütname süresi içerisinde paket aşım ücretlerinde abone aleyhine değişiklik yaptığı tespit edilen Turkcell İletişim Hizmetleri AŞ",
+     "dayanak": "2017 yılı net satışlarının yüzbinde biri (%0,001) oranında idari para ceza",
+     "oran": 0.001,
+     "oran_yazi": null,
+     "matrah_yili": 2017,
+     "matrah": ""
+    }
+   ]
+  },
+  {
+   "tarih": "2018-12-18",
+   "no": "2018/İK-THD/366",
+   "ad": "Taahhütlü Aboneliklerde Paket Aşım Ücretleri",
+   "isletmeci": "TT Mobil",
+   "grup": "Türk Telekom",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/40c406b5-d73c-4ddb-91bd-c32ec3577993.pdf",
+   "maddeler": [
+    {
+     "konu": "Taahhüt ve cayma bedeli",
+     "ozet": "Taahhüt sürerken paket aşım ücretleri abone aleyhine değiştirildi.",
+     "ihlal": "taahhütname süresi içerisinde paket aşım ücretlerinde abone aleyhine değişiklik yaptığı tespit edilen TT Mobil İletişim Hizmetleri AŞ",
+     "dayanak": "2017 yılı net satışlarının yüzbinde altısı (%0,006) oranında idari para ceza",
+     "oran": 0.006,
+     "oran_yazi": null,
+     "matrah_yili": 2017,
+     "matrah": ""
+    }
+   ]
+  },
+  {
+   "tarih": "2018-10-17",
+   "no": "2018/İK-SDD/309",
+   "ad": "İnceleme (Vodafone Muhtelif Tüketici Şikayetleri)",
+   "isletmeci": "Vodafone",
+   "grup": "Vodafone",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/d80888cf-4f0a-4209-b6fd-75ad402c41c7.pdf",
+   "maddeler": [
+    {
+     "konu": "Bilgilendirme",
+     "ozet": "Kampanya aramasında abonelere eksik bilgi verildi.",
+     "ihlal": "\"Genç Avantaj\" kampanyası ile ilgili gerçekleştirilen teklif aramalarında, abonelere kampanya bildirimi yapılırken, tarifelerindeki faydalara ek olarak 100 dakika ve 1 GB internet hakkı tanımlandığına dair açık bir bilgiye yer vermeyerek, abonenin kampanya boyunca kullanabileceği toplam faydayı, kampanya süresinin sonunda da kullanmaya devam edebileceği şeklinde bir algı oluşturacak şekilde yanıltıcı bilgi veren Vodafone Telekomünikasyon AŞ",
+     "dayanak": "2013 yılı net satış tutarının yüzbinde beş (%0,005)'i oranında idari para ceza",
+     "oran": 0.005,
+     "oran_yazi": null,
+     "matrah_yili": 2013,
+     "matrah": ""
+    },
+    {
+     "konu": "Faturalama ve ücret",
+     "ozet": "Aynı arama iki kez ücretlendirildi, 60.670 aboneden fazla ücret alındı.",
+     "ihlal": "birden fazla kaynaktan aynı aramaya ait CDR'ların yarattığı çift ücretlendirme nedeniyle 60.670 abonenin toplam 2.486.018 TL fazla ücretlendirilmiş olması nedeniyle",
+     "dayanak": "2016 yılı net satış tutarının yüzbinde beş (%0,005)'i oranında para ceza",
+     "oran": 0.005,
+     "oran_yazi": null,
+     "matrah_yili": 2016,
+     "matrah": ""
+    },
+    {
+     "konu": "Abonelik kaydı",
+     "ozet": "Abonelerin hattına bilgileri ve onayları olmadan servis tanımlandı.",
+     "ihlal": "abonelerin bilgisi ve onayı dışında hatlarına \"Şimdi Ara\" servisi tanımlayan Vodafone Telekomünikasyon AŞ",
+     "dayanak": "2015 yılı net satış tutarının yüzbinde iki (%0,002)'si oranında idari para ceza",
+     "oran": 0.002,
+     "oran_yazi": null,
+     "matrah_yili": 2015,
+     "matrah": ""
+    }
+   ]
+  },
+  {
+   "tarih": "2018-07-17",
+   "no": "2018/İK-THD/218",
+   "ad": "Vodafone'nun Borç Ve Alacak Sorgulama Hizmetini Sunamaması Hk. (Ahmet Mutlu Geçgel Şikayeti)",
+   "isletmeci": "Vodafone",
+   "grup": "Vodafone",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/b4f4134c-e471-4267-8feb-9d2b9b282427.pdf",
+   "maddeler": [
+    {
+     "konu": "İade ve bakiye",
+     "ozet": "İade sorgulama hizmeti sunulmadı ya da hatalı sonuç verdi.",
+     "ihlal": "söz konusu hizmetlerin sunulmaması ve benzer altyapılar üzerinden gerçekleştirilen örnek iade sorgulama sonuçlarının hatalı ve çelişkili bilgiler içermesi nedeniyle",
+     "dayanak": "2016 Yılı Net Satışlarının (7.158.825.762,72TL) yüzbindebir (% 0,001)'i oranında idari yaptırım uygulanma",
+     "oran": 0.001,
+     "oran_yazi": null,
+     "matrah_yili": 2016,
+     "matrah": "7.158.825.762,72"
+    }
+   ]
+  },
+  {
+   "tarih": "2018-03-22",
+   "no": "2018/İK-THD/85",
+   "ad": "Çağrı Merkezi Hizmetine İlişkin Hizmet Yükümlülüklerini Yerine Getirmeyen Superonline'a İdari Yaptırım Uygulanması (2016 - 4. Dönem)",
+   "isletmeci": "Superonline",
+   "grup": "Turkcell",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/750547d4-e80a-4067-af4b-54a0c98877ac.pdf",
+   "maddeler": [
+    {
+     "konu": "Çağrı merkezi",
+     "ozet": "Müşteri hizmetleri çağrılara hedeflenen sürede cevap vermedi.",
+     "ihlal": "Bilgi Teknolojileri ve İletişim Kurumu İdari Yaptırımlar Yönetmeliği'nin \"Hizmet kalitesine ilişkin yükümlülüklerin ihlali\" başlıklı 15'inci maddesinin birinci fıkrası (b) bendi, \"Tekerrür\" başlıklı 43'üncü maddesi ve \"Yaptırım ölçütleri\" başlıklı 44'üncü maddesi hükümleri çerçevesinde, 2016 yılı birinci döneminde \"Tüketici şikayetleri çözüm süresi\" hedef değerini sağlayamaması nedeni ile 23.08.2016 tarihli ve 2016/DK-THD/376 sayılı Kurul Kararı ile uyarılmış olması ve 2016 yılı üçüncü dönemde \"Müşteri hizmetleri için cevap verme süresi\" hedef değerini sağlayamaması nedeni ile",
+     "dayanak": "2015 yılı net satışlarının on binde on beş (% 0,15)'i oranında idari para ceza",
+     "oran": 0.15,
+     "oran_yazi": null,
+     "matrah_yili": 2015,
+     "matrah": ""
+    }
+   ]
+  },
+  {
+   "tarih": "2018-03-06",
+   "no": "2018/İK-THD/71",
+   "ad": "Çağ.Mer.Hiz. İliş. Hiz.Kal.Yük.Yer. Get. Turkcell ve Doğan TV(2017-3.Dönem)",
+   "isletmeci": "Turkcell",
+   "grup": "Turkcell",
+   "yaptirim": "Yazılı uyarı",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/d9508cf1-d5a7-4a77-a5bf-97195d676f16.pdf",
+   "maddeler": [
+    {
+     "konu": "Çağrı merkezi",
+     "ozet": "Müşteri hizmetleri çağrılara hedeflenen sürede cevap vermedi.",
+     "ihlal": "Kurumumuza yaptığı 2017 yılı üçüncü dönem hizmet kalitesi bildiriminde \"Müşteri hizmetleri için cevap verme süresi\" hizmet kalitesi ölçütünün % 80'lik hedef değerini % 77,33 oranı ile sağlayamadığı",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    }
+   ]
+  },
+  {
+   "tarih": "2017-11-29",
+   "no": "2017/İK-THD/350",
+   "ad": "Çağrı Merkezi Hizmet Kalitesi Yükümlülüğünü Yerine Getirmeyen Vodafone ve Doğan TV'nin uyarılması (2016-4.Dönem)",
+   "isletmeci": "Vodafone",
+   "grup": "Vodafone",
+   "yaptirim": "Yazılı uyarı",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/fa7d7693-9853-4b66-a3a6-e11e1a807d32.pdf",
+   "maddeler": [
+    {
+     "konu": "Çağrı merkezi",
+     "ozet": "Müşteri hizmetleri çağrılara hedeflenen sürede cevap vermedi.",
+     "ihlal": "Kurumumuza yaptığı 2016 yılı dördüncü dönem hizmet kalitesi bildiriminde \"Müşteri hizmetleri için cevap verme süresi\" performans kriterinin % 80'lik hedef değerini %49,97 değeri ile sağlayamadığı",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    }
+   ]
+  },
+  {
+   "tarih": "2017-11-15",
+   "no": "2017/İK-THD/339",
+   "ad": "Çağrı Merkezi Hizmet Kalitesi Yükümlülüğünü Yerine Getirmeyen Superonlinea idari yaptırım uygulanması (2016 3. Dönem)",
+   "isletmeci": "Superonline",
+   "grup": "Turkcell",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/4660510c-a9fc-4bd0-9680-3e1c404328e3.pdf",
+   "maddeler": [
+    {
+     "konu": "Çağrı merkezi",
+     "ozet": "Tüketici şikâyetleri hedeflenen 24 saatte çözülmedi.",
+     "ihlal": "Bilgi Teknolojileri ve İletişim Kurumu İdari Yaptırımlar Yönetmeliği'nin \"Hizmet kalitesine ilişkin yükümlülüklerin ihlali\" başlıklı 15'inci maddesinin birinci fıkrası (b) bendi, \"Tekerrür\" başlıklı 43'üncü maddesi ve \"Yaptırım ölçütleri\" başlıklı 44'üncü maddesi hükümleri çerçevesinde, 2016 yılı birinci döneminde \"Tüketici şikayetleri çözüm süresi\" hedef değerini sağlayamaması nedeni ile 23.08.2016 tarihli ve 2016/DK-THD/376 sayılı Kurul Kararı ile uyarılmış olması ve 2014 yılı ikinci döneminde \"Tüketici şikayetleri çözüm süresi\" hedef değerini sağlayamaması nedeni ile",
+     "dayanak": "2015 yılı net satışlarının (1.709.104.245TL) binde biri (% 0,1'i) oranında idari para ceza",
+     "oran": 0.1,
+     "oran_yazi": null,
+     "matrah_yili": 2015,
+     "matrah": "1.709.104.245"
+    }
+   ]
+  },
+  {
+   "tarih": "2017-10-20",
+   "no": "2017/İK-THD/303",
+   "ad": "Çağrı Merkezi Hizmet Kalitesi Yükümlülüğünü Yerine Getirmeyen Vodafone'un uyarılması (2017-1. Dönem)",
+   "isletmeci": "Vodafone",
+   "grup": "Vodafone",
+   "yaptirim": "Yazılı uyarı",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/8e79c2c0-e394-40a1-b1ef-46a54e703140.pdf",
+   "maddeler": [
+    {
+     "konu": "Çağrı merkezi",
+     "ozet": "Müşteri hizmetleri çağrılara hedeflenen sürede cevap vermedi.",
+     "ihlal": "Vodafone Telekomünikasyon AŞ'nin, Kurumumuza yaptığı 2017 yılı birinci dönem hizmet kalitesi bildiriminde \"Müşteri hizmetleri için cevap verme süresi\" hizmet kalitesi ölçütünün % 80'lik hedef değerini %71,27 oranı ile \"Tüketici şikayetleri çözüm süresi\" hizmet kalitesi ölçütünün 24 saatlik hedef değerini ise 93 saat ile sağlayamadığı",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    }
+   ]
+  },
+  {
+   "tarih": "2017-09-13",
+   "no": "2017/DK-ETD/264",
+   "ad": "İşletmeci Değişikliği",
+   "isletmeci": "Türk Telekom",
+   "grup": "Türk Telekom",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/f5cb1f6c-67a4-43a7-86a5-01b5ee7f10d7.pdf",
+   "maddeler": [
+    {
+     "konu": "Abonelik kaydı",
+     "ozet": "Abonelerin geçiş talepleri istekleri dışında iptal edildi.",
+     "ihlal": "12/12/2015 tarihi öncesinde geçiş başvurusu tamamlanan birçok abonenin kendi irade beyanları dışında geçiş taleplerinin iptal edilmesi nedeniyle",
+     "dayanak": "2015 yılı net satışlarının (7.551.953.946,39 TL) % 0,001 (yüz binde biri) oranında idari yaptırım uygulanma",
+     "oran": 0.001,
+     "oran_yazi": null,
+     "matrah_yili": 2015,
+     "matrah": "7.551.953.946,39"
+    }
+   ]
+  },
+  {
+   "tarih": "2017-08-23",
+   "no": "2017/DK-SDD/246",
+   "ad": "İnceleme Roaming Denetimi",
+   "isletmeci": "Avea",
+   "grup": "Türk Telekom",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/feb8c651-055e-4a3d-b26b-339fffae0a29.pdf",
+   "maddeler": [
+    {
+     "konu": "Faturalama ve ücret",
+     "ozet": "Yurt dışı paketi olan abonelerden yanlış ücret alındı.",
+     "ihlal": "abonenin ücretsiz kullanıma imkân tanıyan geçerli yurtdışı paketi bulunmasına rağmen yurtdışı kullanımlarının yanlış ücretlendirilmesi nedeniyle",
+     "dayanak": "2013 yılı net satışlarının (3.808.180.930,59 TL) %0,0033 (milyonda otuz üçü) oranında idari yaptırım uygulanma",
+     "oran": 0.0033,
+     "oran_yazi": null,
+     "matrah_yili": 2013,
+     "matrah": "3.808.180.930,59"
+    },
+    {
+     "konu": "Hizmet kesintisi",
+     "ozet": "Abonelerin aldığı hizmet kısıtlandı.",
+     "ihlal": "hizmet sunumunun kısıtlanması nedeniyle",
+     "dayanak": "2013 yılı net satışlarının (3.808.180.930,59 TL) %0,0033 (milyonda otuz üçü) oranında idari yaptırım uygulanma",
+     "oran": 0.0033,
+     "oran_yazi": null,
+     "matrah_yili": 2013,
+     "matrah": "3.808.180.930,59"
+    }
+   ]
+  },
+  {
+   "tarih": "2017-08-23",
+   "no": "2017/DK-SDD/246",
+   "ad": "İnceleme Roaming Denetimi",
+   "isletmeci": "Turkcell",
+   "grup": "Turkcell",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/feb8c651-055e-4a3d-b26b-339fffae0a29.pdf",
+   "maddeler": [
+    {
+     "konu": "Bilgilendirme",
+     "ozet": "Abonelere gittikleri ülkede geçerli olmayan yurt dışı tarifesi önerildi.",
+     "ihlal": "29/12/2014 – 24/03/2015 tarih aralığında sesli yanıt sisteminde Birleşik Arap Emirlikleri seçimini yapan 98 aboneye yanlış bilgilendirme yapılarak bu ülkelerde geçerli olmayan Akıllı Yurtdışı Tarifesi önerilmesi sonucu, toplam 19.589,19 TL ücret yansıtılması nedeniyle",
+     "dayanak": "2014 yılı net satışlarının (9.569.192.094,88 TL) %0,0002 (milyonda ikisi) oranında idari yaptırım uygulanma",
+     "oran": 0.0002,
+     "oran_yazi": null,
+     "matrah_yili": 2014,
+     "matrah": "9.569.192.094,88"
+    },
+    {
+     "konu": "Faturalama ve ücret",
+     "ozet": "Yurt dışı paketi olan abonelerden yanlış ücret alındı.",
+     "ihlal": "Süper Yurt Dışı Paketi aktif olan 324 abonenin Akıllı Yurt Dışı Paketi kapsamında avantaj ülkelerine karşılık gelen teklifler üzerinden toplam 34.724,00 TL tutarındaki yanlış ücretlendirilmesi nedeniyle",
+     "dayanak": "2014 yılı net satışlarının (9.569.192.094,88 TL) %0,0004 (milyonda dördü) oranında idari yaptırım uygulanma",
+     "oran": 0.0004,
+     "oran_yazi": null,
+     "matrah_yili": 2014,
+     "matrah": "9.569.192.094,88"
+    },
+    {
+     "konu": "Faturalama ve ücret",
+     "ozet": "Yurt dışı paketi olan abonelerden yanlış ücret alındı.",
+     "ihlal": "Akıllı Yurt Dışı Paketi aktif olan 2146 abonenin Akıllı Yurt Dışı Paketi geçerli avantaj ülkelerinde Standart Tarife kapsamında toplam 138.983,00 TL tutarında yanlış ücretlendirilmesi nedeniyle",
+     "dayanak": "2014 yılı net satışlarının (9.569.192.094,88 TL) %0,0015 (milyonda on beşi) oranında idari yaptırım uygulanma",
+     "oran": 0.0015,
+     "oran_yazi": null,
+     "matrah_yili": 2014,
+     "matrah": "9.569.192.094,88"
+    }
+   ]
+  },
+  {
+   "tarih": "2017-08-23",
+   "no": "2017/DK-SDD/246",
+   "ad": "İnceleme Roaming Denetimi",
+   "isletmeci": "Turkcell",
+   "grup": "Turkcell",
+   "yaptirim": "Yazılı uyarı",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/feb8c651-055e-4a3d-b26b-339fffae0a29.pdf",
+   "maddeler": [
+    {
+     "konu": "Faturalama ve ücret",
+     "ozet": "Yurt dışı paketi olan abonelerden yanlış ücret alındı.",
+     "ihlal": "444'lü numaralardan akıllı yurtdışı paketi olan ve uluslararası dolaşımda olan abonelerin numaralarına doğru başlatılan çağrıların abonelerin paketleri kapsamı dışında tutulup 2299 tekil aboneye toplam 5.643,06 TL tutarında hatalı ücretlendirilme yapılması nedeniyle",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    },
+    {
+     "konu": "Faturalama ve ücret",
+     "ozet": "Yurt dışı paketi olan abonelerden yanlış ücret alındı.",
+     "ihlal": "akıllı yurtdışı paketine sahip 869 abonenin kendi numaralarını arama şeklinde kaydedilen aramalarının paket kapsamının dışına alınarak toplam 3.513,99 TL tutarında yanlış ücretlendirilmesi nedeniyle",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    }
+   ]
+  },
+  {
+   "tarih": "2017-08-23",
+   "no": "2017/DK-SDD/246",
+   "ad": "İnceleme Roaming Denetimi",
+   "isletmeci": "Vodafone",
+   "grup": "Vodafone",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/feb8c651-055e-4a3d-b26b-339fffae0a29.pdf",
+   "maddeler": [
+    {
+     "konu": "Faturalama ve ücret",
+     "ozet": "Yurt dışı paketi olan abonelerden yanlış ücret alındı.",
+     "ihlal": "Her Şey Dahil Pasaport Roaming Paketine sahip 378 tekil aboneye, paketin geçerli olduğu ülkelerde yaptıkları internet kullanımının hatalı ücretlendirilmesi sonucu toplam 80.806,41 TL fazla ücret yansıtılması nedeniyle",
+     "dayanak": "2014 yılı net satışlarının (5.153.420.107,33 TL) %0,0016 (milyonda on altısı) oranında idari yaptırım uygulanma",
+     "oran": 0.0016,
+     "oran_yazi": null,
+     "matrah_yili": 2014,
+     "matrah": "5.153.420.107,33"
+    }
+   ]
+  },
+  {
+   "tarih": "2017-06-16",
+   "no": "2017/DK-ETD/193",
+   "ad": "TTNET AŞ'nin Ekran Görüntüsü",
+   "isletmeci": "TTNET",
+   "grup": "Türk Telekom",
+   "yaptirim": "Yazılı uyarı",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/ae86a046-6639-4258-b69e-45757da5c31f.pdf",
+   "maddeler": [
+    {
+     "konu": "Bilgilendirme",
+     "ozet": "Abonelere internet kesintisi hakkında yanıltıcı bir uyarı sayfası gösterildi.",
+     "ihlal": "İnternet servis sağlayıcıları tarafından abonenin internet çıkış ayarlarında gereken değişikliklerin yapılmaması durumunda söz konusu internet servis sağlayıcıları abonelerinin trafiğinin TTNET AŞ sistemine gelmesi sonucunda yönlendirildikleri internet sayfasında yer verilen internet erişiminin farklı bir işletmeciden alınması nedeniyle",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    }
+   ]
+  },
+  {
+   "tarih": "2017-06-06",
+   "no": "2017/DK-THD/184",
+   "ad": "Çağrı Merkezi Hizmetine İlişkin Hizmet Kalitesi Yükümlülüklerini Yerine Getirmeyen Vodafone Net'e İdari Yaptırım Uygulanması (2015-4. Çeyrek)",
+   "isletmeci": "Vodafone Net",
+   "grup": "Vodafone",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/c4529e22-e111-46f1-abac-9220d4e4a0f8.pdf",
+   "maddeler": [
+    {
+     "konu": "Çağrı merkezi",
+     "ozet": "Tüketici şikâyetleri hedeflenen 24 saatte çözülmedi.",
+     "ihlal": "Vodafone Net İletişim Hizmetleri AŞ'nin, Kurumumuza yaptığı 2015 yılı dördüncü dönem hizmet kalitesi bildiriminde \"Tüketici şikayetleri çözüm süresi\" ölçütünün 24 saatlik hedef değerini 325,5 saat ile sağlayamadığı",
+     "dayanak": "2014 yılı net satışlarının %0,003 (yüzbinde 3)'ü oranında idari para ceza",
+     "oran": 0.003,
+     "oran_yazi": null,
+     "matrah_yili": 2014,
+     "matrah": ""
+    }
+   ]
+  },
+  {
+   "tarih": "2017-02-15",
+   "no": "2017/DK-SDD/49",
+   "ad": "İnceleme - Cayma Bedeli Denetimi",
+   "isletmeci": "Avea",
+   "grup": "Türk Telekom",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/9def983b-cab9-4e5e-a608-a8f7bd751d21.pdf",
+   "maddeler": [
+    {
+     "konu": "Taahhüt ve cayma bedeli",
+     "ozet": "Taahhüdünden erken çıkan abonelerden fazladan cayma bedeli alındı.",
+     "ihlal": "256.185,26 TL fazladan cayma bedeli yansıtıldığı tespit edilen Avea İletişim Hizmetleri AŞ",
+     "dayanak": "2014 yılı net satış tutarının (4.266.127.241,78 TL) onbinde bir'i (%0.01) oranında idari para ceza",
+     "oran": 0.01,
+     "oran_yazi": null,
+     "matrah_yili": 2014,
+     "matrah": "4.266.127.241,78"
+    }
+   ]
+  },
+  {
+   "tarih": "2017-02-15",
+   "no": "2017/DK-SDD/49",
+   "ad": "İnceleme - Cayma Bedeli Denetimi",
+   "isletmeci": "TTNET",
+   "grup": "Türk Telekom",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/9def983b-cab9-4e5e-a608-a8f7bd751d21.pdf",
+   "maddeler": [
+    {
+     "konu": "Taahhüt ve cayma bedeli",
+     "ozet": "Taahhüdünden erken çıkan abonelerden fazladan cayma bedeli alındı.",
+     "ihlal": "267.066,52 TL fazladan cayma bedeli yansıtan TTNET AŞ",
+     "dayanak": "2014 yılı net satış tutarının (3.864.254.365,73 TL) yüzbinde yedi'si (%0,007) oranında idari para ceza",
+     "oran": 0.007,
+     "oran_yazi": null,
+     "matrah_yili": 2014,
+     "matrah": "3.864.254.365,73"
+    },
+    {
+     "konu": "Taahhüt ve cayma bedeli",
+     "ozet": "Taahhütnamede olmayan bir indirim varmış gibi cayma bedeli alındı.",
+     "ihlal": "abonelerin taahhütnamelerinde paket ücreti üzerinden indirim belirtilmemesine rağmen, Ocak 2015 – Eylül 2015 dönemleri arasında 10.566 adet abone aleyhine paket ücreti üzerinden indirim yapılmış gibi 608.720,51 TL cayma bedeli yansıtan TTNET AŞ",
+     "dayanak": "2014 yılı net satış tutarının (3.864.254.365,73 TL) yüzbinde onbeş'i (%0,015) oranında idari para ceza",
+     "oran": 0.015,
+     "oran_yazi": null,
+     "matrah_yili": 2014,
+     "matrah": "3.864.254.365,73"
+    },
+    {
+     "konu": "Taahhüt ve cayma bedeli",
+     "ozet": "Taahhütlü abonelere dönem içinde fiyat artışı yansıtıldı.",
+     "ihlal": "değişik kampanyalar kapsamında taahhütname imzalamak suretiyle hizmet alan abonelere Ocak 2014 döneminde yapılan artışlar ile Ocak – Eylül 2014 döneminde 1.599.464 aboneye 1.418.680,93 TL fark ücret yansıtan TTNET AŞ",
+     "dayanak": "2013 yılı net satış tutarının (3.364.543.656,46 TL) %0,04 (onbinde dört)'ü oranında idari para ceza",
+     "oran": 0.04,
+     "oran_yazi": null,
+     "matrah_yili": 2013,
+     "matrah": "3.364.543.656,46"
+    }
+   ]
+  },
+  {
+   "tarih": "2017-02-15",
+   "no": "2017/DK-SDD/49",
+   "ad": "İnceleme - Cayma Bedeli Denetimi",
+   "isletmeci": "Türk Telekom",
+   "grup": "Türk Telekom",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/9def983b-cab9-4e5e-a608-a8f7bd751d21.pdf",
+   "maddeler": [
+    {
+     "konu": "Taahhüt ve cayma bedeli",
+     "ozet": "Taahhüdünden erken çıkan abonelerden fazladan cayma bedeli alındı.",
+     "ihlal": "4.254.077,65 TL fazladan cayma bedeli yansıtıldığı tespit edilen Türk Telekomünikasyon AŞ",
+     "dayanak": "2014 yılı net satış tutarının (7.299.814.771,53 TL) onbinde üç'ü (%0,03) oranında idari para ceza",
+     "oran": 0.03,
+     "oran_yazi": null,
+     "matrah_yili": 2014,
+     "matrah": "7.299.814.771,53"
+    },
+    {
+     "konu": "Taahhüt ve cayma bedeli",
+     "ozet": "Hattını donduran abonelerden, taahhütte böyle bir koşul olmadığı halde cayma bedeli alındı.",
+     "ihlal": "abonelerin taahhütlerinde, hat dondurma taahhütten çıkma gerekçesi olarak belirtilmemesine rağmen, 46.744 adet abone aleyhine 1.591.018,92 TL cayma bedeli yansıtan Türk Telekomünikasyon AŞ",
+     "dayanak": "2013 yılı net satış tutarının (7.237.240.886,52 TL) yüzbinde oniki'si (%0,012) oranında idari para ceza",
+     "oran": 0.012,
+     "oran_yazi": null,
+     "matrah_yili": 2013,
+     "matrah": "7.237.240.886,52"
+    }
+   ]
+  },
+  {
+   "tarih": "2017-02-15",
+   "no": "2017/DK-SDD/49",
+   "ad": "İnceleme - Cayma Bedeli Denetimi",
+   "isletmeci": "Vodafone",
+   "grup": "Vodafone",
+   "yaptirim": "Para cezası",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/9def983b-cab9-4e5e-a608-a8f7bd751d21.pdf",
+   "maddeler": [
+    {
+     "konu": "Taahhüt ve cayma bedeli",
+     "ozet": "Taahhüdünden erken çıkan abonelerden fazladan cayma bedeli alındı.",
+     "ihlal": "3.240.627,54 TL fazladan cayma bedeli yansıttığı tespit edilen Vodafone Telekomünikasyon AŞ",
+     "dayanak": "2014 yılı net satış tutarının (5.153.420.107,33 TL) onbinde altı'sı (%0,06) oranında idari para ceza",
+     "oran": 0.06,
+     "oran_yazi": null,
+     "matrah_yili": 2014,
+     "matrah": "5.153.420.107,33"
+    },
+    {
+     "konu": "Taahhüt ve cayma bedeli",
+     "ozet": "Taahhüdüne aykırı davranmayan abonelerden cayma bedeli alındı.",
+     "ihlal": "abonelerin taahhütlerine aykırılık bulunmamasına rağmen Şubat 2015 döneminde 7.674 adet taahhüde ilişkin olarak abonelere 1.955.335,47 TL hatalı olarak cayma bedeli yansıttığı tespit edilen Vodafone Telekomünikasyon AŞ",
+     "dayanak": "2014 yılı net satış l tutarının (5.153.420.107,33 TL) onbinde dört'ü (%0,04) oranında idari para ceza",
+     "oran": 0.04,
+     "oran_yazi": null,
+     "matrah_yili": 2014,
+     "matrah": "5.153.420.107,33"
+    }
+   ]
+  },
+  {
+   "tarih": "2017-02-09",
+   "no": "2017/DK-THD/42",
+   "ad": "Çağrı Merkezi Menü Seçeneklerine İlişkin Yükümlülüklerini Yerine Getirmeyen İşletmecilere İdari Yaptırım Uygulanması",
+   "isletmeci": "Vodafone Net",
+   "grup": "Vodafone",
+   "yaptirim": "Yazılı uyarı",
+   "pdf": "https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/03/56817296-3e0c-49c5-aa8f-2681f9fee1b4.pdf",
+   "maddeler": [
+    {
+     "konu": "Çağrı merkezi",
+     "ozet": "Sesli yanıt menüsünde müşteri temsilcisine bağlanma seçeneği sunulmadı.",
+     "ihlal": "Elektronik Haberleşme Sektöründe Hizmet Kalitesi Yönetmeliği EK-4'ün Uygulanmasına İlişkin Tebliğ'in 5'inci maddesinin dördüncü fıkrasında yer alan \"İşletmeciler, sesli yanıt sisteminin her bir alt menüsünde, gerçek kişiye bağlanma seçeneğini sunmakla yükümlüdür.\" hükmü kapsamındaki yükümlülüğünü sesli yanıt sisteminin dördüncü ana menüsünün altında yer alan alt menüde yerine getirmediği tespit edildiğinden, Bilgi Teknolojileri ve İletişim Kurumu İdari Yaptırımlar Yönetmeliği'nin 44'üncü ve 46'ncı maddeleri gereğince yazılı olarak",
+     "dayanak": "uyarılması",
+     "oran": null,
+     "oran_yazi": null,
+     "matrah_yili": null,
+     "matrah": ""
+    }
+   ]
+  }
+ ]
+}

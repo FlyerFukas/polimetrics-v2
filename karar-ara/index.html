@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Polimetrics: BTK kararlarında ara (demo)</title>
+<meta name="description" content="BTK kurul kararlarından üç büyük operatörün tüketici hakları cezaları: operatör, konu ve yıla göre süzülen, her satırı kararın kendisine bağlanan demo.">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=optional" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/theme.js"></script>
+<style>
+.soru { font-family: var(--font-serif); font-size: clamp(1.35rem, 2.4vw, 1.8rem); line-height: 1.25; margin: 0 0 10px; max-inline-size: 34ch; text-wrap: balance; }
+.yanit { margin: 0 0 18px; font-size: 1.06rem; line-height: 1.55; max-inline-size: 68ch; }
+.konular { margin: 0; padding: 0; list-style: none; display: grid; gap: 2px; }
+.konular button { font: inherit; color: var(--ink); background: none; border: 0; border-radius: var(--radius-sm); inline-size: 100%; min-block-size: 44px; padding: 6px 8px; display: grid; grid-template-columns: minmax(11rem, 17rem) 1fr 5.5rem; gap: 14px; align-items: center; text-align: start; cursor: pointer; }
+.konular button:hover, .konular button[aria-pressed="true"] { background: var(--acc-tint); }
+.konular button[aria-pressed="true"] { font-weight: 600; }
+.konular .cubuk { block-size: 10px; background: var(--acc); border-radius: 2px; min-inline-size: 3px; }
+.konular .say { font-variant-numeric: tabular-nums; font-size: 0.875rem; color: var(--ink-soft); }
+.suz { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 165px), 1fr)); gap: 12px; margin-block-end: 14px; }
+.suz label { display: grid; gap: 4px; font-size: 0.8125rem; font-weight: 600; color: var(--ink-soft); }
+.suz select, .suz input { font: inherit; font-weight: 400; font-size: 0.9rem; color: var(--ink); background: var(--well); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 9px 12px; min-block-size: 44px; inline-size: 100%; }
+.arac { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; margin-block-end: 8px; }
+.arac p { margin: 0; flex: 1 1 200px; font-weight: 600; }
+.satir { border-block-start: 1px solid var(--line); }
+.satir summary { cursor: pointer; list-style: none; display: grid; grid-template-columns: 6.4rem 8rem minmax(0, 1fr) 9.5rem; gap: 6px 16px; padding: 14px 6px; align-items: baseline; }
+.satir summary::-webkit-details-marker { display: none; }
+.satir summary:hover { background: var(--acc-tint); }
+.satir time { font-variant-numeric: tabular-nums; font-size: 0.875rem; color: var(--ink-soft); }
+.satir .kim { font-weight: 600; }
+.satir .ne small { display: block; color: var(--mute); font-size: 0.8125rem; margin-block-start: 2px; }
+.satir .ceza { text-align: end; font-variant-numeric: tabular-nums; font-size: 0.875rem; }
+.satir .ceza b { display: block; }
+.satir .ac { color: var(--acc); }
+.ayrinti { padding: 0 6px 18px; display: grid; gap: 12px; }
+.ayrinti ol { margin: 0; padding-inline-start: 22px; display: grid; gap: 12px; }
+.ayrinti q { display: block; quotes: none; max-inline-size: 78ch; color: var(--ink-soft); font-size: 0.92rem; }
+.ayrinti .oran { font-weight: 600; font-variant-numeric: tabular-nums; }
+.metin p { margin: 0 0 10px; max-inline-size: 72ch; }
+@media (max-width: 760px) {
+  .satir summary { grid-template-columns: 1fr auto; }
+  .satir .ne { grid-column: 1 / -1; }
+  .satir .ceza { grid-column: 1 / -1; text-align: start; }
+  .satir .ceza b { display: inline; }
+  .konular button { grid-template-columns: 1fr auto; }
+  .konular .cubuk { grid-column: 1 / -1; grid-row: 2; }
+}
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#ana-icerik">İçeriğe geç</a>
+<div class="app">
+<aside class="sb">
+  <a class="brand" href="/">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.5"/><path d="M12 3.5v3M12 17.5v3M3.5 12h3M17.5 12h3"/></svg>
+    </span>
+    <span class="brand-text">
+      <strong>Polimetrics</strong>
+      <span>Regülasyon İstihbaratı</span>
+    </span>
+  </a>
+
+  <div class="nav-group-label">Çalışma Alanı</div>
+  <nav aria-label="Sayfalar">
+    <a href="/">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 12l6-6"/></svg>
+      Haftalık radar
+    </a>
+    <a href="/harita/">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg>
+      Regülasyon haritası
+    </a>
+    <a href="/kurala-sor/">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>
+      Kurala sor
+    </a>
+    <a href="/karar-ara/" aria-current="page">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+      Karar ara
+    </a>
+    <a href="/yontem/">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>
+      Yöntem ve açık veri
+    </a>
+  </nav>
+
+  <div class="sb-footer">
+    <div class="sb-controls">
+      <a class="lang-pill" href="/en/" hreflang="en" lang="en">English</a>
+      <button class="theme-btn" type="button" data-theme-toggle>Tema: Sistem</button>
+    </div>
+  </div>
+</aside>
+
+<div class="main">
+  
+
+  <main class="pg" id="ana-icerik">
+<div class="page-head"><div><h1>BTK kararlarında ara</h1>
+<p>Bilgi Teknolojileri ve İletişim Kurumu'nun yayımladığı kurul kararlarından çıkarılan cezalar. Her satır, dayandığı kararın kendisine bağlanır.</p></div></div>
+<div class="note"><b>Bu bir demo.</b> <span id="kapsam"></span></div>
+<div class="grid">
+<section class="c s-12"><header><h2>Örnek soru</h2></header><div class="b">
+<p class="soru">Son 10 yılda üç büyük operatör hangi tüketici hakları ihlallerinden ceza aldı?</p>
+<p class="yanit" id="yanit">Kararlar yükleniyor.</p>
+<ul class="konular" id="konular" aria-label="Konuya göre süz"></ul>
+</div></section>
+<section class="c s-12" id="liste-kutu"><header><h2>Kararlar</h2></header><div class="b">
+<form class="suz" id="suz">
+<label>Operatör<select id="grup"><option value="">Hepsi</option></select></label>
+<label>Konu<select id="konu"><option value="">Hepsi</option></select></label>
+<label>Yıl<select id="yil"><option value="">Hepsi</option></select></label>
+<label>Yaptırım<select id="yaptirim"><option>Para cezası</option><option>Yazılı uyarı</option><option value="">Hepsi</option></select></label>
+<label>Metinde ara<input id="ara" type="search" placeholder="Örneğin: modem, cayma bedeli"></label>
+</form>
+<div class="arac"><p id="sayac" role="status"></p><button class="btn" type="button" id="temizle">Süzgeçleri temizle</button><button class="btn" type="button" id="csv">CSV indir</button></div>
+<div id="liste"></div>
+</div></section>
+<section class="c s-12"><header><h2>Bu liste nasıl çıktı, neyi eksik</h2></header><div class="b metin" id="yontem-metni"></div></section>
+</div>
+</main>
+
+  <footer class="site-foot">
+    <span>Polimetrics açık veri · Kaynak göstererek kullanılabilir.</span>
+    <div class="site-foot-links">
+      <a href="https://github.com/FlyerFukas/polimetrics-v2/issues">Yardım ve geri bildirim</a>
+      <a href="/">Haftalık radar</a>
+      <a href="/harita/">Regülasyon haritası</a>
+      <a href="/yontem/">Yöntem ve açık veri</a>
+      <a href="/llms.txt">llms.txt</a>
+    </div>
+  </footer>
+</div>
+</div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const el = (ad, metin, sinif) => { const e = document.createElement(ad); if (metin) e.textContent = metin; if (sinif) e.className = sinif; return e; };
+const kucuk = (s) => s.toLocaleLowerCase('tr');
+const yuzde = (x) => '%' + x.toLocaleString('tr', { maximumFractionDigits: 6 });
+const tarihYaz = (t) => t.split('-').reverse().join('.');
+const SUZGEC = ['grup', 'konu', 'yil', 'yaptirim', 'ara'];
+let S = [];
+
+// Bir "ceza" = kararda bir işletmeciye ayrıca verilen her yaptırım.
+const cezaSay = (r) => r.reduce((n, x) => n + x.maddeler.length, 0);
+const kararSay = (r) => new Set(r.map((x) => x.no)).size;
+const say = (r) => { const m = new Map(); for (const x of r) for (const d of x.maddeler) m.set(d.konu, (m.get(d.konu) || 0) + 1); return [...m].sort((a, b) => b[1] - a[1]); };
+
+function suzulen(konuHaric) {
+  const v = Object.fromEntries(SUZGEC.map((a) => [a, $(a).value]));
+  const ara = kucuk(v.ara.trim());
+  return S.map((x) => {
+    if (v.grup && x.grup !== v.grup || v.yil && !x.tarih.startsWith(v.yil) || v.yaptirim && x.yaptirim !== v.yaptirim) return null;
+    if (ara && !kucuk([x.ad, x.isletmeci, x.no, ...x.maddeler.flatMap((d) => [d.ozet, d.ihlal])].join(' ')).includes(ara)) return null;
+    const m = v.konu && !konuHaric ? x.maddeler.filter((d) => d.konu === v.konu) : x.maddeler;
+    return m.length ? { ...x, maddeler: m } : null;
+  }).filter(Boolean);
+}
+function satir(x) {
+  const d = el('details', '', 'satir'), s = el('summary');
+  const t = el('time', tarihYaz(x.tarih)); t.dateTime = x.tarih;
+  const ne = el('span', [...new Set(x.maddeler.map((m) => m.ozet))].slice(0, 2).join(' '), 'ne');
+  const kalan = new Set(x.maddeler.map((m) => m.ozet)).size - 2;
+  ne.append(el('small', x.no + (kalan > 0 ? ` · ${kalan} ihlal daha` : '')));
+  const c = el('span', '', 'ceza');
+  c.append(el('b', x.yaptirim === 'Para cezası' ? (x.maddeler.length > 1 ? `${x.maddeler.length} para cezası` : 'Para cezası') : 'Yazılı uyarı'));
+  c.append(el('span', ' Dayanağı gör', 'ac'));
+  s.append(t, el('span', x.isletmeci, 'kim'), ne, c); d.append(s);
+  d.addEventListener('toggle', () => {
+    if (!d.open || d.children.length > 1) return;
+    const a = el('div', '', 'ayrinti'), ol = el('ol');
+    for (const m of x.maddeler) {
+      const li = el('li', m.ozet);
+      if (m.oran !== null) li.append(el('div', `Ceza oranı: ${m.matrah_yili} net satışının ${yuzde(m.oran)}'${ek(m.oran)}` + (m.oran_yazi !== null ? ` (kararda yazıyla ${yuzde(m.oran_yazi)} geçiyor, ikisi tutmuyor)` : ''), 'oran'));
+      const q = el('q', 'Karardan: "' + m.ihlal + '"'); li.append(q); ol.append(li);
+    }
+    const l = el('a', `${x.no} sayılı kararın PDF'i (btk.gov.tr)`); l.href = x.pdf; l.target = '_blank'; l.rel = 'noopener';
+    a.append(ol, l); d.append(a);
+  });
+  return d;
+}
+// "%0,07'si" gibi: son rakama göre iyelik eki
+const ek = (x) => ({ 0: 'ı', 1: 'i', 2: 'si', 3: 'ü', 4: 'ü', 5: 'i', 6: 'sı', 7: 'si', 8: 'i', 9: 'u' })[String(x.toLocaleString('tr', { maximumFractionDigits: 6 })).slice(-1)];
+
+function ciz() {
+  const r = suzulen(), hepsi = suzulen(true), konular = say(hepsi), enCok = konular[0]?.[1] || 1;
+  $('konular').replaceChildren(...konular.map(([k, n]) => {
+    const li = el('li'), b = el('button'); b.type = 'button'; b.setAttribute('aria-pressed', $('konu').value === k);
+    const c = el('span', '', 'cubuk'); c.style.inlineSize = `${n / enCok * 100}%`;
+    b.append(el('span', k), c, el('span', `${n} ${$('yaptirim').value === 'Para cezası' ? 'ceza' : 'yaptırım'}`, 'say'));
+    b.onclick = () => { $('konu').value = $('konu').value === k ? '' : k; ciz(); };
+    li.append(b); return li;
+  }));
+  $('sayac').textContent = r.length ? `${kararSay(r)} karar, ${cezaSay(r)} ${$('yaptirim').value === 'Para cezası' ? 'para cezası' : 'yaptırım'}` : 'Bu süzgece uyan karar yok.';
+  $('liste').replaceChildren(...r.map(satir));
+}
+fetch('/veri/kararlar.json').then((y) => { if (!y.ok) throw 0; return y.json(); }).then((d) => {
+  S = d.satirlar;
+  const ceza = S.filter((x) => x.yaptirim === 'Para cezası'), ilk = say(ceza).slice(0, 3);
+  const gruplar = [...new Set(S.map((x) => x.grup))].sort((a, b) => a.localeCompare(b, 'tr'));
+  $('kapsam').textContent = d.kapsam_metni;
+  $('yanit').textContent = `${kararSay(ceza)} kararda ${cezaSay(ceza)} ayrı para cezası var: ` + gruplar.map((g) => `${g} grubu ${cezaSay(ceza.filter((x) => x.grup === g))}`).join(', ') + `. En çok ceza alan konular: ${ilk.map(([k, n]) => `${kucuk(k)} (${n})`).join(', ')}. Bir konuya basınca liste ona göre süzülür.`;
+  $('yontem-metni').replaceChildren(...d.yontem.map((p) => el('p', p)));
+  for (const g of gruplar) $('grup').append(new Option(d.gruplar[g], g));
+  for (const [k] of say(S)) $('konu').append(new Option(k, k));
+  for (const y of [...new Set(S.map((x) => x.tarih.slice(0, 4)))].sort().reverse()) $('yil').append(new Option(y, y));
+  ciz();
+}).catch(() => { $('yanit').textContent = 'Karar listesi yüklenemedi. Sayfayı yenilemeyi dene.'; });
+$('suz').addEventListener('input', ciz);
+$('suz').addEventListener('submit', (o) => o.preventDefault());
+$('temizle').onclick = () => { $('suz').reset(); ciz(); };
+$('csv').onclick = () => {
+  const h = (s) => { s = String(s ?? ''); if (/^[=+\-@]/.test(s)) s = "'" + s; return '"' + s.replaceAll('"', '""') + '"'; };
+  const bas = ['Tarih', 'Karar no', 'İşletmeci', 'Grup', 'Konu', 'İhlal', 'Yaptırım', 'Oran (%)', 'Net satış yılı', 'Net satış (kararda yazan)', 'Karardaki cümle', 'PDF'];
+  const sat = suzulen().flatMap((x) => x.maddeler.map((m) => [tarihYaz(x.tarih), x.no, x.isletmeci, x.grup, m.konu, m.ozet, x.yaptirim, m.oran?.toLocaleString('tr', { maximumFractionDigits: 6 }), m.matrah_yili, m.matrah, m.ihlal, x.pdf]));
+  const a = el('a'); a.href = URL.createObjectURL(new Blob(['\ufeff' + [bas, ...sat].map((r) => r.map(h).join(';')).join('\r\n')], { type: 'text/csv;charset=utf-8' }));
+  a.download = 'btk-kararlari.csv'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+};
+</script>
+</body>
+</html>

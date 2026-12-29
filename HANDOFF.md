@@ -1,5 +1,23 @@
 # HANDOFF
 
+## 30 Aralık 2026: BTK karar arama demosu (yerel commit, yayında değil)
+
+**Kapsam değişti (Furkan, 30.12):** Soru-cevap sistemi ve `/karar` sunucusu yapılmadı. Fikir önce bir iş adamına gösterilecek, ona yetecek küçük bir demo sayfası istendi: `/karar-ara/`.
+
+**Yapılan:** BTK kurul kararları listesi (2016-2026) ve PDF'leri indirildi (`rag/.karar/`, git dışında). `veri/kararlar.json` üç büyük operatörün tüketici hakları yaptırımlarını tutuyor. Sayfa düz HTML, sunucu istemiyor: konu dağılımı, operatör, yıl, konu, yaptırım süzgeci, metinde arama, karardaki cümle, PDF bağlantısı, CSV. Türkçe sayfaların menüsüne "Karar ara" eklendi. origin/main bu dala birleştirildi.
+
+**Ana sorunun cevabı (2017-2026):** 29 kararda 108 para cezası. Türk Telekom grubu 44, Turkcell grubu 34, Vodafone grubu 30. En çok: fesih işlemleri 42 (36'sı tek karardan, 2024/İK-SDD/56), taahhüt ve cayma bedeli 14, faturalama 10. Ayrıca 43 yazılı uyarı.
+
+**Doğrulanan:** 845 karardan 844'ü okundu; 2017/DK-YED/223'ün dosyası sitede PDF değil. Rastgele 20 satır, başka bir PDF okuyucuyla çıkarılan metinle karşılaştırıldı: 17 doğru, 3'ünde net satış tutarı hatalıydı. Düzeltildikten sonra ikinci 20'lik örnek: 19 doğru, 1 ceza yanlış şirkete yazılmıştı. O da düzeltildi ve bütün maddelerde işletmeci adı yeniden denetlendi, hata kalmadı. Üçüncü bir rastgele örnek alınmadı. Testler 33/33. Karşılaştırmayı YZ yaptı, hukukçu değil.
+
+**Sınırlar:** "Tüketici hakkı" ölçüsü cezanın dayanağı: İdari Yaptırımlar Yönetmeliği m.12 ya da çağrı merkezi kalite kuralı. Abonenin isteği dışında numara taşıma (2020/İK-SDD/002) gibi başka maddeye dayananlar listede yok. Kararlar cezayı tutar değil oran olarak yazıyor. Kısa açıklamalar `rag/karar/demo.py` içindeki kurallardan gelir; yeni bir ihlal türü çıkarsa "konu yok" diye listelenir ve satır yazılmaz. Dava ve iptaller izlenmiyor.
+
+**Yenilemek için:** `uv run --no-project --python 3.12 --with pymupdf python -m rag.karar.topla` (kaldığı yerden sürer; yeni kararlar için önce `rag/.karar/ham_liste.jsonl` içindeki ilk sayfaların satırları silinmeli), sonra `python -m rag.karar.demo`.
+
+**Açık:** yayın Furkan'ın onayını bekliyor. İş adamından gelecek fikre göre: günlük dille soru, Rekabet Kurumu kararları.
+
+**Radar botu:** 30.12'de her gün 4 saatte bir çalışacak biçimde ayarlandı, haber kendi haftasına yazılıyor (yayında, c976d05). Aşağıdaki "pazartesi botu 0 kayıt ekledi" açığı bununla kapandı.
+
 ## 29 Aralık 2026: 53. hafta verisi yayında (f6b6f6d), karar arama fikri yoklandı
 
 Yapılan: 53. hafta 10 kayıtla yayında. Süzgeçte "international law" artık eşleşmiyor. RAG kapalı durumdan `rag/baslat.bat` içindeki komutla açıldı, 13 saniyede hazır oldu; üç soru denendi (KVKK 7 sn, ETBİS 10 sn, haber sorusu "katalogda yok").
