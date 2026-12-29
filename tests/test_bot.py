@@ -15,6 +15,8 @@ def test_konu_disi_haber_elenir():
     assert not b.ilgili_mi("Kuru yemiş alışverişinin vazgeçilmez üçlüsü", "", True)
     assert b.ilgili_mi("Rekabet Kurulu 27 teşebbüs hakkında soruşturma başlattı", "", True)
     assert b.ilgili_mi("Plenary agenda", "", False)
+    assert not b.ilgili_mi("Europe urges restraint", "Macron: US violated international law", True)
+    assert b.ilgili_mi("Germany passes supply chain law", "", True)
 
 
 def test_okunamayan_tarih_bugun_sayilmaz():

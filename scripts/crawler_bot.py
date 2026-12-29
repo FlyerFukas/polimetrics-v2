@@ -49,7 +49,7 @@ ILGILI = re.compile(
     r"rekabet (?:kurulu|kurumu)\w*|idari para ceza\w*|kvkk|kişisel veri\w*|bddk|spk|btk|epdk|masak|tbmm|"
     r"vergi\w*|gümrük\w*|e-ticaret\w*|siber\w*|yapay zek[aâ]\w*|karbon\w*|emisyon\w*|ambalaj\w*|"
     r"avrupa komisyonu\w*|avrupa parlamentosu\w*|made (?:in|with) europe|"
-    r"regulat\w*|directive|legislat\w*|law|laws|antitrust|gdpr|dsa|dma|data protection|privacy|cyber\w*|"
+    r"regulat\w*|directive|legislat\w*|(?<!international )laws?|antitrust|gdpr|dsa|dma|data protection|privacy|cyber\w*|"
     r"artificial intelligence|ai act|cbam|emissions|deforestation|packaging|tariffs?|made in eu\w*"
     r")\b",
     re.I,
