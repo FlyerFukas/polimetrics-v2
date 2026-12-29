@@ -60,12 +60,35 @@ def ilgili_mi(baslik: str, metin: str, suz: bool) -> bool:
     return not suz or bool(ILGILI.search(f"{baslik} {metin}"))
 
 
-def hedef_hafta(bugun: date) -> tuple[str, str, str]:
-    """Dünün ISO haftası: pazartesi çalışması biten haftayı, diğer günler içinde olunanı toplar."""
-    dun = bugun - timedelta(days=1)
-    yil, no, gun = dun.isocalendar()
-    bas = dun - timedelta(days=gun - 1)
+def hafta_bul(gun: date) -> tuple[str, str, str]:
+    """Günün ISO haftası: kod, pazartesi, pazar."""
+    yil, no, sira = gun.isocalendar()
+    bas = gun - timedelta(days=sira - 1)
     return f"{yil}-W{no:02d}", bas.isoformat(), (bas + timedelta(days=6)).isoformat()
+
+
+def toplama_araligi(bugun: date) -> tuple[str, str]:
+    """Dünün haftasının başından yarına kadar: pazar gecesi çıkan haber pazartesi de alınır.
+
+    Üst sınır yarın, çünkü Actions UTC'de çalışır ve Türkiye üç saat ileridedir.
+    """
+    return hafta_bul(bugun - timedelta(days=1))[1], (bugun + timedelta(days=1)).isoformat()
+
+
+def _hafta_ac(kod: str, bas: str, bitis: str) -> dict[str, Any]:
+    if (VERI_DIR / "hafta" / f"{kod}.json").exists():
+        return _hafta_oku(kod)
+    return {
+        **_hafta_oku(_son_hafta()),
+        "hafta": kod,
+        "donem": {"baslangic": bas, "bitis": bitis},
+        "kayitlar": [],
+        "aciklama": (
+            "Polimetrics'in Türkiye ve AB'den topladığı regülasyon sinyalleri. Başlık, kaynak, tarih ve bağlantı "
+            "kaynaktan mekanik olarak alınmıştır. 'ozet' alanı '[Editör onayı bekleniyor]' ile başlayan kayıtlar "
+            "henüz editör onayından geçmemiştir. 'kaynak_turu: basin' kayıtları resmî teyit içermez."
+        ),
+    }
 
 
 AYLAR = "Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık".split()
@@ -203,18 +226,9 @@ def _heuristic_classify(item: dict[str, str]) -> dict[str, Any]:
 def collect_free_feeds(
     provider: str = "rule_fallback", model: str | None = None, bugun: date | None = None
 ) -> tuple[int, list[dict[str, str]]]:
-    """Açık RSS akışlarından hedef haftanın ilgili kayıtlarını toplar ve erişim hatalarını raporlar."""
-    hafta, bas, bitis = hedef_hafta(bugun or date.today())
-    week_path = VERI_DIR / "hafta" / f"{hafta}.json"
-    if week_path.exists():
-        weekly = _hafta_oku(hafta)
-    else:
-        weekly = {**_hafta_oku(_son_hafta()), "hafta": hafta, "donem": {"baslangic": bas, "bitis": bitis}, "kayitlar": []}
-        weekly["aciklama"] = (
-            "Polimetrics'in Türkiye ve AB'den topladığı regülasyon sinyalleri. Başlık, kaynak, tarih ve bağlantı "
-            "kaynaktan mekanik olarak alınmıştır. 'ozet' alanı '[Editör onayı bekleniyor]' ile başlayan kayıtlar "
-            "henüz editör onayından geçmemiştir. 'kaynak_turu: basin' kayıtları resmî teyit içermez."
-        )
+    """Açık RSS akışlarından ilgili kayıtları toplar, her birini kendi haftasının dosyasına yazar ve erişim hatalarını raporlar."""
+    en_erken, en_gec = toplama_araligi(bugun or date.today())
+    haftalar: dict[str, dict[str, Any]] = {}
     existing_ids = {
         r["id"] for p in (VERI_DIR / "hafta").glob("*.json")
         for r in json.loads(p.read_text(encoding="utf-8")).get("kayitlar", [])
@@ -253,7 +267,7 @@ def collect_free_feeds(
                 # Konsey akışı tarihi pubDate yerine Atom alanında verir.
                 tarih = _parse_date(item_el.findtext("pubDate") or item_el.findtext("{http://www.w3.org/2005/Atom}updated"))
                 metin = re.sub(r"<[^>]+>", " ", item_el.findtext("description") or "").strip()
-                if not bas <= tarih <= bitis or not ilgili_mi(title, metin, src.get("suz", False)):
+                if not en_erken <= tarih <= en_gec or not ilgili_mi(title, metin, src.get("suz", False)):
                     continue
                 raw_item = {
                     "id": sig_id,
@@ -266,14 +280,17 @@ def collect_free_feeds(
                     "ham_metin": metin,
                 }
                 labels = _classify_with_llm(client, provider, model, raw_item)
-                weekly["kayitlar"].append({**{k: v for k, v in raw_item.items() if k != "ham_metin"}, **labels})
+                kod, bas, bitis = hafta_bul(date.fromisoformat(tarih))
+                if kod not in haftalar:
+                    haftalar[kod] = _hafta_ac(kod, bas, bitis)
+                haftalar[kod]["kayitlar"].append({**{k: v for k, v in raw_item.items() if k != "ham_metin"}, **labels})
                 existing_ids.add(sig_id)
                 added += 1
 
-    if added > 0:
-        week_path.write_text(json.dumps(weekly, ensure_ascii=False, indent=1), encoding="utf-8")
-        if hafta >= _son_hafta():
-            _dizini_guncelle(hafta)
+    if haftalar:
+        for kod, icerik in haftalar.items():
+            (VERI_DIR / "hafta" / f"{kod}.json").write_text(json.dumps(icerik, ensure_ascii=False, indent=1), encoding="utf-8")
+        _dizini_guncelle(max(_son_hafta(), *haftalar))
         sync_html_from_weekly_json()
 
     return added, status_log

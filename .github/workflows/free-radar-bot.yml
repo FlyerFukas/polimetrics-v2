@@ -2,8 +2,8 @@ name: Polimetrics Ücretsiz Haber ve Regülasyon Radarı
 
 on:
   schedule:
-    # Haftada bir, pazartesi TSİ 08:00 (UTC 05:00)
-    - cron: '0 5 * * 1'
+    # Her gün, 4 saatte bir. Anadolu Ajansı akışı yalnız son 5-9 saatin haberini tutuyor.
+    - cron: '17 */4 * * *'
   workflow_dispatch:
 
 permissions:
