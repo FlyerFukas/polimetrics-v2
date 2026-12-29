@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Polimetrics: Kurala sor sunucuda nasıl olurdu</title>
+<meta name="description" content="Kaynaklı soru cevap özelliği bir sunucuda yayınlansaydı nasıl çalışır, ne gerektirir: ölçümden alınan örnek cevaplar ve bilinen sınırlar.">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=optional" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/theme.js"></script>
+<style>
+.ornek details { border-block-end: 1px solid var(--line); }
+.ornek details:last-child { border: 0; }
+.ornek summary { cursor: pointer; padding-block: 14px; min-block-size: 44px; font-weight: 600; font-size: 1rem; }
+.ornek details > div { padding: 0 0 16px 18px; }
+.ornek p { margin: 0 0 8px; max-inline-size: 68ch; }
+.ornek .dayanak { font-size: 0.84rem; color: var(--mute); }
+.yol { margin: 0; padding: 0; list-style: none; counter-reset: a; }
+.yol li { counter-increment: a; position: relative; padding: 0 0 18px 40px; max-inline-size: 70ch; }
+.yol li::before { content: counter(a); position: absolute; inset-inline-start: 0; inline-size: 26px; block-size: 26px; border-radius: 50%; display: grid; place-items: center; background: var(--acc); color: var(--acc-ink); font-size: 0.8rem; font-weight: 700; }
+.yol li:not(:last-child)::after { content: ""; position: absolute; inset-inline-start: 12px; inset-block: 28px 2px; inline-size: 2px; background: var(--line-strong); }
+.yol li:last-child { padding-block-end: 0; }
+.yol strong { display: block; }
+.duz { margin: 0; padding-inline-start: 20px; }
+.duz li { margin-block-end: 8px; max-inline-size: 70ch; }
+.metin p { margin: 0 0 10px; max-inline-size: 72ch; }
+.tbl td, .tbl th { vertical-align: top; text-align: start; }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#ana-icerik">İçeriğe geç</a>
+<div class="app">
+<aside class="sb">
+  <a class="brand" href="/">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.5"/><path d="M12 3.5v3M12 17.5v3M3.5 12h3M17.5 12h3"/></svg>
+    </span>
+    <span class="brand-text">
+      <strong>Polimetrics</strong>
+      <span>Regülasyon İstihbaratı</span>
+    </span>
+  </a>
+
+  <div class="nav-group-label">Çalışma Alanı</div>
+  <nav aria-label="Sayfalar">
+    <a href="/">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 12l6-6"/></svg>
+      Haftalık radar
+    </a>
+    <a href="/harita/">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg>
+      Regülasyon haritası
+    </a>
+    <a href="/kurala-sor/" aria-current="page">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>
+      Kurala sor
+    </a>
+    <a href="/yontem/">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>
+      Yöntem ve açık veri
+    </a>
+  </nav>
+
+  <div class="sb-footer">
+    <div class="sb-controls">
+      <a class="lang-pill" href="/en/" hreflang="en" lang="en">English</a>
+      <button class="theme-btn" type="button" data-theme-toggle>Tema: Sistem</button>
+    </div>
+  </div>
+</aside>
+
+<div class="main">
+  
+
+  <main class="pg" id="ana-icerik">
+<div class="page-head"><div><h1>Kurala sor, sunucuda çalışsaydı</h1>
+<p>Sorunu günlük dille yazarsın, katalogdaki kurallardan kaynaklı bir cevap gelir. Bu sayfa o halin nasıl olacağını anlatır.</p></div></div>
+<div class="note"><b>Burada canlı soru sorulamıyor.</b> Sunucu kurulu değil. Örnekler, sistemin yerel bilgisayardaki denemede gerçekten verdiği cevaplardır.</div>
+<div class="grid">
+<section class="c s-12 ornek"><header><h2>Örnek sorular ve alınan cevaplar</h2></header><div class="b"><details name="ornek" open><summary>Verileri Amerika&#x27;daki bir sunucuda saklayabilir miyiz?</summary><div><p>Yurt dışına veri aktarımı ancak m.9’daki yollardan biriyle (yeterlilik, uygun güvence, istisna) yapılır.</p><p class="dayanak">Kaynak: Yurt dışına veri aktarımı, 6698 sayılı Kanun m.9</p></div></details><details name="ornek"><summary>Personelime ne kadar fazla mesai yaptırabilirim, bir üst sınır var mı?</summary><div><p>Fazla çalışma yılda 270 saati aşamaz.</p><p>Fazla çalışma için onay alınmalı ve zamlı ücret veya serbest zaman uygulanmalıdır.</p><p class="dayanak">Kaynak: Fazla çalışma usulü, 4857 sayılı İş K. m.41-43</p></div></details><details name="ornek"><summary>Abonemiz numarasını rakip operatöre taşımak istiyor, engelleyebilir miyiz?</summary><div><p>Abonenin numarasını başka işletmeciye taşıma talebi yönetmelikte öngörülen süre ve usulde karşılanmalıdır ve taşıma engellenemez.</p><p class="dayanak">Kaynak: Numara taşınabilirliği, 5809 sayılı Kanun m.32; Numara Taşınabilirliği Yönetmeliği</p></div></details><details name="ornek"><summary>12 kişilik bir ofisiz, engelli personel çalıştırmak zorunda mıyız?</summary><div><p>50 veya daha fazla işçi çalıştıran özel sektör işyerleri %3 oranında engelli işçi çalıştırmak zorundadır.</p><p class="dayanak">Kaynak: Engelli işçi çalışma yükümlülüğü, 4857 sayılı İş K. m.30</p></div></details><details name="ornek"><summary>Yabancı bir mühendis işe alacağız, çalışma iznini nasıl alırız?</summary><div><p>Katalogda bu soruyu karşılayan bir kural yok, o yüzden cevap yazılmadı.</p></div></details></div></section>
+<section class="c s-12 "><header><h2>Bir soru hangi yoldan geçerdi</h2></header><div class="b"><ol class="yol"><li><strong>Sen sorarsın</strong>Soru siteden sunucuya gider.</li><li><strong>Sunucu kuralları arar</strong>143 kural hem anlama hem kelimeye göre taranır, en yakın 8 kural seçilir.</li><li><strong>Model cevabı yazar</strong>Açık kaynak bir model (denemede Gemma) yalnız bu 8 kurala dayanır.</li><li><strong>Program denetler</strong>Gösterilen kaynak ve sayılar o kurallarda geçmiyorsa cevap gösterilmez.</li><li><strong>Cevap gelir</strong>Kaynak gösterilen kuralın adı ve kanun maddesi cevabın altında durur.</li></ol></div></section>
+<section class="c s-12 "><header><h2>Bugün ve sunucuda</h2></header><div class="b"><div class="scroll"><table class="tbl"><thead><tr><th scope="col">Konu</th><th scope="col">Bugün, yerelde</th><th scope="col">Sunucuda</th></tr></thead><tbody><tr><th scope="row">Kim kullanır</th><td>Projeyi bilgisayarına kuran kişi</td><td>Siteye giren herkes</td></tr><tr><th scope="row">Soru nereye gider</th><td>Bilgisayardan dışarı çıkmaz</td><td>Sunucuya gider. Gizlilik metni ve KVKK aydınlatması gerekir</td></tr><tr><th scope="row">Hız</th><td>İlk soru 56-94 saniye, sonrakiler 12-14 saniye</td><td>Model sürekli yüklü kalır. Ekran kartlı sunucuda hızlanması beklenir, ölçülmedi</td></tr><tr><th scope="row">Masraf</th><td>Kendi bilgisayarın ve elektriği</td><td>Aylık sunucu ücreti</td></tr><tr><th scope="row">Bakım</th><td>Yok denecek kadar az</td><td>Güncelleme, kayıt tutma, istek sınırı</td></tr></tbody></table></div></div></section>
+<section class="c s-12 "><header><h2>Yayına açmadan önce gerekenler</h2></header><div class="b"><ul class="duz"><li><b>Sunucu:</b> Arama ve cevap modelleri için tahminen 16 GB bellek yeter. Akıcı olması için ekran kartı iyi olur. Sitenin bugünkü statik barındırması bunu çalıştıramaz.</li><li><b>Mevzuatın tam metni:</b> Katalog kısa kural özetlerinden oluşuyor. Gerçek kullanım için maddeler, yürürlük tarihleri ve kurul kararları eklenmeli.</li><li><b>Hukukçu kontrolü:</b> Cevapları henüz bir hukukçu incelemedi.</li><li><b>Kullanım sınırı ve gizlilik:</b> Kişi başı istek sınırı, soruların ne kadar saklanacağı ve aydınlatma metni.</li></ul></div></section>
+<section class="c s-12 "><header><h2>Bugün nerede hata yapıyor</h2></header><div class="b"><div class="metin"><p>30 soruluk son denemede cevabı katalogda olan 25 sorunun 23'ünde doğru kurala dayandı, cevabı olmayan 5 sorunun 4'ünü reddetti. Karşılaştırmayı bir yapay zekâ aracı yaptı, hukukçu değil.</p><p>Örneğin marka tescili sorulduğunda reddetmek yerine ticaret sicilini anlatıyor. Cevaplar hukuki görüş değildir.</p><p><a href="https://github.com/FlyerFukas/polimetrics-v2/tree/main/rag">Kaynak kodunu GitHub'da aç</a></p></div></div></section>
+</div>
+</main>
+
+  <footer class="site-foot">
+    <span>Polimetrics açık veri · Kaynak göstererek kullanılabilir.</span>
+    <div class="site-foot-links">
+      <a href="https://github.com/FlyerFukas/polimetrics-v2/issues">Yardım ve geri bildirim</a>
+      <a href="/">Haftalık radar</a>
+      <a href="/harita/">Regülasyon haritası</a>
+      <a href="/yontem/">Yöntem ve açık veri</a>
+      <a href="/llms.txt">llms.txt</a>
+    </div>
+  </footer>
+</div>
+</div>
+
+
+</body>
+</html>

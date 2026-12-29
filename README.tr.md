@@ -92,7 +92,7 @@ Kaynak kodu: [`rag/`](rag). Aramayı [`arama.py`](rag/arama.py), akışı [`ceva
 
 **Açık veri.** Hepsi düz JSON ve CORS açık, başka bir site ya da tablo doğrudan okuyabilir: [veri dizini](https://polimetrics.vercel.app/veri/index.json), [bu hafta](https://polimetrics.vercel.app/veri/hafta/2026-W51.json), [Türkçe yükümlülükler](https://polimetrics.vercel.app/veri/profil.json), [İngilizcesi](https://polimetrics.vercel.app/veri/profil.en.json).
 
-**Haftalık bot.** Bir GitHub Action her pazartesi yedi açık RSS akışını okuyor (KVKK, Rekabet Kurumu, Avrupa Komisyonu, EDPB, AB Konseyi, Anadolu Ajansı ve Euractiv) ve yeni sinyalleri depoya işliyor. Anahtarsız çalışıyor; ücretsiz bir Gemini anahtarı eklersen kayıtları bir de etiketliyor.
+**Günlük bot.** Bir GitHub Action dört saatte bir altı açık RSS akışını okuyor (Avrupa Komisyonu, EDPB, AB Konseyi, iki Anadolu Ajansı akışı ve Euractiv) ve yeni sinyalleri depoya işliyor. Anahtarsız çalışıyor; ücretsiz bir Gemini anahtarı eklersen kayıtları bir de etiketliyor.
 
 ## Yapay zekândan kullan
 

@@ -92,7 +92,7 @@ Source: [`rag/`](rag). Search is in [`arama.py`](rag/arama.py), the flow in [`ce
 
 **Open data.** Everything is plain JSON with CORS open, so another site or a spreadsheet can read it directly: [data index](https://polimetrics.vercel.app/veri/index.json), [this week](https://polimetrics.vercel.app/veri/hafta/2026-W51.json), [obligations in Turkish](https://polimetrics.vercel.app/veri/profil.json) and [in English](https://polimetrics.vercel.app/veri/profil.en.json).
 
-**A weekly bot.** A GitHub Action reads seven public RSS feeds every Monday (KVKK, the Competition Authority, the European Commission, EDPB, the Council of the EU, Anadolu Agency and Euractiv) and commits new signals. It works without any key. With a free Gemini key it also tags each item.
+**A daily bot.** A GitHub Action reads six public RSS feeds every four hours (the European Commission, EDPB, the Council of the EU, two Anadolu Agency feeds and Euractiv) and commits new signals. It works without any key. With a free Gemini key it also tags each item.
 
 ## Use it from your AI
 
