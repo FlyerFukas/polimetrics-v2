@@ -1,5 +1,13 @@
 # HANDOFF
 
+## 29 Aralık 2026: 53. hafta verisi yayında (f6b6f6d), karar arama fikri yoklandı
+
+Yapılan: 53. hafta 10 kayıtla yayında. Süzgeçte "international law" artık eşleşmiyor. RAG kapalı durumdan `rag/baslat.bat` içindeki komutla açıldı, 13 saniyede hazır oldu; üç soru denendi (KVKK 7 sn, ETBİS 10 sn, haber sorusu "katalogda yok").
+
+Açık: pazartesi botu (28.12) 0 kayıt ekledi. Sebep: Anadolu Ajansı akışı yalnız son 30 haberi, yaklaşık bir günü tutuyor; haftada bir çalışan bot geçen haftayı bulamıyor. Çözüm her gün çalıştırmak, Furkan'a soruldu. RAG haberleri bilmiyor, yalnız 143 kuralı biliyor.
+
+Karar arama fikri (kod yok, yalnız yoklama): rekabet.gov.tr/tr/Kararlar 10.585 karar listeliyor, `?page=N` ile geziliyor, PDF `/Karar?kararId=...`; 2003, 2013 ve 2026'dan bakılan 5 kararda metin katmanı var. btk.gov.tr/kurul-kararlari 1.912 karar, robots.txt sayfaya izin veriyor. CMA (gov.uk/api/search.json?filter_format=cma_case) 2.603 dosya, JSON. AB Komisyonu dava araması bu denemede 503 döndü.
+
 ## 26 Aralık 2026: radar botu düzeltildi (yayında, dc9419e + 37a5cd0)
 
 Yapılan: hafta ilerliyor (dünün ISO haftası; pazartesi biten haftayı toplar), sayfa başlığı ve tarihler veriden yazılıyor, genel haber akışlarına konu süzgeci, AB Konseyi için çalışan akış (.../rss/pressreleases.ashx), tarihi okunamayan haber alınmıyor. 52. hafta 15 kayıtla yayında. Yöntem sayfaları ve llms.txt de güncel haftayı gösteriyor (canlıda doğrulandı). Ana dosya, seçki ve Made in EU şeridi elle hazırlandığı için "51. hafta" etiketiyle duruyor.
