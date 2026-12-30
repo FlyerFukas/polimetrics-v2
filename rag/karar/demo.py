@@ -80,7 +80,7 @@ YONTEM = [
     "Kararların PDF'leri btk.gov.tr'den alındı. Ceza cümleleri sabit kurallarla ayrıştırıldı, listedeki hiçbir satırı bir dil modeli üretmedi. Her satırda karardaki cümle ve PDF bağlantısı var.",
     "Bir cezanın \"tüketici hakkı\" sayılması BTK'nın kendi dayanağına göre: İdari Yaptırımlar Yönetmeliği'nin tüketici hakları maddesi (m.12) ya da çağrı merkezi kalite kuralı. Şebeke, yatırım yükümlülüğü ve abonenin isteği dışında numara taşıma gibi başka maddelere dayanan cezalar bu listede yok.",
     "Kararlarda ceza çoğunlukla tutar olarak değil, net satışın oranı olarak yazıyor. Bu yüzden burada da oran var, TL tutarı hesaplanmadı. Karardan sonra açılan davalar ve iptaller izlenmiyor.",
-    "Sonraki adım soruyu günlük dille yazıp cevabı karar numaralarıyla almak. O bölüm henüz yok.",
+    "Arama sözcüklerle çalışır: operatörü, yılı ve konuyu yazdıklarından ayırır. Cevap yazan bir yapay zekâ yok.",
 ]
 
 
@@ -122,8 +122,8 @@ def derle() -> tuple[dict, list[str]]:
                                       oran_yazi=r["oran_yazi"], matrah_yili=r["matrah_yili"], matrah=r["matrah"]))
     satir = sorted(sonuc.values(), key=lambda x: (x["tarih"], x["no"]), reverse=True)
     veri = dict(
-        kapsam_metni=f"Tarama 2017 ile 2026 arasını kapsıyor: {okunan} karar okundu"
-        + (f", {okunamayan} karar okunamadı." if okunamayan else ".") + " Yalnız üç büyük operatörün tüketici hakları yaptırımları listeleniyor.",
+        kapsam_metni=f"btk.gov.tr'deki {okunan} kurul kararı tarandı (2017-2026). Üç büyük operatörün tüketici hakları cezaları ve uyarıları listeleniyor."
+        + (f" {okunamayan} karar okunamadı." if okunamayan else ""),
         gruplar=GRUPLAR, yontem=YONTEM, okunan=okunan, okunamayan=okunamayan, satirlar=satir)
     return veri, eksik
 
