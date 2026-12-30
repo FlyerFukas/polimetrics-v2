@@ -1,6 +1,6 @@
 # HANDOFF
 
-## 30 Aralık 2026: BTK karar arama demosu (yerel commit, yayında değil)
+## 30 Aralık 2026: BTK karar arama demosu (yayında, 663d8f0)
 
 **Kapsam değişti (Furkan, 30.12):** Soru-cevap sistemi ve `/karar` sunucusu yapılmadı. Fikir önce bir iş adamına gösterilecek, ona yetecek küçük bir demo sayfası istendi: `/karar-ara/`.
 
@@ -14,7 +14,9 @@
 
 **Yenilemek için:** `uv run --no-project --python 3.12 --with pymupdf python -m rag.karar.topla` (kaldığı yerden sürer; yeni kararlar için önce `rag/.karar/ham_liste.jsonl` içindeki ilk sayfaların satırları silinmeli), sonra `python -m rag.karar.demo`.
 
-**Açık:** yayın Furkan'ın onayını bekliyor. İş adamından gelecek fikre göre: günlük dille soru, Rekabet Kurumu kararları.
+**Yayın:** Furkan onayladı (30.12). https://polimetrics.vercel.app/karar-ara/ Yalnız sayfa, `veri/kararlar.json` ve dört sayfanın menüsü main'e gitti; `rag/karar/`, testler ve dalın öteki commit'leri yerelde.
+
+**Açık:** İş adamından gelecek fikre göre: günlük dille soru, Rekabet Kurumu kararları.
 
 **Radar botu:** 30.12'de her gün 4 saatte bir çalışacak biçimde ayarlandı, haber kendi haftasına yazılıyor (yayında, c976d05). Aşağıdaki "pazartesi botu 0 kayıt ekledi" açığı bununla kapandı.
 
