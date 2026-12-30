@@ -171,6 +171,51 @@
    "ilgililik": 0.45,
    "olay_kumesi": "ab-who-really-runs-the",
    "ozet": "[Editör onayı bekleniyor] Laws for human oversight alone are not enough. Science and technology bring duties that go beyond business interests and political rivalry"
+  },
+  {
+   "id": "a8544e3a8d1cd7ef",
+   "yayin_tarihi": "2026-12-30",
+   "bolge": "TR",
+   "kaynak_turu": "basin",
+   "kaynak": "Anadolu Ajansı",
+   "baslik": "Küba: Rusya ve Çin'in desteğiyle toplanan BMGK'de ABD saldırısı kınandı",
+   "url": "https://www.aa.com.tr/tr/dunya/kuba-rusya-ve-cinin-destegiyle-toplanan-bmgkde-abd-saldirisi-kinandi/4175201",
+   "dikey": "A",
+   "asama": null,
+   "belge_turu": "haber",
+   "ilgililik": 0.45,
+   "olay_kumesi": "tr-kuba-rusya-cin-destegiyle",
+   "ozet": "[Editör onayı bekleniyor] Küba yönetimi, Rusya ve Çin'in desteğiyle talep ettiği Birleşmiş Milletler Güvenlik Konseyi (BMGK) acil oturumunun, ABD'nin ülkesine yönelik yasa dışı ve haksız saldırısının geniş çapta kınandığını ortaya koyduğunu bildi"
+  },
+  {
+   "id": "c34632f5cdd78e17",
+   "yayin_tarihi": "2026-12-30",
+   "bolge": "TR",
+   "kaynak_turu": "basin",
+   "kaynak": "Anadolu Ajansı",
+   "baslik": "Hasta Hakları Yönetmeliği'nde yapılan değişiklik Resmi Gazete'de",
+   "url": "https://www.aa.com.tr/tr/gundem/hasta-haklari-yonetmeliginde-yapilan-degisiklik-resmi-gazetede/4175135",
+   "dikey": "A",
+   "asama": null,
+   "belge_turu": "haber",
+   "ilgililik": 0.45,
+   "olay_kumesi": "tr-hasta-haklari-yonetmeligi-nde",
+   "ozet": "[Editör onayı bekleniyor] Hasta Hakları Yönetmeliği'nde yapılan değişiklik Resmi Gazete'de yayımlanarak yürürlüğe girdi."
+  },
+  {
+   "id": "e88b307872b2ae07",
+   "yayin_tarihi": "2026-12-30",
+   "bolge": "TR",
+   "kaynak_turu": "basin",
+   "kaynak": "Anadolu Ajansı",
+   "baslik": "Sağlık Bakanlığı 29 bin 61 personel alacak",
+   "url": "https://www.aa.com.tr/tr/gundem/saglik-bakanligi-29-bin-61-personel-alacak/4175121",
+   "dikey": "A",
+   "asama": null,
+   "belge_turu": "haber",
+   "ilgililik": 0.45,
+   "olay_kumesi": "tr-saglik-bakanligi-bin-personel",
+   "ozet": "[Editör onayı bekleniyor] Sağlık Bakanlığının merkez ve taşra teşkilatında görevlendirilmek üzere 29 bin 61 sözleşmeli personel alınmasına ilişkin ilan Resmi Gazete'de yayımlandı."
   }
  ]
 }
