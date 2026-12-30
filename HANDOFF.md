@@ -1,12 +1,12 @@
 # HANDOFF
 
-## 30 Aralık 2026: Karar ara sayfası arama sitesi düzenine geçti (yerel commit, yayında eski hali var)
+## 30 Aralık 2026: Karar ara sayfası arama sitesi düzenine geçti (yayında, 0cfdcd8)
 
 **Yapılan:** Büyük arama kutusu, örnek aramalar, solda sayılı süzgeçler, işaretli eşleşme, özet kutusu, sıralama, paylaşılabilir adres (`?q=...`), geri tuşu, CSV. Düzen Google, CourtListener ve GDPR Enforcement Tracker'dan alındı, görünüm Polimetrics'in. Sayfanın altında "Bu site bilgiyi nereden alıyor?" bölümü var. Arama sözcükle çalışır (`karar-ara/index.html` içindeki `anla` ve `bul`); operatörü, yılı ve yıl aralığını kendisi ayırır, yapay zekâ yok.
 
 **Doğrulanan:** iki ayrı YZ kontrolcüsü ekli yazım ("Turkcell'in cezaları"), yıl aralığı, "yazılı uyarı" ve süzgeç sayısı hataları buldu, düzeltildi. 23 yazımın sonucu veriden sayılanla tutuyor, 161 süzgeç sayısı tıklanınca çıkanla aynı. Testler 33/33. 1280 ve 390 px, açık ve koyu temada bakıldı.
 
-**Açık:** yayın Furkan'ın onayını bekliyor. Karar verisi kendiliğinden yenilenmiyor.
+**Açık:** Karar verisi kendiliğinden yenilenmiyor.
 
 ## 30 Aralık 2026: BTK karar arama demosu (yayında, 663d8f0)
 
