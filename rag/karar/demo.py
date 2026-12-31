@@ -9,6 +9,8 @@ import json
 import pathlib
 import re
 import sys
+from collections import Counter
+from datetime import date
 
 from .tablo import duzle, kucuk, satirlar
 from .topla import METIN
@@ -91,41 +93,50 @@ def konu_bul(ihlal: str, ad: str = "") -> tuple[str, str] | None:
     return next(((konu, ozet) for d, konu, ozet in KURALLAR if re.search(d, k)), None)
 
 
+def karar_isle(d: dict, sonuc: dict[tuple, dict], eksik: list[str]) -> str:
+    """Bir kararı tabloya ekler. Dönen: 'okundu', 'okunamadi' ya da 'kapsam_disi' (2017 öncesi)."""
+    t = duzle(d["sayfalar"])
+    m = re.search(r"Karar Tarihi\s*:?\s*(\d\d)[./](\d\d)[./](\d{4})", t)
+    g, a, y = m.groups() if m else d["tarih"].split(".")
+    tarih = f"{y}-{a}-{g}"
+    if tarih < BASLANGIC:
+        return "kapsam_disi"
+    if len(t) < 200:
+        eksik.append(f"okunamadı: {d['no']} {d['ad'][:80]} ({d['hata'] or 'metin katmanı yok'})")
+        return "okunamadi"
+    for r in satirlar(t)[0]:
+        if not r["tuketici"]:
+            continue
+        konu = konu_bul(r["ihlal"], d["ad"])
+        if not konu:
+            eksik.append(f"konu yok: {d['no']} {r['isletmeci']} {r['yaptirim']}: {r['ihlal'][:600]}")
+            continue
+        x = sonuc.setdefault((d["no"], r["isletmeci"], r["yaptirim"]), dict(
+            tarih=tarih, no=d["no"], ad=re.sub(r"\s+", " ", d["ad"]), isletmeci=r["isletmeci"], grup=r["grup"],
+            yaptirim=r["yaptirim"], pdf=d["pdf"], maddeler=[]))
+        x["maddeler"].append(dict(konu=konu[0], ozet=konu[1], ihlal=r["ihlal"], dayanak=r["dayanak"], oran=r["oran"],
+                                  oran_yazi=r["oran_yazi"], matrah_yili=r["matrah_yili"], matrah=r["matrah"]))
+    return "okundu"
+
+
+def veri_kur(sonuc: dict[tuple, dict], okunan: int, okunamayan: int) -> dict:
+    satir = sorted(sonuc.values(), key=lambda x: (x["tarih"], x["no"]), reverse=True)
+    son_yil = max(date.today().year, 2026)
+    return dict(
+        kapsam_metni=f"btk.gov.tr'deki {okunan} kurul kararı tarandı (2017-{son_yil}). Üç büyük operatörün tüketici hakları cezaları ve uyarıları listeleniyor."
+        + (f" {okunamayan} karar okunamadı." if okunamayan else ""),
+        gruplar=GRUPLAR, yontem=YONTEM, okunan=okunan, okunamayan=okunamayan, satirlar=satir)
+
+
+def yaz(veri: dict) -> None:
+    CIKTI.write_text(json.dumps(veri, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+
+
 def derle() -> tuple[dict, list[str]]:
     sonuc: dict[tuple, dict] = {}
     eksik: list[str] = []
-    okunan = okunamayan = 0
-    for s in METIN.read_text(encoding="utf-8").splitlines():
-        d = json.loads(s)
-        t = duzle(d["sayfalar"])
-        m = re.search(r"Karar Tarihi\s*:?\s*(\d\d)[./](\d\d)[./](\d{4})", t)
-        g, a, y = m.groups() if m else d["tarih"].split(".")
-        tarih = f"{y}-{a}-{g}"
-        if tarih < BASLANGIC:
-            continue
-        if len(t) < 200:
-            okunamayan += 1
-            eksik.append(f"okunamadı: {d['no']} {d['ad'][:80]} ({d['hata'] or 'metin katmanı yok'})")
-            continue
-        okunan += 1
-        for r in satirlar(t)[0]:
-            if not r["tuketici"]:
-                continue
-            konu = konu_bul(r["ihlal"], d["ad"])
-            if not konu:
-                eksik.append(f"konu yok: {d['no']} {r['isletmeci']} {r['yaptirim']}: {r['ihlal'][:600]}")
-                continue
-            x = sonuc.setdefault((d["no"], r["isletmeci"], r["yaptirim"]), dict(
-                tarih=tarih, no=d["no"], ad=re.sub(r"\s+", " ", d["ad"]), isletmeci=r["isletmeci"], grup=r["grup"],
-                yaptirim=r["yaptirim"], pdf=d["pdf"], maddeler=[]))
-            x["maddeler"].append(dict(konu=konu[0], ozet=konu[1], ihlal=r["ihlal"], dayanak=r["dayanak"], oran=r["oran"],
-                                      oran_yazi=r["oran_yazi"], matrah_yili=r["matrah_yili"], matrah=r["matrah"]))
-    satir = sorted(sonuc.values(), key=lambda x: (x["tarih"], x["no"]), reverse=True)
-    veri = dict(
-        kapsam_metni=f"btk.gov.tr'deki {okunan} kurul kararı tarandı (2017-2026). Üç büyük operatörün tüketici hakları cezaları ve uyarıları listeleniyor."
-        + (f" {okunamayan} karar okunamadı." if okunamayan else ""),
-        gruplar=GRUPLAR, yontem=YONTEM, okunan=okunan, okunamayan=okunamayan, satirlar=satir)
-    return veri, eksik
+    durumlar = Counter(karar_isle(json.loads(s), sonuc, eksik) for s in METIN.read_text(encoding="utf-8").splitlines())
+    return veri_kur(sonuc, durumlar["okundu"], durumlar["okunamadi"]), eksik
 
 
 if __name__ == "__main__":
@@ -133,4 +144,4 @@ if __name__ == "__main__":
     veri, eksik = derle()
     print(*eksik, sep="\n")
     print(veri["okunan"], "karar okundu,", veri["okunamayan"], "okunamadı,", len(veri["satirlar"]), "satır")
-    CIKTI.write_text(json.dumps(veri, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+    yaz(veri)

@@ -1,5 +1,5 @@
 {
- "kapsam_metni": "btk.gov.tr'deki 844 kurul kararı tarandı (2017-2026). Üç büyük operatörün tüketici hakları cezaları ve uyarıları listeleniyor. 1 karar okunamadı.",
+ "kapsam_metni": "btk.gov.tr'deki 848 kurul kararı tarandı (2017-2026). Üç büyük operatörün tüketici hakları cezaları ve uyarıları listeleniyor. 1 karar okunamadı.",
  "gruplar": {
   "Türk Telekom": "Türk Telekom, TT Mobil, TTNET, Avea",
   "Turkcell": "Turkcell, Superonline",
@@ -11,7 +11,7 @@
   "Kararlarda ceza çoğunlukla tutar olarak değil, net satışın oranı olarak yazıyor. Bu yüzden burada da oran var, TL tutarı hesaplanmadı. Karardan sonra açılan davalar ve iptaller izlenmiyor.",
   "Arama sözcüklerle çalışır: operatörü, yılı ve konuyu yazdıklarından ayırır. Cevap yazan bir yapay zekâ yok."
  ],
- "okunan": 844,
+ "okunan": 848,
  "okunamayan": 1,
  "satirlar": [
   {

@@ -73,3 +73,11 @@ def test_yayin_verisinde_net_satis_tutarli():
             if m["matrah"]:
                 gorulen.setdefault((x["isletmeci"], m["matrah_yili"]), set()).add(m["matrah"].split(",")[0])
     assert {k: v for k, v in gorulen.items() if len(v) > 1} == {}
+
+
+def test_yalniz_islenmemis_kararlar_yeni_sayilir():
+    from rag.karar.yenile import yeniler
+    kart = ('<h3 class="x">%s</h3><span>Karar tarihi ve no</span><span class="y">29.12.2026 - 2026/DK-ETD/%d</span>'
+            '<a href="https://www.btk.gov.tr/s3/a/%d.pdf">PDF</a>')
+    y = yeniler([kart % ("Eski", 1, 1) + kart % ("Yeni", 2, 2), kart % ("Yeni", 2, 2)], {"1.pdf"})
+    assert [k["no"] for k in y] == ["2026/DK-ETD/2"]

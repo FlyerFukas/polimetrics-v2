@@ -13,6 +13,21 @@ from rag.katalog import belgeler, katalog
 B = {b.id: b for b in belgeler()}
 
 
+@pytest.fixture(autouse=True)
+def konu_uyuyor(monkeypatch):
+    """Konu denetimi ayrı bir model çağrısı; kendi testi dışında hep geçer."""
+    monkeypatch.setattr(c, "konu_ayni", lambda soru, belge: True)
+
+
+def test_konusu_uymayan_cevap_gosterilmez(monkeypatch):
+    kod = next(iter(B))
+    durum = {"soru": "Markamı nereye tescil ettiririm?", "mod": "yerel", "durum": "cevap", "bulgular": [Bulgu(B[kod], 1.0, 0.9)],
+             "cevap": ModelCevabi(yeterli=True, iddialar=[Iddia(metin="x", kodlar=[kod])])}
+    assert c._konu(durum) == {}
+    monkeypatch.setattr(c, "konu_ayni", lambda soru, belge: False)
+    assert c._konu(durum) == {"durum": "dogrulanamadi", "sorunlar": [c.KONU_SUPHELI]}
+
+
 class SahteArayici:
     def __init__(self, *kodlar, benzerlik=0.9):
         self.bulgular = [Bulgu(B[k], 1.0, benzerlik) for k in kodlar]
