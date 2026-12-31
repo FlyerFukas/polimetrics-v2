@@ -1,12 +1,12 @@
 # HANDOFF
 
-## 31 Aralık 2026: "Resmi Gazete" tasarımı (yerel commit, yayında değil)
+## 31 Aralık 2026: "Resmi Gazete" tasarımı (yayında, a2883f5)
 
 **Yapılan:** `assets/gazete.css` bütün sayfalarda en son yüklenen katman: kağıt, mürekkep, cetvel çizgisi, tek fosforlu kalem. Kutu, hap etiket, dolgu ve menü ikonları kalktı. Mavi yalnız Türkiye, pirinç yalnız AB. Yazılar STIX Two Text ve Libre Franklin, `assets/yazi/` içinde (dışarıdan yazı tipi yüklenmiyor). Sayfalardaki `gazete.css` bağlantısı silinirse eski görünüm döner. `/sor` menüsüne Karar ara eklendi. Konuşma metni: `video/konusma_metni.txt` (git dışında).
 
 **Doğrulanan:** dokuz sayfa 1440'ta, yedisi 390 ve 820'de taşmasız; harita, karar ara ve `/sor` tıklanarak denendi; koyu temaya iki sayfada bakıldı; testler 34/34.
 
-**Açık:** yayın Furkan'ın onayını bekliyor. Tanıtım videosu eski tasarımı gösteriyor.
+**Yayın:** Furkan onayladı (31.12). `rag/ekran.html` ve `dev_server.py` değişikliği yalnız yerelde. Tanıtım videosu yeni tasarımla çekildi.
 
 ## 31 Aralık 2026: canlı gösterim hazırlığı (yayında, 5555885)
 
