@@ -136,13 +136,58 @@
     </div>
 
     <div class="grid">
+      <section class="c s-12" id="kaynaklar">
+        <header><h2>Bu bilgiler nereden geliyor?</h2><span class="sub">Her kaydın kaynağı yanında yazar</span></header>
+        <div class="b prose kaynaklar">
+          <div>
+            <h3>Haberler: 7 kaynak</h3>
+            <ul>
+              <li>Resmî Gazete ve Rekabet Kurumu</li>
+              <li>AB Komisyonu, AB Konseyi ve EDPB</li>
+              <li>Anadolu Ajansı ve Euractiv</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Kural seti: 143 kural</h3>
+            <ul>
+              <li>Kanun ve yönetmeliklerden önceden hazırlandı</li>
+              <li>18 kurumun alanını kapsıyor</li>
+              <li>Her kuralın dayandığı mevzuat yazılı</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Cezalar: BTK kararları</h3>
+            <ul>
+              <li>btk.gov.tr'deki kurul kararı belgeleri</li>
+              <li>2017 ve sonrası</li>
+              <li>Her satırdan kararın PDF'ine gidilir</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="c s-12" id="yenilenme">
+        <header><h2>Ne zaman yenileniyor?</h2><span class="sub">Kendiliğinden çalışır</span></header>
+        <div class="b prose">
+          <table class="yenilenme">
+            <thead><tr><th scope="col">Ne zaman</th><th scope="col">Ne çekiyor</th><th scope="col">Sonra ne oluyor</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Günde birkaç kez</th><td>Resmî Gazete, Rekabet Kurumu, AB kurumları ve haberler</td><td>Yeni kayıtlar radara eklenir</td></tr>
+              <tr><th scope="row">Her pazartesi</th><td>BTK'nın yeni kararları</td><td>Operatör cezası varsa <a href="/karar-ara/">Karar ara</a> listesine girer</td></tr>
+              <tr><th scope="row">Hafta değişince</th><td>Yeni haftanın kayıtları</td><td>Yeni hafta açılır, eskiler <a href="/veri/index.json">açık veride</a> kalır</td></tr>
+            </tbody>
+          </table>
+          <p>Kural seti otomatik değişmez, elle güncellenir. Ana dosya ve kritik tarihler de elle hazırlanır.</p>
+        </div>
+      </section>
+
       <section class="c s-6" id="radar">
-        <header><h2>Haftalık radar metodolojisi</h2><span class="sub">Mekanik toplama + editör onayı</span></header>
+        <header><h2>Haftalık radar metodolojisi</h2><span class="sub">Otomatik toplama</span></header>
         <div class="b prose">
           <p>Polimetrics, Türkiye ve Avrupa Birliği kurumlarının yayımladığı resmî belgeleri ve bu belgelere ilişkin basın haberlerini günde birkaç kez tarar.</p>
           <ul>
             <li>Tarih, sayı, başlık ve bağlantı gibi mekanik alanlar otomatik çekilir ve <code>sha256</code> URL özetiyle tekilleştirilir.</li>
-            <li>Her özet ve süreç aşaması değerlendirmesi yayın öncesinde editör onayından geçer.</li>
+            <li>Otomatik gelen kayıtların özetleri editör onayından geçmez ve bu, kaydın yanında yazar. Ana dosya ve seçki elle hazırlanır.</li>
             <li>Basın kaynaklı kayıtlar <span class="pill w">basın</span> etiketiyle ayrılır; resmî teyit anlamına gelmez.</li>
             <li>Yalnızca kurumlar, mevzuat ve kamusal açıklamalar izlenir; kişiler hakkında çıkarım veya profilleme yapılmaz.</li>
           </ul>

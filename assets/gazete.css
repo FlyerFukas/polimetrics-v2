@@ -330,3 +330,16 @@ td.d { font-weight: 400; }
 .tbl tbody th { border-block-end: 1px solid var(--line); font-size: 0.95rem; font-weight: 600; color: var(--ink); padding: 13px 14px 13px 0; vertical-align: top; }
 .c:has(> .b > .soru-form) { border: 0; }
 .chips button, .chips .btn { min-block-size: 42px; }
+
+/* Yöntem: kaynaklar ve yenilenme */
+.kaynaklar { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 8px 40px; }
+.kaynaklar h3 { margin-block-start: 0; }
+.yenilenme { width: 100%; border-collapse: collapse; margin-block-end: 16px; }
+.yenilenme th, .yenilenme td { text-align: start; vertical-align: top; padding: 10px 24px 10px 0; border-block-end: 1px solid var(--line); }
+.yenilenme thead th { font-weight: 600; color: var(--mute); }
+.yenilenme tbody th { font-weight: 700; }
+@media (max-width: 640px) {
+  .yenilenme thead { display: none; }
+  .yenilenme tr { display: block; padding-block: 10px; border-block-end: 1px solid var(--line); }
+  .yenilenme th, .yenilenme td { display: block; padding: 2px 0; border: 0; }
+}

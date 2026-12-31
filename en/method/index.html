@@ -92,13 +92,58 @@
     </div>
 
     <div class="grid">
+      <section class="c s-12" id="sources">
+        <header><h2>Where does this information come from?</h2><span class="sub">Every record names its source</span></header>
+        <div class="b prose kaynaklar">
+          <div>
+            <h3>News: 7 sources</h3>
+            <ul>
+              <li>Official Gazette of Türkiye and the Turkish Competition Authority</li>
+              <li>European Commission, Council of the EU and EDPB</li>
+              <li>Anadolu Agency and Euractiv</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Rule set: 143 rules</h3>
+            <ul>
+              <li>Prepared in advance from laws and regulations</li>
+              <li>Covers the remit of 18 authorities</li>
+              <li>Each rule states its legal basis</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Penalties: BTK decisions</h3>
+            <ul>
+              <li>Board decision documents on btk.gov.tr</li>
+              <li>2017 onwards</li>
+              <li>Every row links to the decision PDF</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="c s-12" id="refresh">
+        <header><h2>When is it refreshed?</h2><span class="sub">Runs automatically</span></header>
+        <div class="b prose">
+          <table class="yenilenme">
+            <thead><tr><th scope="col">When</th><th scope="col">What it collects</th><th scope="col">What happens next</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Several times a day</th><td>Official Gazette, Competition Authority, EU institutions and news</td><td>New records are added to the radar</td></tr>
+              <tr><th scope="row">Every Monday</th><td>New BTK decisions</td><td>Operator penalties are added to the <a href="/karar-ara/">decision search</a> (in Turkish)</td></tr>
+              <tr><th scope="row">When the week changes</th><td>Records of the new week</td><td>A new week opens, earlier weeks stay in the <a href="/veri/index.json">open data</a></td></tr>
+            </tbody>
+          </table>
+          <p>The rule set does not change automatically; it is updated by hand. The lead dossier and critical dates are also prepared by hand.</p>
+        </div>
+      </section>
+
       <section class="c s-6" id="radar">
-        <header><h2>Weekly radar methodology</h2><span class="sub">Mechanical polling + editorial review</span></header>
+        <header><h2>Weekly radar methodology</h2><span class="sub">Automatic collection</span></header>
         <div class="b prose">
           <p>Polimetrics scans official publications from Turkish and EU institutions, alongside press coverage reporting on them, several times a day.</p>
           <ul>
             <li>Mechanical metadata (dates, titles, links) is collected automatically and deduplicated via <code>sha256</code> URL hashing.</li>
-            <li>Every summary and legislative stage annotation is approved by a human editor before publication.</li>
+            <li>Summaries of automatically collected records are not reviewed by an editor, and the record says so. The lead dossier and selection are prepared by hand.</li>
             <li>Press-sourced records carry a <span class="pill w">press</span> badge and are not officially confirmed.</li>
             <li>We track institutions and legislation only; we never profile or infer behaviour of individuals.</li>
           </ul>
