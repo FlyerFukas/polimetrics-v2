@@ -1,5 +1,9 @@
 # HANDOFF
 
+## 31 Aralık 2026: site tanıtım videosu
+
+`video/Polimetrics_tanitim.mp4` (75 sn, 1080p, sessiz, alt yazılı, git dışında): canlı radar, harita, karar ara ve yerel `/sor`. `rag/baslat.bat` içindeki komutla açılış denendi. `/sor` ekranındaki üçüncü örnek soru (doğum izni) "katalogda yok" cevabı veriyor; katalogda doğum izni kuralı yok.
+
 ## 30 Aralık 2026: Karar ara sayfası arama sitesi düzenine geçti (yayında, 0cfdcd8)
 
 **Yapılan:** Büyük arama kutusu, örnek aramalar, solda sayılı süzgeçler, işaretli eşleşme, özet kutusu, sıralama, paylaşılabilir adres (`?q=...`), geri tuşu, CSV. Düzen Google, CourtListener ve GDPR Enforcement Tracker'dan alındı, görünüm Polimetrics'in. Sayfanın altında "Bu site bilgiyi nereden alıyor?" bölümü var. Arama sözcükle çalışır (`karar-ara/index.html` içindeki `anla` ve `bul`); operatörü, yılı ve yıl aralığını kendisi ayırır, yapay zekâ yok.
