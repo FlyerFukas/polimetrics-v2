@@ -1,5 +1,13 @@
 # HANDOFF
 
+## 31 Aralık 2026: "Resmi Gazete" tasarımı (yerel commit, yayında değil)
+
+**Yapılan:** `assets/gazete.css` bütün sayfalarda en son yüklenen katman: kağıt, mürekkep, cetvel çizgisi, tek fosforlu kalem. Kutu, hap etiket, dolgu ve menü ikonları kalktı. Mavi yalnız Türkiye, pirinç yalnız AB. Yazılar STIX Two Text ve Libre Franklin, `assets/yazi/` içinde (dışarıdan yazı tipi yüklenmiyor). Sayfalardaki `gazete.css` bağlantısı silinirse eski görünüm döner. `/sor` menüsüne Karar ara eklendi. Konuşma metni: `video/konusma_metni.txt` (git dışında).
+
+**Doğrulanan:** dokuz sayfa 1440'ta, yedisi 390 ve 820'de taşmasız; harita, karar ara ve `/sor` tıklanarak denendi; koyu temaya iki sayfada bakıldı; testler 34/34.
+
+**Açık:** yayın Furkan'ın onayını bekliyor. Tanıtım videosu eski tasarımı gösteriyor.
+
 ## 31 Aralık 2026: canlı gösterim hazırlığı (yayında, 5555885)
 
 **Yapılan:** Radar botunun süzgeci iki aşamalı oldu: düzenleme/kurum adı ya da konu ile eylem birlikte geçmeli; savaş, personel ilanı ve Türkiye/AB dışı haber elenir (`scripts/crawler_bot.py`). 52 ve 53. haftadan 24 ilgisiz otomatik kayıt çıkarıldı. Ana sayfada kritik tarihler, "N yürürlük" etiketi ve zaman çizgisi tarihe bağlı, geçen tarih kendiliğinden düşer. Öne çıkanların ilk dördü o haftanın haberi, kalanı editör seçkisi. Ana dosya metni ve konaklama tahmini (31.01.2027) güncellendi. `/sor` üçüncü örnek sorusu SMS izni oldu (yalnız yerel).

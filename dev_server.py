@@ -77,12 +77,12 @@ def llms() -> FileResponse:
     return FileResponse(ROOT / "llms.txt", media_type="text/plain; charset=utf-8", headers=DATA_CORS)
 
 
-@app.get("/assets/{filename}")
+@app.get("/assets/{filename:path}")
 def assets(filename: str) -> Response:
     p = (ROOT / "assets" / filename).resolve()
     if not p.is_relative_to((ROOT / "assets").resolve()) or not p.is_file():
         return Response(status_code=404)
-    media = "text/css; charset=utf-8" if p.suffix == ".css" else "application/javascript; charset=utf-8"
+    media = {".css": "text/css; charset=utf-8", ".woff2": "font/woff2"}.get(p.suffix, "application/javascript; charset=utf-8")
     return FileResponse(p, media_type=media)
 
 
