@@ -1,5 +1,13 @@
 # HANDOFF
 
+## 31 Aralık 2026: canlı gösterim hazırlığı (yayında, 5555885)
+
+**Yapılan:** Radar botunun süzgeci iki aşamalı oldu: düzenleme/kurum adı ya da konu ile eylem birlikte geçmeli; savaş, personel ilanı ve Türkiye/AB dışı haber elenir (`scripts/crawler_bot.py`). 52 ve 53. haftadan 24 ilgisiz otomatik kayıt çıkarıldı. Ana sayfada kritik tarihler, "N yürürlük" etiketi ve zaman çizgisi tarihe bağlı, geçen tarih kendiliğinden düşer. Öne çıkanların ilk dördü o haftanın haberi, kalanı editör seçkisi. Ana dosya metni ve konaklama tahmini (31.01.2027) güncellendi. `/sor` üçüncü örnek sorusu SMS izni oldu (yalnız yerel).
+
+**Doğrulanan:** testler 34/34; canlı sayfa 1 Ocak 2027 tarihiyle açıldı; bot yeni süzgeçle denendi (6 kayıt, 5'i regülasyon). Üç örnek soru 14-20 sn'de doğru cevaplandı.
+
+**Açık:** `TUM` listesindeki tarihler elle ekleniyor, 14 Ocak'tan sonrası boş. Başka bir iş Ollama'yı kullanırken `/sor` ilk soruda 100 sn'yi aştı.
+
 ## 31 Aralık 2026: site tanıtım videosu
 
 `video/Polimetrics_tanitim.mp4` (75 sn, 1080p, sessiz, alt yazılı, git dışında): canlı radar, harita, karar ara ve yerel `/sor`. `rag/baslat.bat` içindeki komutla açılış denendi. `/sor` ekranındaki üçüncü örnek soru (doğum izni) "katalogda yok" cevabı veriyor; katalogda doğum izni kuralı yok.
