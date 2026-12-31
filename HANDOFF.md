@@ -6,6 +6,8 @@
 
 **Çıkarıldı (31.12, Furkan "gereksiz"):** ana sayfadaki "Kitle tahmini" anketleri, TR ve EN.
 
+**Eklendi (31.12):** Yöntem sayfasına (TR, EN) "Bu bilgiler nereden geliyor?" ve "Ne zaman yenileniyor?" bölümleri. Radar 4 saatte bire ayarlı ama GitHub çalışmaları atlıyor (son günlerde günde en çok 3), metinler "günde birkaç kez" oldu. "Her özet editör onayından geçer" cümlesi yanlıştı, düzeltildi. Kritik tarihler elle yazılı, son tarih 14 Ocak 2027.
+
 **Doğrulanan:** 38 test; 390 (telefon) ve 1440 (koyu tema) görünümde taşma ve hata yok. Marka tescili sorusu artık yanlış cevap almıyor. Denetimin bedeli: ilk ölçülen 54 kayıtlı cevapta 2 doğru cevap da elendi (`kvkk-basvuru`, `titck`), ölçüm 90 soruda tamamlanmadı.
 
 **Açık:** `/sor` hâlâ yalnız yerelde. Sunum ve kısa videolar `video/` içinde (git dışında): `Polimetrics_sunum.pptx`, `konusma_metni.txt`.
