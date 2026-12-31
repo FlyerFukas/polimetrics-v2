@@ -25,6 +25,24 @@ def test_konu_disi_haber_elenir():
     assert b.ilgili_mi("Germany passes supply chain law", "", True)
 
 
+def test_tek_sozcuk_yetmez_duzenleme_de_gecmeli():
+    for baslik, metin in (
+        ("Rusya ile Ukrayna arasında geçici ateşkes başladı", "48 saatlik geçici ateşkes yürürlüğe girdi."),
+        ("ABD Başkanı, Küba'ya yönelik saldırıları Kongre'ye bildirdi", "Savaş Yetkileri Yasası kapsamında"),
+        ("Singapur'da siber saldırıda kişisel veriler ele geçirildi", ""),
+        ("Bakanlık 29 bin personel alacak", "İlan Resmi Gazete'de yayımlandı."),
+        ("Alüminyumda satış baskısı", "yapay zeka yatırımlarının zayıflayabileceği endişesi"),
+    ):
+        assert not b.ilgili_mi(baslik, metin, True), baslik
+    for baslik, metin in (
+        ("Hasta Hakları Yönetmeliği'nde değişiklik Resmi Gazete'de", ""),
+        ("Akaryakıtta otomatik ÖTV artışı durduruldu", ""),
+        ("Dutch court bans Meta smart glasses over privacy concerns", ""),
+        ("Bulgaria asks Brussels to reopen the DSA over gambling ads", ""),
+    ):
+        assert b.ilgili_mi(baslik, metin, True), baslik
+
+
 def test_okunamayan_tarih_bugun_sayilmaz():
     assert b._parse_date(None) == ""
     assert b._parse_date("2026-12-24T08:55:00+01:00") == "2026-12-24"
