@@ -1,6 +1,6 @@
 {
  "site": "https://polimetrics.vercel.app",
- "guncelleme": "2026-12-30",
+ "guncelleme": "2026-12-31",
  "aciklama": "Polimetrics açık veri dizini. Tüm dosyalar JSON, UTF-8; başka sitelerden okunabilir (CORS açık).",
  "veri_setleri": [
   {
