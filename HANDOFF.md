@@ -4,6 +4,8 @@
 
 **Yapılan:** Ana sayfa üç sütunlu gazete düzenine geçti (`assets/gazete.css`, `index.html`, `en/index.html`). Radar botu artık Resmî Gazete fihristini ve Rekabet Kurumu duyurularını da okuyor (`scripts/crawler_bot.py`; KVKK yurt dışından açılmıyor, eklenmedi). BTK kararlarına haftada bir bakan iş yazıldı: `rag/karar/yenile.py`, `.github/workflows/btk-karar-botu.yml`, `rag/karar/islenen.txt`; `main`'e girmeden çalışmaz. `rag/cevap.py` içine konu denetimi eklendi: kural başka konudaysa cevap yerine en yakın kurallar gösteriliyor.
 
+**Çıkarıldı (31.12, Furkan "gereksiz"):** ana sayfadaki "Kitle tahmini" anketleri, TR ve EN.
+
 **Doğrulanan:** 38 test; 390 (telefon) ve 1440 (koyu tema) görünümde taşma ve hata yok. Marka tescili sorusu artık yanlış cevap almıyor. Denetimin bedeli: ilk ölçülen 54 kayıtlı cevapta 2 doğru cevap da elendi (`kvkk-basvuru`, `titck`), ölçüm 90 soruda tamamlanmadı.
 
 **Açık:** `/sor` hâlâ yalnız yerelde. Sunum ve kısa videolar `video/` içinde (git dışında): `Polimetrics_sunum.pptx`, `konusma_metni.txt`.
