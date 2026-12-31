@@ -42,22 +42,46 @@ FREE_SOURCES: list[dict[str, str]] = [
 # Editör eliyle hazırlanan bölümlerin (ana dosya, seçki, Made in EU şeridi) dayandığı hafta.
 EDITOR_HAFTA = "2026-W51"
 
-# "suz" işaretli akışlar genel haber de verir; başlık ya da özette bunlardan biri yoksa kayıt alınmaz.
-ILGILI = re.compile(
-    r"\b(?:"
-    r"kanun\w*|yasa|yasas\w*|yasal\w*|yönetmeli\w*|tebli[ğg]\w*|mevzuat\w*|resm[iî] gazete|yürürlü\w*|"
-    r"rekabet (?:kurulu|kurumu)\w*|idari para ceza\w*|kvkk|kişisel veri\w*|bddk|spk|btk|epdk|masak|tbmm|"
-    r"vergi\w*|gümrük\w*|e-ticaret\w*|siber\w*|yapay zek[aâ]\w*|karbon\w*|emisyon\w*|ambalaj\w*|"
-    r"avrupa komisyonu\w*|avrupa parlamentosu\w*|made (?:in|with) europe|"
-    r"regulat\w*|directive|legislat\w*|(?<!international )laws?|antitrust|gdpr|dsa|dma|data protection|privacy|cyber\w*|"
-    r"artificial intelligence|ai act|cbam|emissions|deforestation|packaging|tariffs?|made in eu\w*"
-    r")\b",
-    re.I,
+# "suz" işaretli akışlar genel haber de verir. Kayıt alınması için haberde ya bir düzenleme/kurum adı (GUCLU)
+# ya da konu ile düzenleyici bir eylem birlikte (KONU + EYLEM) geçmeli. Tek başına "siber" ya da "vergi" yetmez.
+def _desen(*parcalar: str) -> re.Pattern[str]:
+    return re.compile(r"\b(?:" + "|".join(parcalar) + r")\b", re.I)
+
+
+GUCLU = _desen(
+    r"yönetmeli\w*", r"tebli[ğg]\w*", r"resm[iî] gazete\w*", r"mevzuat\w*", r"kanun tekli\w*", r"kanunu\w*", r"yasas[ıi]\w*",
+    r"yürürlü\w*", r"idari para ceza\w*", r"rekabet (?:kurulu|kurumu)\w*", r"reklam kurulu\w*", r"kvkk", r"bddk", r"spk", r"btk", r"epdk",
+    r"masak", r"gelir idaresi\w*", r"avrupa komisyonu\w*", r"avrupa parlamentosu\w*", r"made (?:in|with) (?:eu|europe)\w*",
+    r"regulations?", r"directives?", r"legislat\w*", r"antitrust", r"gdpr", r"dsa", r"dma", r"ai act", r"cbam", r"data protection",
 )
+KONU = _desen(
+    r"vergi\w*", r"ötv", r"kdv", r"gümrük\w*", r"e-ticaret\w*", r"siber\w*", r"yapay zek[aâ]\w*", r"kişisel veri\w*", r"karbon\w*",
+    r"emisyon\w*", r"ambalaj\w*", r"cyber\w*", r"ai", r"artificial intelligence", r"privacy", r"emissions", r"deforestation",
+    r"packaging", r"tariffs?", r"platforms?", r"supply chains?",
+)
+EYLEM = _desen(
+    r"yasa", r"yasak\w*", r"kural\w*", r"düzenleme\w*", r"yükümlülü\w*", r"ceza\w*", r"zorunlu\w*", r"artışı\w*", r"durdurul\w*",
+    r"(?<!international )laws?", r"rules?", r"bans?", r"banned", r"fine[sd]?", r"court",
+)
+# Savaş, diplomasi ve personel ilanı: "yasa", "yürürlük" ya da "Resmî Gazete" geçse de regülasyon haberi değildir.
+KAPSAM_DISI = _desen(
+    r"ateşkes\w*", r"asker[iî]\w*", r"savaş\w*", r"bmgk\w*", r"güvenlik konseyi\w*", r"personel al\w*", r"ceasefire", r"military",
+    r"humanitarian", r"restrictive measures", r"high representative",
+)
+YABANCI = _desen(
+    r"abd", r"trump\w*", r"çin", r"rusya\w*", r"ukrayna\w*", r"küba\w*", r"singapur\w*", r"japonya\w*", r"hindistan\w*", r"[iİ]ran",
+    r"[iİ]srail\w*", r"kongre\w*", r"us", r"china", r"chinese", r"russian?", r"ukraine",
+)
+BIZIM = _desen(r"türk\w*", r"ab", r"avrupa\w*", r"eu", r"european?", r"brussels", r"commission", r"resm[iî] gazete\w*")
 
 
 def ilgili_mi(baslik: str, metin: str, suz: bool) -> bool:
-    return not suz or bool(ILGILI.search(f"{baslik} {metin}"))
+    if not suz:
+        return True
+    t = f"{baslik} {metin}"
+    if KAPSAM_DISI.search(t) or (YABANCI.search(t) and not BIZIM.search(t)):
+        return False
+    return bool(GUCLU.search(t) or (KONU.search(t) and EYLEM.search(t)))
 
 
 def hafta_bul(gun: date) -> tuple[str, str, str]:
@@ -206,10 +230,11 @@ def _parse_date(raw: str | None) -> str:
 
 def _heuristic_classify(item: dict[str, str]) -> dict[str, Any]:
     text = f"{item['baslik']} {item.get('ham_metin', '')}".lower()
-    green = ("çevre", "ambalaj", "ecodesign", "circular", "eudr", "made in eu", "made in europe", "co2")
+    green = ("çevre kanun", "çevre yönetmeli", "atık", "karbon", "emisyon", "ambalaj", "ecodesign", "circular", "eudr", "made in eu", "made in europe", "co2")
     dikey = "B" if any(g in text for g in green) else "A"
     belge_turu = "haber" if item["kaynak_turu"] == "basin" else "diger"
-    ilgililik = 0.7 if item["kaynak_turu"] == "resmi" else 0.45
+    # Başlığında düzenleme ya da kurum adı geçen basın haberi öne çıkar.
+    ilgililik = 0.7 if item["kaynak_turu"] == "resmi" or GUCLU.search(item["baslik"]) else 0.45
     tr_map = str.maketrans("çğıöşüÇĞİÖŞÜ", "cgiosuCGIOSU")
     tokens = [t for t in re.findall(r"[a-z0-9]+", item["baslik"].translate(tr_map).lower()) if len(t) > 2][:4]
     cluster = "ab-iaa-made-in-eu" if "made in eu" in text else f"{item['bolge'].lower()}-{'-'.join(tokens or ['gundem'])}"

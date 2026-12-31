@@ -113,7 +113,7 @@
 const $ = (id) => document.getElementById(id);
 const el = (ad, metin, sinif) => { const e = document.createElement(ad); if (metin) e.textContent = metin; if (sinif) e.className = sinif; return e; };
 const ONCELIK = { kritik: ['Kritik', 'no'], yuksek: ['Yüksek', 'w'], orta: ['Orta', ''], izleme: ['İzleme', 'g'] };
-const ORNEK = ["Müşteri verilerimiz sızdı, kaç saat içinde kime bildirmeliyim?", "55 kişi çalıştırıyorum, engelli personel almam gerekir mi?", "Çalışanım doğum yaptı, kaç hafta izin vermeliyim?"];
+const ORNEK = ["Müşteri verilerimiz sızdı, kaç saat içinde kime bildirmeliyim?", "55 kişi çalıştırıyorum, engelli personel almam gerekir mi?", "Müşterilere kampanya SMS'i atmadan önce izin almam gerekir mi?"];
 
 function gizlilik() {
   $('gizlilik').textContent = $('mod').value === 'claude'
