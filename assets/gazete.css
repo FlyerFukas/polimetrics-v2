@@ -126,8 +126,6 @@ mark, .kart mark, .kart h3 mark { background: linear-gradient(transparent 12%, v
 .yan-liste time { font-weight: 700; color: var(--ink); margin-block-end: 2px; }
 .yan-liste small { margin-block-start: 4px; }
 .tumu { font-size: 0.9rem; margin-block-start: 12px; }
-.anket > .b { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 0 48px; }
-.anket .poll + .poll { margin-block-start: 0; }
 
 /* Bolumler: kutu yok, ustte cizgi */
 .grid { gap: 46px 44px; }
