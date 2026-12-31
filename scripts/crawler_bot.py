@@ -16,6 +16,7 @@ import argparse
 from datetime import date, datetime, timedelta
 from email.utils import parsedate_to_datetime
 import hashlib
+import html
 import json
 import os
 import pathlib
@@ -28,8 +29,8 @@ import httpx
 PROJECT_ROOT = pathlib.Path(__file__).resolve().parent.parent
 VERI_DIR = PROJECT_ROOT / "veri"
 
-# KVKK ve Rekabet Kurumu 26.12.2026 itibarıyla RSS yayınlamıyor (biri ana sayfaya yönleniyor,
-# öteki HTML döndürüyor); haberleri basın akışlarından geliyor.
+# Resmî Gazete ve Rekabet Kurumu RSS yayınlamıyor, sayfaları okunuyor (resmi_gazete, rekabet_kurumu).
+# KVKK yurt dışındaki sunuculara kapalı (31.12.2026); haberleri basın akışlarından geliyor.
 FREE_SOURCES: list[dict[str, str]] = [
     {"ad": "European Commission (Digital Strategy)", "bolge": "AB", "kaynak_turu": "resmi", "url": "https://digital-strategy.ec.europa.eu/en/rss.xml"},
     {"ad": "EDPB", "bolge": "AB", "kaynak_turu": "resmi", "url": "https://www.edpb.europa.eu/feed/news_en"},
@@ -216,6 +217,56 @@ def sync_html_from_weekly_json(hafta: str | None = None) -> int:
     return len(embed_records)
 
 
+def _duz(ham: str) -> str:
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", ham))).strip()
+
+
+# Fihristten alınan bölümler ve bölüm içinde alınmayanlar (atama, üniversite, kamulaştırma, yaptırım listesi).
+RG_BOLUM = re.compile(r"^(KANUN|YÖNETMELİK|TEBLİĞ|CUMHURBAŞKANI KARAR|KURUL KARAR)")
+RG_ATLA = re.compile(r"üniversite|enstitü|atama|seçilme|kamulaştır|güvenlik konseyi|hazine (?:faiz|kâr)|gündelik|yüksekokul|vakıf|imar plan|il[âa]n|döviz kur|özelleştirme", re.I)
+# Şirketlerin çoğunu doğrudan ilgilendiren konular öne çıkar.
+SIRKET = re.compile(r"vergi|gümrük|ithalat|ihracat|idari para ceza|iş ?yer|tüketici|kişisel veri|e-ticaret|elektronik ticaret|rekabet|soruşturma|sigorta prim", re.I)
+
+
+def resmi_gazete(sayfa: str, gun: str) -> list[dict[str, str]]:
+    """Günlük fihrist sayfasından düzenlemeler."""
+    kayitlar, bolum = [], ""
+    for tur, ic in re.findall(r'class="(html-subtitle|fihrist-item)[^"]*"[^>]*>(.*?)</div>', sayfa, re.S):
+        metin = _duz(ic).lstrip("–- ").strip()
+        if tur == "html-subtitle":
+            bolum = metin
+            continue
+        url = re.search(r'href="([^"]+)"', ic)
+        if not url or not RG_BOLUM.match(bolum) or RG_ATLA.search(metin.replace("İ", "i")):
+            continue
+        ad = {"K": "Kanun", "Y": "Yönetmelik", "T": "Tebliğ", "C": "Cumhurbaşkanı kararı"}[bolum[0]] if not bolum.startswith("KURUL") else "Kurul kararı"
+        kayitlar.append({"baslik": metin, "url": url[1].replace("http://", "https://"), "tarih": gun,
+                         "metin": f"{ad} olarak {gun[8:]}.{gun[5:7]}.{gun[:4]} tarihli Resmî Gazete'de yayımlandı."})
+    return kayitlar
+
+
+def rekabet_kurumu(sayfa: str, _gun: str = "") -> list[dict[str, str]]:
+    """Ana sayfadaki güncel duyurular; tarih başlığın sonunda gg.aa.yyyy yazıyor."""
+    kayitlar = []
+    for yol, ic in re.findall(r'<a [^>]*href="(/tr/Guncel/[^"]+)"[^>]*>(.*?)</a>', sayfa, re.S):
+        m = re.match(r"(.+?)\s+(\d{1,2})\.(\d{2})\.(\d{4})$", _duz(ic))
+        if m:
+            kayitlar.append({"baslik": m[1], "url": "https://www.rekabet.gov.tr" + yol, "tarih": f"{m[4]}-{m[3]}-{int(m[2]):02d}",
+                             "metin": "Rekabet Kurumu duyurusu."})
+    return kayitlar
+
+
+def _sayfa_kaynaklari(en_erken: str, bugun: date) -> list[tuple[dict[str, Any], str, str]]:
+    """(kaynak, adres, gün): Resmî Gazete için aralıktaki her günün fihristi."""
+    rg = {"ad": "Resmî Gazete", "bolge": "TR", "kaynak_turu": "resmi", "oku": resmi_gazete}
+    rk = {"ad": "Rekabet Kurumu", "bolge": "TR", "kaynak_turu": "resmi", "oku": rekabet_kurumu}
+    ilk, liste = date.fromisoformat(en_erken), []
+    while ilk <= bugun:
+        liste.append((rg, f"https://www.resmigazete.gov.tr/fihrist?tarih={ilk.isoformat()}", ilk.isoformat()))
+        ilk += timedelta(days=1)
+    return [*liste, (rk, "https://www.rekabet.gov.tr/", "")]
+
+
 def _parse_date(raw: str | None) -> str:
     """Tarih okunamazsa boş döner; tarihsiz haber bugünün haberi sayılmaz."""
     if not raw:
@@ -232,9 +283,12 @@ def _heuristic_classify(item: dict[str, str]) -> dict[str, Any]:
     text = f"{item['baslik']} {item.get('ham_metin', '')}".lower()
     green = ("çevre kanun", "çevre yönetmeli", "atık", "karbon", "emisyon", "ambalaj", "ecodesign", "circular", "eudr", "made in eu", "made in europe", "co2")
     dikey = "B" if any(g in text for g in green) else "A"
-    belge_turu = "haber" if item["kaynak_turu"] == "basin" else "diger"
+    belge_turu = "haber" if item["kaynak_turu"] == "basin" else next(
+        (t for ad, t in (("yönetmelik", "yonetmelik"), ("tebliğ", "teblig"), ("kurul karar", "kurul_karari")) if ad in text), "diger")
     # Başlığında düzenleme ya da kurum adı geçen basın haberi öne çıkar.
     ilgililik = 0.7 if item["kaynak_turu"] == "resmi" or GUCLU.search(item["baslik"]) else 0.45
+    if item["kaynak"] in ("Resmî Gazete", "Rekabet Kurumu") and SIRKET.search(item["baslik"]):
+        ilgililik = 0.8
     tr_map = str.maketrans("çğıöşüÇĞİÖŞÜ", "cgiosuCGIOSU")
     tokens = [t for t in re.findall(r"[a-z0-9]+", item["baslik"].translate(tr_map).lower()) if len(t) > 2][:4]
     cluster = "ab-iaa-made-in-eu" if "made in eu" in text else f"{item['bolge'].lower()}-{'-'.join(tokens or ['gundem'])}"
@@ -262,10 +316,11 @@ def collect_free_feeds(
     added = 0
 
     with httpx.Client(timeout=25.0, follow_redirects=True, headers={"User-Agent": "PolimetricsBot/2.0"}) as client:
-        for src in FREE_SOURCES:
+        sayfalar = _sayfa_kaynaklari(en_erken, bugun or date.today())
+        for src, adres, gun in [*((k, k["url"], "") for k in FREE_SOURCES), *sayfalar]:
             stamp = datetime.now().strftime("%d %b %H.%M")
             try:
-                resp = client.get(src["url"])
+                resp = client.get(adres)
             except httpx.HTTPError:
                 status_log.append({"zaman": stamp, "kaynak": src["ad"], "sorun": "Bağlantı hatası"})
                 continue
@@ -275,23 +330,29 @@ def collect_free_feeds(
                 status_log.append({"zaman": stamp, "kaynak": src["ad"], "sorun": issue})
                 continue
 
-            try:
-                root = ET.fromstring(resp.content)
-            except ET.ParseError:
-                status_log.append({"zaman": stamp, "kaynak": src["ad"], "sorun": "Geçersiz XML"})
-                continue
+            if "oku" in src:
+                ogeler = src["oku"](resp.text, gun)
+            else:
+                try:
+                    root = ET.fromstring(resp.content)
+                except ET.ParseError:
+                    status_log.append({"zaman": stamp, "kaynak": src["ad"], "sorun": "Geçersiz XML"})
+                    continue
+                ogeler = [{
+                    "baslik": (o.findtext("title") or "").strip(),
+                    "url": (o.findtext("link") or "").strip(),
+                    # Konsey akışı tarihi pubDate yerine Atom alanında verir.
+                    "tarih": _parse_date(o.findtext("pubDate") or o.findtext("{http://www.w3.org/2005/Atom}updated")),
+                    "metin": re.sub(r"<[^>]+>", " ", o.findtext("description") or "").strip(),
+                } for o in root.findall(".//item")]
 
-            for item_el in root.findall(".//item"):
-                title = (item_el.findtext("title") or "").strip()
-                link = (item_el.findtext("link") or "").strip()
+            for oge in ogeler:
+                title, link, tarih, metin = oge["baslik"], oge["url"], oge["tarih"], oge["metin"]
                 if not title or not link.startswith(("http://", "https://")):
                     continue
                 sig_id = make_signal_id(link)
                 if sig_id in existing_ids:
                     continue
-                # Konsey akışı tarihi pubDate yerine Atom alanında verir.
-                tarih = _parse_date(item_el.findtext("pubDate") or item_el.findtext("{http://www.w3.org/2005/Atom}updated"))
-                metin = re.sub(r"<[^>]+>", " ", item_el.findtext("description") or "").strip()
                 if not en_erken <= tarih <= en_gec or not ilgili_mi(title, metin, src.get("suz", False)):
                     continue
                 raw_item = {

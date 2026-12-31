@@ -21,6 +21,14 @@
 
   document.addEventListener('DOMContentLoaded', () => {
     updateThemeButtons();
+    // Gazete künyesindeki tarih
+    const sb = document.querySelector('.sb');
+    if (sb) {
+      const t = document.createElement('time');
+      t.className = 'kunye-tarih';
+      t.textContent = new Date().toLocaleDateString(root.lang === 'en' ? 'en-GB' : 'tr-TR', { day: 'numeric', month: 'long', year: 'numeric', weekday: 'long', timeZone: 'Europe/Istanbul' });
+      sb.prepend(t);
+    }
     document.querySelectorAll('[data-theme-toggle]').forEach((btn) => {
       btn.addEventListener('click', () => {
         const cur = root.getAttribute('data-theme') || 'system';
