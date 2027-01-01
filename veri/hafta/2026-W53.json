@@ -921,6 +921,36 @@
    "ilgililik": 0.7,
    "olay_kumesi": "tr-gelecek-yil-ithal-edilecek",
    "ozet": "[Editör onayı bekleniyor] Ticaret Bakanlığınca, 2027 yılında ithal edilecek bazı ürünlere yönelik denetimlerin koşulları belirlendi."
+  },
+  {
+   "id": "fa4467975fdfef20",
+   "yayin_tarihi": "2026-12-31",
+   "bolge": "TR",
+   "kaynak_turu": "basin",
+   "kaynak": "Anadolu Ajansı",
+   "baslik": "EPDK'den akıllı sayaç alımlarına ilişkin düzenleme",
+   "url": "https://www.aa.com.tr/tr/ekonomi/epdkden-akilli-sayac-alimlarina-iliskin-duzenleme/4177347",
+   "dikey": "A",
+   "asama": null,
+   "belge_turu": "haber",
+   "ilgililik": 0.7,
+   "olay_kumesi": "tr-epdk-den-akilli-sayac",
+   "ozet": "[Editör onayı bekleniyor] Enerji Piyasası Düzenleme Kurumu (EPDK), elektrik dağıtım şirketlerinin Milli Akıllı Sayaç Sistemi (MASS) kapsamında yapacakları satın alma işlemlerine ilişkin usul ve esasları belirledi."
+  },
+  {
+   "id": "69f1661372c2de17",
+   "yayin_tarihi": "2026-12-31",
+   "bolge": "TR",
+   "kaynak_turu": "basin",
+   "kaynak": "Anadolu Ajansı",
+   "baslik": "Genel KDV uygulamalarında düzenleme yapıldı",
+   "url": "https://www.aa.com.tr/tr/ekonomi/genel-kdv-uygulamalarinda-duzenleme-yapildi/4177308",
+   "dikey": "A",
+   "asama": null,
+   "belge_turu": "haber",
+   "ilgililik": 0.45,
+   "olay_kumesi": "tr-genel-kdv-uygulamalarinda-duzenleme",
+   "ozet": "[Editör onayı bekleniyor] Hazine ve Maliye Bakanlığı Gelir İdaresi Başkanlığı (GİB) genel KDV uygulamalarına ilişkin esasları yeniden düzenledi."
   }
  ]
 }
